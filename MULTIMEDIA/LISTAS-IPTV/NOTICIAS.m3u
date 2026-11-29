@@ -1,7 +1,7 @@
 #EXTM3U
 
 #EXTINF:0 type="stream" channelId="-1" name="LIBERTAD DIGITAL" group="YOUTUBE" logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMtUAu97dybwrA2HRLSVUcJmTJ-1KD-tIMKA&s", LIBERTAD DIGITAL
-https://www.youtube.com/watch?v=Ow4Mf_qEdt4
+https://www.youtube.com/embed/Ow4Mf_qEdt4?si=uQULQTRN8KoJwgEa
 
 #EXTINF:0 type="stream" channelId="-1" name="Negocios TV" group="NEWS" logo="https://pbs.twimg.com/profile_images/1321367703731523584/bNMmbetI_200x200.jpg" audio-track="ISO 639-1 ES", Negocios TV
 https://streaming013.gestec-video.com/hls/negociostv.m3u8
@@ -26,7 +26,9 @@ https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 https://ds2c506obo7m8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/index.m3u8
 
 #EXTINF:0 type="favorites" group="NEWS" logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/512px-CNN.svg.png", ES RADIO YOUTUBE
-https://www.youtube.com/watch?v=nCLkHGXWGsY
+https://www.youtube.com/embed/nCLkHGXWGsY?si=z900laJA6hxdkYLv
+
+
 
 
 #EXTINF:0 type="favorites" channelId="1143" group="United Kingdom" logo="https://i.imgur.com/vSz2WEp.png", BBC News (720p)
