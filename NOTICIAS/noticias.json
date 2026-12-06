@@ -1,12 +1,61 @@
 {
-  "actualizado": "2026-12-06T03:50:02.695953+00:00",
+  "actualizado": "2026-12-06T13:02:47.489037+00:00",
   "secciones": {
     "nacional_es": [
       {
-        "titulo": "Jon Echeverría vuelve a clase convertido en héroe: «En el País Vasco el tablero no está inclinado, es casi vertical»",
-        "enlace": "https://www.abc.es/espana/jon-echeverria-vuelve-clase-convertido-heroe-pais-20261206011803-nt.html",
-        "desc": "Hubo un tiempo en que los políticos del País Vasco, incluidos algunos del Partido Popular, decretaron, o entendieron, o quizá se dejaron convencer, de que ETA ya no contaba. De que…",
-        "fecha": "2026-12-06T01:18:03+01:00",
+        "titulo": "Iván Ania no esconde su ambición con el Córdoba CF: «Queremos la quinta victoria consecutiva y tiene que ser a través de nuestras señas de identidad»",
+        "enlace": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/ivan-ania-esconde-ambicion-cordoba-queremos-quinta-20261206134106-nts.html",
+        "desc": "El Córdoba CF quiere seguir sumando capítulos positivos en su escalada en Segunda División. Tras superar grandes etapas de montaña, ahora el conjunto debe culminar su ascenso con u…",
+        "fecha": "2026-12-06T13:42:11+01:00",
+        "fuente": "ABC"
+      },
+      {
+        "titulo": "Feijóo aboga por un \"Gobierno de coalición consolidado\" que dé \"estabilidad\" a la nación y Sánchez se despide reivindicando el país que deja a su sucesor",
+        "enlace": "https://www.elmundo.es/espana/2026/12/06/6b152839e4d4d80f3d8b45a3.html",
+        "desc": "El líder de los 'populares' ha llegado con retraso al Congreso por la cancelación de su vuelo desde A Coruña. El presidente en funciones le ha saludado brevemente y ambos han acord…",
+        "fecha": "2026-12-06T13:30:19+01:00",
+        "fuente": "El Mundo"
+      },
+      {
+        "titulo": "España se ha salvado por muy poco y por muchos votos, pero recordemos el manifiesto de las cloacas académicas y mediáticas",
+        "enlace": "https://www.libertaddigital.com/espana/2026-12-06/federico-jimenez-losantos-espana-se-ha-salvado-por-muy-poco-y-por-muchos-votos-pero-recordemos-el-manifiesto-de-las-cloacas-academicas-y-mediaticas-7502549/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+        "desc": "Lo importante es comprobar, con el texto a la vista, la desafección masiva de la izquierda académica y mediática a la democracia y al régimen constitucional.",
+        "fecha": "2026-12-06T09:19:22+01:00",
+        "fuente": "Libertad Digital"
+      },
+      {
+        "titulo": "Sánchez pide cita a Feijóo: «Nos vemos uno de estos días» y este responde: «Cuando quieras»",
+        "enlace": "https://theobjective.com/espana/politica/2026-12-06/feijoo-sanchez-congreso-2/",
+        "desc": "Primer encuentro entre el presidente del Gobierno en funciones, Pedro Sánchez, y su sucesor, Alberto Núñez Feijóo, en el Congreso de los Diputados, con motivo de [&#8230;]",
+        "fecha": "2026-12-06T12:49:16+00:00",
+        "fuente": "The Objective"
+      },
+      {
+        "titulo": "Armengol defiende el legado de Sánchez y las lenguas cooficiales en el Congreso: \"El Congreso debe reflejar la realidad de un país\"",
+        "enlace": "https://www.elconfidencial.com/espana/2026-12-06/armengol-defiende-el-legado-de-sanchez-y-las-lenguas-cooficiales-en-el-congreso_4479590/",
+        "desc": "La presidenta del Congreso de los Diputados ha destacado las \"80 iniciativas\" que se han puesto en marcha esta legislatura, en un acto que ha contado con la presencia de Alberto Nú…",
+        "fecha": "2026-12-06T13:02:49.108453+00:00",
+        "fuente": "El Confidencial"
+      },
+      {
+        "titulo": "Decenas de hoteles construyen casas para sus trabajadores ante el fracaso de la ‘legislatura de la vivienda’",
+        "enlace": "https://okdiario.com/economia/turismo/decenas-hoteles-construyen-casas-sus-trabajadores-fracaso-legislatura-vivienda-21344811",
+        "desc": "«Los hoteleros en muchas zonas de España nos hemos tenido que meter a constructores y promotores para solventar el problema». La cita es de Jorge Marichal, presidente de la Confede…",
+        "fecha": "2026-12-06T14:00:22+01:00",
+        "fuente": "OKDiario"
+      },
+      {
+        "titulo": "Sánchez garantiza una transición \"ejemplar\" al futuro Gobierno y acuerda reunirse con Feijóo en los próximos días",
+        "enlace": "https://www.elespanol.com/espana/politica/20261206/sanchez-garantiza-transicion-futuro-gobierno-feijoo-ejemplar-gran-democracia/1003744485642_0.html",
+        "desc": "Asegura que Feijóo va a \"encontrar un país mucho mejor que el que yo recibí en 2018\". Abascal no asiste al acto del Día de la Constitución, pero envía a Ignacio Hoces y Juanjo Aizc…",
+        "fecha": "2026-12-06T12:14:07+01:00",
+        "fuente": "El Español"
+      },
+      {
+        "titulo": "Castilla y León prioriza reducir «de forma decidida» el consumo de antibióticos para frenar las resistencias",
+        "enlace": "https://www.abc.es/espana/castilla-leon/castilla-leon-prioriza-reducir-forma-decidida-consumo-20261206134050-nt.html",
+        "desc": "Uno de los efectos de la pandemia del covid-19 fue también el incremento en el consumo de los antibióticos, después de haber acumulado años con un sostenido descenso. En 2025, pare…",
+        "fecha": "2026-12-06T13:40:51+01:00",
         "fuente": "ABC"
       },
       {
@@ -17,63 +66,28 @@
         "fuente": "El Mundo"
       },
       {
-        "titulo": "La okupación que pagamos todos: las escandalosas cifras de morosidad en las viviendas sociales",
-        "enlace": "https://www.libertaddigital.com/libremercado/2026-12-05/la-okupacion-que-pagamos-todos-las-escandalosas-cifras-de-morosidad-en-las-viviendas-sociales-7501662/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-        "desc": "Los altos niveles de morosidad ponen en entredicho el modelo de vivienda que abanderaron el PSOE y Sumar.",
-        "fecha": "2026-12-05T06:23:35+01:00",
-        "fuente": "Libertad Digital"
-      },
-      {
-        "titulo": "Rusia agradece a Washington su postura sobre Ucrania y exige hechos",
-        "enlace": "https://theobjective.com/internacional/2026-12-05/moscu-washington-ucrania-postura/",
-        "desc": "El ministro de Exteriores ruso, Sergei Lavrov, ha expresado este sábado el agradecimiento de Moscú para con la Administración del presidente Donald Trump por comprender los [&#8230…",
-        "fecha": "2026-12-05T22:48:02+00:00",
-        "fuente": "The Objective"
-      },
-      {
-        "titulo": "Ayuso: \"Hablo todos los días con Feijóo. Estamos totalmente compenetrados, pero no me llamará para ser ministra\"",
-        "enlace": "https://www.elconfidencial.com/espana/2026-11-24/entrevista-ayuso-contraluz-feijoo-cbtrntrv_4470929/",
-        "desc": "La presidenta de la Comunidad de Madrid describe a Feijóo como \"preparado\", \"paciente\" y \"buena persona\", mientras acusa a Sánchez de dividir a los españoles y ejercer un \"uso obsc…",
-        "fecha": "2026-12-06T03:50:04.154723+00:00",
-        "fuente": "El Confidencial"
-      },
-      {
-        "titulo": "El infierno tras la puerta de su dormitorio: piden 15 años de cárcel para un padre acusado de violar de forma continuada a su hija de 12 años en Palma",
-        "enlace": "https://okdiario.com/baleares/infierno-puerta-dormitorio-piden-15-anos-carcel-padre-acusado-violar-forma-continuada-hija-12-anos-palma-21351125",
-        "desc": "Un estremecedor episodio de abusos en el seno del hogar familiar llegará próximamente al banquillo de los acusados de la Audiencia Provincial de Palma. La Fiscalía de Illes Balears…",
-        "fecha": "2026-12-06T04:00:49+01:00",
-        "fuente": "OKDiario"
-      },
-      {
-        "titulo": "Armengol reivindica a Sánchez sin autocrítica y anuncia una oposición \"de pie en pared\", porque \"la calle nos espera\"",
-        "enlace": "https://www.elespanol.com/espana/politica/20261205/gestora-entierra-sanchismo-orgullo-infinito-acusa-pp-querer-destruccion-psoe-no-vamos-olvidar/1003744485191_0.html",
-        "desc": "Francina Armengol arranca su etapa al frente de la gestora denunciando \"la persecución a Pedro Sánchez y su familia\". Más información : Page y Barbón lideran como barones gobernant…",
-        "fecha": "2026-12-05T12:25:32+01:00",
-        "fuente": "El Español"
-      },
-      {
-        "titulo": "«Pedro no coge el teléfono»",
-        "enlace": "https://www.abc.es/espana/pedro-coge-telefono-20261206011739-nt.html",
-        "desc": "Pedro Sánchez se ha ido. Se ha ido de verdad. Y esto ha descolocado a propios y extraños. Quienes pensaban que se quedaría en la sombra -para bien o para mal- para tutelar la suces…",
-        "fecha": "2026-12-06T01:17:39+01:00",
-        "fuente": "ABC"
-      },
-      {
-        "titulo": "Matt Calkins (Appian): \"La revolución de la IA aún no ha comenzado; le falta llegar a los trabajos más valiosos del mundo\"",
-        "enlace": "https://www.elmundo.es/economia/empresas/2026/12/06/6b12e5ddfdddff61768b4578.html",
-        "desc": "El fundador y CEO de la tecnológica Appian, que cotiza en el Nasdaq, desafía la euforia de Silicon Valley y reivindica el control humano sobre las máquinas&nbsp; Leer",
-        "fecha": "2026-12-06T01:02:57+01:00",
-        "fuente": "El Mundo"
-      },
-      {
-        "titulo": "De 2008 a 2023: el historial de compra de votos en Melilla",
-        "enlace": "https://www.libertaddigital.com/espana/politica/2026-12-05/de-2008-a-2023-el-historial-de-compra-de-votos-en-melilla-7502094/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-        "desc": "Hay una condena firme, en relación con los comicios de 2008, y varios procedimientos judiciales abiertos por las elecciones de 2019 y 2023.",
-        "fecha": "2026-12-05T05:01:19+01:00",
+        "titulo": "¿Sólo le preocupa a Sánchez su imputación por la cloaca? Todas las causas que podrían aconsejarle una huida",
+        "enlace": "https://www.libertaddigital.com/espana/politica/2026-12-06/solo-le-preocupa-a-sanchez-su-posible-imputacion-por-la-cloaca-todas-las-casas-que-podrian-aconsejarle-una-huida-7502046/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+        "desc": "Los crecientes escándalos de presunta corrupción y la asfixia procesal disparan los rumores sobre el futuro del líder socialista lejos de Moncloa.",
+        "fecha": "2026-12-06T05:00:18+01:00",
         "fuente": "Libertad Digital"
       }
     ],
     "nacional_us": [
+      {
+        "titulo": "Online cult allegedly pushed 14-year-old girl to suicide as social media tests put teens in danger: therapist",
+        "enlace": "https://www.foxnews.com/us/online-cult-allegedly-pushed-14-year-old-girl-suicide-social-media-tests-put-teens-danger-therapist",
+        "desc": "Brynlee Jo Stempa&apos;s death was ruled a homicide after investigators tied the Fort Wayne teen&apos;s suicide to a Discord extortion plot by an online cult.",
+        "fecha": "2026-12-06T06:00:44-05:00",
+        "fuente": "Fox News"
+      },
+      {
+        "titulo": "California could be the first state to require standards for powerful AI models",
+        "enlace": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+        "desc": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they …",
+        "fecha": "2026-12-06T07:38:44-05:00",
+        "fuente": "NPR"
+      },
       {
         "titulo": "‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
         "enlace": "https://www.foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly",
@@ -82,252 +96,223 @@
         "fuente": "Fox News"
       },
       {
-        "titulo": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-        "enlace": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
-        "desc": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
-        "fecha": "2026-12-05T19:28:49-05:00",
-        "fuente": "NPR"
-      },
-      {
-        "titulo": "Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death",
-        "enlace": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death",
-        "desc": "Roughly 10,000 protesters marched over the Brooklyn Bridge chanting &quot;Where is Mamdani?&quot; after chef Jie Cai &quot;Jacky&quot; Liang died following a subway beating.",
-        "fecha": "2026-12-05T19:34:51-05:00",
-        "fuente": "Fox News"
-      },
-      {
-        "titulo": "Young Nigerians going off campus and getting online as social media industry booms",
-        "enlace": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-        "desc": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
-        "fecha": "2026-12-05T17:48:43-05:00",
+        "titulo": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+        "enlace": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+        "desc": "Schumer told The New York Times it was \"time to pass the torch\" to the next generation.",
+        "fecha": "2026-12-06T07:25:35-05:00",
         "fuente": "NPR"
       }
     ],
     "nacional_mx": [],
     "nacional_ar": [
       {
-        "titulo": "Check in de patentes y drones: en el último fin de semana largo del año empezaron los controles \"filtro\" en La Frontera de Pinamar",
-        "enlace": "https://www.clarin.com/sociedad/check-in-patentes-drones-ultimo-fin-semana-largo-ano-empezaron-controles-filtro-frontera-pinamar_0_PYHaoAl2k2.html",
-        "desc": "La Municipalidad implementó un nuevo registro y el cobro de una Ecotasa. Buscan desalentar a quienes no son habitués y van a exhibirse en la arena. Este sábado hubo pocos turistas …",
-        "fecha": "2026-12-06T03:02:16+00:00",
+        "titulo": "\"Argentina es bastante más que un puñado de commodities”",
+        "enlace": "https://www.clarin.com/economia/argentina-bastante-punado-commodities_0_RpK1jTltgg.html",
+        "desc": "Sostiene el doctor en sociología Daniel Schteingart al analizar la canasta exportadora. ¿Por qué no somos como Australia? En su visión, \"los países exitosos en recursos naturales c…",
+        "fecha": "2026-12-06T11:45:45+00:00",
         "fuente": "Clarín"
       },
       {
-        "titulo": "TV y streaming del domingo: River - Independiente, Rosario Central - Boca, Colapinto, Pumas 7s y polo",
-        "enlace": "https://www.lanacion.com.ar/deportes/la-tv-y-streaming-del-domingo-river-vs-independiente-y-rosario-central-vs-boca-corre-colapinto-y-nid05122026/",
-        "desc": "Fútbol, rugby, vóleibol y NFL completan la actividad deportiva del cierre del fin de semana, disponible a través de las pantallas",
-        "fecha": "2026-12-06T03:38:16+00:00",
+        "titulo": "El cansancio de fin de año y el desafío de dejar la presión de lado",
+        "enlace": "https://www.lanacion.com.ar/salud/mente/el-cansancio-de-fin-de-ano-y-el-desafio-de-dejar-la-presion-de-lado-nid04122026/",
+        "desc": "Son tiempos en los que el verdadero progreso pasa por recuperar el valor cultural de las siestas sin culpas y el vivir sin presiones y pendientes perpetuos",
+        "fecha": "2026-12-06T12:55:00+00:00",
         "fuente": "La Nación"
       },
       {
-        "titulo": "“Perro que ladra no muerde, están dotados de más humanidad”",
-        "enlace": "https://www.clarin.com/cartas-al-pais/perro-ladra-muerde-dotados-humanidad_0_YKtB0SP6pI.html",
-        "desc": "",
-        "fecha": "2026-12-06T03:00:15+00:00",
+        "titulo": "Los aros de cebolla son una alternativa a las papas fritas en los restaurantes de comida rápida de Estados Unidos. Un periodista puso a prueba los de Burger King, Dairy Queen y Sonic: qué diferencias …",
+        "enlace": "https://www.clarin.com/estados-unidos/aros-cebolla-alternativa-papas-fritas-restaurantes-comida-rapida-estados-unidos-periodista-puso-prueba-burger-king-dairy-queen-sonic-diferencias-encontro_0_pbcE8CVAxT.html",
+        "desc": "Un periodista comparó precios, tamaños y sabores de este popular acompañamiento en tres cadenas de comida rápida de los Estados Unidos. Las diferencias fueron más allá del costo de…",
+        "fecha": "2026-12-06T11:38:24+00:00",
         "fuente": "Clarín"
       },
       {
-        "titulo": "En un parque, encontró a dos perros atados a una reja y, junto a ellos, una nota desgarradora: “Ya no puedo seguir cuidándolas”",
-        "enlace": "https://www.lanacion.com.ar/lifestyle/en-un-parque-encontro-a-dos-perros-atados-a-una-reja-y-junto-a-ellos-una-nota-desgarradora-ya-no-nid06122026/",
-        "desc": "",
-        "fecha": "2026-12-06T03:27:00+00:00",
+        "titulo": "Dejó el seminario por amor y creó un vergel verde cerca del mar donde recibe visitantes",
+        "enlace": "https://www.lanacion.com.ar/salud/dejo-el-seminario-por-amor-y-creo-un-vergel-verde-cerca-del-mar-donde-recibe-visitantes-nid05122026/",
+        "desc": "En Miramar, Julio Kloster le dio vida a La Criolla, que combina gastronomía, recreación y paseos por un frondoso entorno natural, con estanque estilo japonés y un divertido laberin…",
+        "fecha": "2026-12-06T12:54:47+00:00",
         "fuente": "La Nación"
       }
     ],
     "nacional_co": [],
     "nacional_fr": [
       {
-        "titulo": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
-        "enlace": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
-        "desc": "Dans le fief d’Edouard Philippe, affaibli dans les sondages, le leader « insoumis » a concentré ses attaques sur le maire de Cannes. Se posant en défenseur des acquis sociaux contr…",
-        "fecha": "2026-12-05T23:41:52+01:00",
+        "titulo": "Présidentielle 2027 : Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel",
+        "enlace": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html",
+        "desc": "Pour parer l’opposition des membres de l’institution à l’organisation d’un référendum constitutionnel sur l’immigration au titre de l’article 11, la candidate d’extrême droite a co…",
+        "fecha": "2026-12-06T06:30:05+01:00",
         "fuente": "Le Monde"
       },
       {
-        "titulo": "Présidentielle 2027 : Marine Le Pen assure qu’elle ne se représentera pas en cas de défaite",
-        "enlace": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-meeting-havre-bruno-retailleau-raphael-glucksmann-fabien-roussel-20261205",
-        "desc": "La candidate du Rassemblement national s’est exprimée en marge d’un déplacement à Rome pour rencontrer Giorgia Meloni.",
-        "fecha": "2026-12-06T02:26:55+01:00",
+        "titulo": "«Laissez les grands-pères, laissez les grands-mères tranquilles !» : le porte-parole du gouvernement dénonce la «police de la pensée insupportable» exercée par LFI",
+        "enlace": "https://www.lefigaro.fr/elections/presidentielles/laissez-les-grands-peres-laissez-les-grands-meres-tranquilles-le-porte-parole-du-gouvernement-denonce-la-police-de-la-pensee-insupportable-exercee-par-lfi-20261206",
+        "desc": "Mathieu Lefèvre s’est insurgé, ce dimanche matin, des propos de Mathilde Panot, qui suggère à ses militants de faire pression sur leur famille lors des réunions de Noël.",
+        "fecha": "2026-12-06T13:20:11+01:00",
         "fuente": "Le Figaro"
       },
       {
-        "titulo": "Sénégal : Diomaye Faye au chevet des familles après le drame de Bargny",
-        "enlace": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-s%C3%A9n%C3%A9gal-diomaye-faye-au-chevet-des-familles-apr%C3%A8s-le-drame-de-bargny",
-        "desc": "Le Sénégal est confronté à l'un des drames migratoires les plus meurtriers de son histoire récente. Après la mort d'environ 200 personnes qui tentaient de rejoindre l'Europe par la…",
-        "fecha": "2026-12-05T22:48:04+00:00",
+        "titulo": "Venezuela : le convoi de l'opposante Machado caillassé, Rodriguez appelle au calme",
+        "enlace": "https://www.france24.com/fr/vid%C3%A9o/20261206-venezuela-le-convoi-de-l-opposante-machado-caillass%C3%A9-rodriguez-appelle-au-calme",
+        "desc": "Le convoi de la dirigeante d'opposition Maria Corina Machado a été caillassé samedi 5 décembre durant un déplacement dans l'ouest du Venezuela pour réclamer des élections libres dè…",
+        "fecha": "2026-12-06T12:25:14+00:00",
         "fuente": "France 24"
       },
       {
-        "titulo": "Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945",
-        "enlace": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html",
-        "desc": "L’auteur de l’attaque djihadiste meurtrière de Fort Hood, en 2009, a été exécuté par un peloton militaire, samedi. L’armée n’y avait plus eu recours depuis la mise à mort calamiteu…",
-        "fecha": "2026-12-05T20:24:06+01:00",
+        "titulo": "Sébastien Ledoux, historien : « Le déni des violences policières est toujours extrêmement fort, ce qui rend la mémoire de Malik Oussekine criante d’actualité »",
+        "enlace": "https://www.lemonde.fr/idees/article/2026/12/06/sebastien-ledoux-historien-le-deni-des-violences-policieres-est-toujours-extremement-fort-ce-qui-rend-la-memoire-de-malik-oussekine-criante-d-actualite_6818768_3232.html",
+        "desc": "Les circonstances de la mort du jeune homme, tué par deux policiers voltigeurs dans la nuit du 5 au 6 décembre 1986, portent un très long héritage national, analyse le spécialiste …",
+        "fecha": "2026-12-06T05:30:08+01:00",
         "fuente": "Le Monde"
       },
       {
-        "titulo": "«LFI veut tout conflictualiser» : Marine Le Pen accuse LFI de «complicité» avec les violences",
-        "enlace": "https://www.lefigaro.fr/elections/presidentielles/lfi-veut-tout-conflictualiser-marine-le-pen-accuse-lfi-de-complicite-avec-les-violences-20261205",
-        "desc": "«Est-ce que vous avez entendu une fois LFI condamner ces violences ?», s’est interrogée la candidate du RN après la révélation d’échanges entre le député LFI Raphaël Arnault et des…",
-        "fecha": "2026-12-05T22:04:03+01:00",
+        "titulo": "«Une honte que personne à LFI n’ait daigné le désavouer» : le député Raphaël Arnault doit démissionner, selon le porte-parole du gouvernement",
+        "enlace": "https://www.lefigaro.fr/politique/une-honte-que-personne-a-lfi-n-ait-daigne-le-desavouer-le-depute-raphael-arnault-doit-demissionner-selon-le-porte-parole-du-gouvernement-20261206",
+        "desc": "Comme l’a révélé Le Figaro, le député a félicité des militants de la Jeune Garde sur une boucle Signal, après les affrontements ayant conduit à la mort de Quentin Deranque à Lyon, …",
+        "fecha": "2026-12-06T13:40:23+01:00",
         "fuente": "Le Figaro"
       },
       {
-        "titulo": "Afrique : du marché au supermarché, comment évoluent nos habitudes de consommation ?",
-        "enlace": "https://www.france24.com/fr/vid%C3%A9o/20261205-afrique-du-march%C3%A9-au-supermarch%C3%A9-comment-%C3%A9voluent-nos-habitudes-de-consommation",
-        "desc": "Du panier du marché au caddie du supermarché, les habitudes de consommation évoluent en Afrique. Urbanisation, émergence des classes moyennes, mondialisation des modes de vie : les…",
-        "fecha": "2026-12-05T22:17:41+00:00",
+        "titulo": "Après \"Papicha\" et \"Houria\", Mounia Meddour est de retour avec \"Malika\"",
+        "enlace": "https://www.france24.com/fr/vid%C3%A9o/20261206-apr%C3%A8s-papicha-et-houria-mounia-meddour-est-de-retour-avec-malika",
+        "desc": "Elle a décroché un César pour son premier film, \"Papicha\", en 2020. Depuis, elle n'a pas cessé de filmer des femmes libres qui, chacune à leur manière, ont trouvé dans l'art un esp…",
+        "fecha": "2026-12-06T11:51:16+00:00",
         "fuente": "France 24"
       }
     ],
     "nacional_de": [
       {
-        "titulo": "New York City: Proteste nach tödlicher U-Bahn-Attacke auf Chinesen Jie Cai Liang",
-        "enlace": "https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang-a-d2641ce8-1691-4300-bdca-f4d5d1fc8422#ref=rss",
-        "desc": "Drei Minderjährige haben einen chinesischen Einwanderer in einer New Yorker U-Bahn brutal angegriffen, der Mann erlag seinen Verletzungen. Jetzt sind Tausende Menschen in der Stadt…",
-        "fecha": "2026-12-06T04:10:00+01:00",
+        "titulo": "KI und Tod: Mein Vater nahm sich vor 42 Jahren das Leben - jetzt beantwortet er endlich meine Fragen",
+        "enlace": "https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen-a-91b8f9e3-6db2-4045-bab0-43abecfd9efd#ref=rss",
+        "desc": "Ich war 16, als mein Vater sein Auto gegen einen Baum steuerte. Zunächst durfte ich nicht darüber sprechen. Nun habe ich eine KI mit seinen Daten gefüttert.",
+        "fecha": "2026-12-06T13:54:00+01:00",
         "fuente": "Der Spiegel"
       },
       {
-        "titulo": "Venezuela: Wagenkolonne von Venezuelas Oppositionsführerin Machado angegriffen",
-        "enlace": "https://www.zeit.de/politik/ausland/2026-12/venezuela-maria-corina-machado-angriff-opposition-edmundo-gonzalez-delcy-rodriguez",
-        "desc": "Mutmaßliche Maduro-Anhänger haben einen Konvoi der Oppositionsführerin mit Steinen beworfen. Das seien »die letzten Zuckungen« des Regimes, sagte Machado.",
-        "fecha": "2026-12-06T03:34:18",
+        "titulo": "Anschlag am Bondi Beach: Tausende gedenken in Sydney der Opfer des Anschlags von Bondi Beach",
+        "enlace": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/anschlag-bondi-beach-sydney-antoni-albanese-antisemitismus-gxe",
+        "desc": "Am australischen Bondi Beach gedenken Tausende der Opfer des antisemitischen Anschlags vor einem Jahr. Kurz vor dem Konzert gab es eine Festnahme.",
+        "fecha": "2026-12-06T12:21:38",
         "fuente": "Die Zeit"
       },
       {
-        "titulo": "Ukraine-Krieg: Russland greift laut Wolodymyr Selenskyj vor Weihnachtsbaum in Saporischschja an",
-        "enlace": "https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an-a-f22130ed-e1a0-44a2-864c-16ffb7793631#ref=rss",
-        "desc": "Der ukrainische Präsident spricht von einem »äußerst zynischen russischen Angriff«: In Saporischschja schlug demnach eine Kampfdrohne ein, als Menschen vor einem Weihnachtsbaum pos…",
-        "fecha": "2026-12-06T03:24:00+01:00",
+        "titulo": "G20-Gipfel in den USA: Wolodymyr Selenskyj nach eigenen Angaben nicht eingeladen",
+        "enlace": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen-a-c94dfbe9-2ea7-4026-aeb3-6f6436f22c02#ref=rss",
+        "desc": "»Er hat Putin eingeladen. Und Putin kommt nicht.« Der ukrainische Präsident Wolodymyr Selenskyj wird nicht zum Gipfeltreffen der G20-Länder reisen – und kann sich eine Spitze gegen…",
+        "fecha": "2026-12-06T13:51:00+01:00",
         "fuente": "Der Spiegel"
       },
       {
-        "titulo": "Abschlagsfreie Frührente: Junge Union nennt Rentenkompromiss »einen Witz«",
-        "enlace": "https://www.zeit.de/politik/deutschland/2026-12/abschlagsfreie-fruehrente-rente-mit-63-union-alexander-schweitzer",
-        "desc": "Der Chef der Jungen Union hat den Koalitionskompromiss zur abschlagsfreien Frührente kritisiert. Winkel forderte langfristige Lösungen statt »kurzfristigen Murks«.",
-        "fecha": "2026-12-06T02:28:54",
+        "titulo": "Iran: Frauen im Iran dürfen Motorradführerschein machen",
+        "enlace": "https://www.zeit.de/politik/ausland/2026-12/motorradfuehrerschein-frauen-iran-polizei-ahmadreza-radan-gxe",
+        "desc": "Frauen dürfen im Iran künftig offiziell einen Motorradführerschein erwerben. Nach einem jahrelangen Rechtsstreit gaben die Hardliner im Parlament ihren Widerstand auf.",
+        "fecha": "2026-12-06T12:18:16",
         "fuente": "Die Zeit"
       }
     ],
-    "nacional_it": [
-      {
-        "titulo": "Ballando con le stelle, Totti romantico con Noemi: “Sono molto innamorato”. Safroncik commuove",
-        "enlace": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/06/news/totti_ballando_noemi_bocchi_sorpresa-425775764/",
-        "desc": "Prima semifinale dello show, Ornella Muti dà forfait. Avanzano Andy Diaz e Moreno. Nella serata delle dediche le lacrime di Aurora Ramazzotti",
-        "fecha": "2026-12-06T02:07:10+00:00",
-        "fuente": "La Repubblica"
-      },
-      {
-        "titulo": "Il campo largo tra i medici, Schlein: “Servono 4 miliardi, sappiamo dove prenderli”",
-        "enlace": "https://www.repubblica.it/politica/2026/12/06/news/campo_largo_corteo_medici_schlein_conte_bonelli_fratoianni-425775748/",
-        "desc": "Pd, M5S e Avs con i manifestanti ai Fori imperiali. L’affondo sulla card: “Con quei soldi aumentiamo il personale”",
-        "fecha": "2026-12-06T01:11:53+00:00",
-        "fuente": "La Repubblica"
-      }
-    ],
+    "nacional_it": [],
     "nacional_gb": [
       {
-        "titulo": "US military executes Fort Hood attacker by firing squad",
-        "enlace": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-        "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-        "fecha": "2026-12-05T21:48:29+00:00",
+        "titulo": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+        "enlace": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+        "desc": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+        "fecha": "2026-12-06T11:11:29+00:00",
         "fuente": "BBC"
       },
       {
-        "titulo": "The best books of 2026",
-        "enlace": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
-        "desc": "Unmissable novels from M John Harrison, Marlon James and Emma Cline. Plus standout biographies of James Baldwin, Barbara Cartland and Alexander the Great - our critics choose the b…",
-        "fecha": "2026-12-05T09:00:22+00:00",
+        "titulo": "At 69, I’m exactly the age at which my mother, father and brother all died. Is death snapping at my heels?",
+        "enlace": "https://www.theguardian.com/society/2026/dec/06/im-exactly-the-age-my-mother-father-brother-died-is-death-snapping-at-my-heels",
+        "desc": "Two would be a coincidence, but three feels like a pattern. I can’t help but feel spooked by reaching this milestone year A nurse calls in the early hours to&nbsp;say that my broth…",
+        "fecha": "2026-12-06T12:00:54+00:00",
         "fuente": "The Guardian"
       },
       {
-        "titulo": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-        "enlace": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-        "desc": "Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.",
-        "fecha": "2026-12-06T02:39:16+00:00",
+        "titulo": "Business secretary warns against laws to slow AI development",
+        "enlace": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+        "desc": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+        "fecha": "2026-12-06T11:56:35+00:00",
         "fuente": "BBC"
       },
       {
-        "titulo": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
-        "enlace": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
-        "desc": "That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago ‘I often recommend this to my patients,” says&nbsp;Dr&nbsp;Em…",
-        "fecha": "2026-12-05T12:00:27+00:00",
+        "titulo": "Bringing London’s rivers back: the drive to ‘daylight’ a city’s buried waterways",
+        "enlace": "https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight",
+        "desc": "About 240 miles of largely forgotten watercourses have been identified under the UK capital. A growing movement aims to reclaim them You can’t see most of London’s lost rivers, but…",
+        "fecha": "2026-12-06T10:00:51+00:00",
         "fuente": "The Guardian"
       }
     ],
     "nacional_pt": [
       {
-        "titulo": "Quer uma experiência imersiva? Leia um livro",
-        "enlace": "https://www.publico.pt/2026/12/05/impar/cronica/quer-experiencia-imersiva-leia-livro-2197377",
-        "desc": "Dantes, imersão era banho. Agora, é tecnologia. Com óculos especiais, projecções ou realidade aumentada, “vivem-se” histórias. Já o fazemos há muito tempo, mas com livros. Óculos t…",
-        "fecha": "2026-12-05T22:12:11+00:00",
+        "titulo": "Alemanha devolve à Grécia mais de 8700 artefactos arqueológicos roubados durante a ocupação nazi",
+        "enlace": "https://www.publico.pt/2026/12/06/culturaipsilon/noticia/alemanha-devolve-grecia-8700-artefactos-arqueologicos-retirados-durante-ocupacao-nazi-2197387",
+        "desc": "A ministra da Cultura grega considera que a recuperação dos 8795 objectos vai aprofundar conhecimentos “cruciais” sobre a presença humana no país durante o Paleolítico, repondo a “…",
+        "fecha": "2026-12-06T12:16:52+00:00",
         "fuente": "Público"
       },
       {
-        "titulo": "As notícias das 3h",
-        "enlace": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2516/",
-        "desc": "As notícias na Rádio Observador. Aconteça o que acontecer.",
-        "fecha": "2026-12-06T03:16:08+00:00",
+        "titulo": "Mangione recusa ser \"herói\" e defesa pede 25 anos de prisão",
+        "enlace": "https://observador.pt/2026/12/06/luigi-mangione-que-matou-ceo-da-unitedhealthcare-recusa-imagem-de-heroi-defesa-pede-25-anos-de-prisao/",
+        "desc": "Defesa de Luigi Mangione enviou documento à juíza federal Margaret a pedir uma pena de prisão não superior a 25 anos. Jovem que matou CEO da UnitedHealthcare diz-se arrependido e r…",
+        "fecha": "2026-12-06T13:02:37+00:00",
         "fuente": "Observador"
       },
       {
-        "titulo": "Fazemos?, não os vejo a mexer uma palha",
-        "enlace": "https://www.publico.pt/2026/12/05/p3/cronica/fazemos-nao-vejo-mexer-palha-2197287",
-        "desc": "Não digo que fazia melhor, não tenho estudos para isso, mas há quem tenha, o problema é que quem é honesto não se mete na política, já sabe que sai de lá com o rabo escaldado. Crón…",
-        "fecha": "2026-12-05T21:05:00+00:00",
+        "titulo": "Missão Escola Pública desafia Governo a criar caderneta de pontos para combater violência",
+        "enlace": "https://www.publico.pt/2026/12/06/sociedade/noticia/missao-escola-publica-desafia-governo-criar-caderneta-pontos-combater-violencia-2197386",
+        "desc": "“À semelhança da carta de condução por pontos, é atribuído a cada aluno o mesmo número inicial de pontos, que vão sendo retirados em função das infracções disciplinares cometidas”,…",
+        "fecha": "2026-12-06T11:49:19+00:00",
         "fuente": "Público"
       },
       {
-        "titulo": "2h. Carneiro diz que AD desconhece dificuldades das pessoas",
-        "enlace": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2489/",
-        "desc": "O secretário geral do PS já tinha acusado o governo de não ser sensível aos problemas das pessoas. Ainda, o Benfica venceu o Nacional por 4-0.",
-        "fecha": "2026-12-06T02:13:47+00:00",
+        "titulo": "Como a Megaspeed assumiu papel central em caso geopolítico",
+        "enlace": "https://observador.pt/especiais/de-spin-off-de-jogos-as-suspeitas-de-desvio-de-chips-da-nvidia-como-a-desconhecida-megaspeed-assumiu-o-papel-central-num-caso-geopolitico/",
+        "desc": "A Megaspeed está sediada em Singapura, mas tem presença também na Malásia, Tailândia e Indonésia",
+        "fecha": "2026-12-06T13:00:48+00:00",
         "fuente": "Observador"
       }
     ],
     "nacional_br": [
       {
-        "titulo": "Lula coloca possíveis presidenciáveis no governo e terá de administrar disputa por sucessão",
-        "enlace": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-coloca-possiveis-presidenciaveis-no-governo-e-tera-de-administrar-disputa-por-sucessao.shtml",
-        "desc": "Depois de vencer aquela que deve ser sua última eleição como candidato, o presidente Lula ( PT ) colocou possíveis sucessores em postos de destaque do futuro governo. Com isso, o p…",
-        "fecha": "2026-12-05T23:00:00-03:00",
+        "titulo": "Gilmar propõe nova regra no STF que abre caminho para levar caso Master ao plenário",
+        "enlace": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.shtml",
+        "desc": "O ministro Gilmar Mendes , do STF (Supremo Tribunal Federal), apresentou uma proposta para levar ao plenário completo os inquéritos e ações penais que estiverem nas turmas mas tive…",
+        "fecha": "2026-12-06T09:52:00-03:00",
         "fuente": "Folha SP"
       },
       {
-        "titulo": "Primavera Sound SP 2026: 1º dia tem Strokes em boa forma, Lily Allen teatral e FKA Twigs alucinante",
-        "enlace": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/06/primavera-sound-sp-2026-1o-dia-tem-strokes-em-boa-forma-lily-allen-teatral-e-fka-twigs-alucinante.ghtml",
-        "desc": "Primavera Sound SP 2026: 1º dia tem Strokes em boa forma, Lily Allen teatral e FKA Twigs alucinante Divulgação Demorou, mas veio. Depois de dois anos sem novas edições, o Primavera…",
-        "fecha": "2026-12-06T03:19:16",
+        "titulo": "Cachorro que sumiu após ser levado a pet shop: vídeo mostra desespero de funcionários após cão escapar",
+        "enlace": "https://g1.globo.com/go/goias/noticia/2026/12/06/cachorro-que-sumiu-apos-ser-levado-a-pet-shop-video-mostra-desespero-de-funcionarios-apos-cao-escapar.ghtml",
+        "desc": "Família procura cachorro que fugiu de carro de pet shop Um vídeo de câmeras de segurança mostra o momento em que funcionários de um pet shop correm atrás de um cachorro da raça pin…",
+        "fecha": "2026-12-06T12:59:08",
         "fuente": "G1 Globo"
       },
       {
-        "titulo": "A onda azul",
-        "enlace": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/a-onda-azul.shtml",
-        "desc": "Para se ter uma ideia do tamanho da onda azul que deu maiorias ao Partido Democrata e à agenda cultural antirracista e anti-homofóbica, o condado de Orange (algo parecido com o mun…",
-        "fecha": "2026-12-05T23:00:00-03:00",
+        "titulo": "Tarcísio terá dez ex-integrantes do governo Bolsonaro no secretariado",
+        "enlace": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tarcisio-tera-dez-ex-integrantes-do-governo-bolsonaro-no-secretariado.shtml",
+        "desc": "Reeleito, o governador de São Paulo, Tarcísio de Freitas (Republicanos), terá dez nomes com passagem pelo governo de Jair Bolsonaro (2019?2022) em seu secretariado no segundo manda…",
+        "fecha": "2026-12-06T06:00:00-03:00",
         "fuente": "Folha SP"
       },
       {
-        "titulo": "Natal Magia movimenta Macaé com Vila do Noel e Águas Dançantes até janeiro",
-        "enlace": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/06/natal-magia-movimenta-macae-com-vila-do-noel-e-aguas-dancantes-ate-janeiro.ghtml",
-        "desc": "Vila do Noel reúne atrações gratuitas e temáticas na Praia Campista até o dia 3 de janeiro Arquivo Secom O Natal Magia 2026 segue encantando moradores e visitantes de Macaé com uma…",
-        "fecha": "2026-12-06T03:06:00",
+        "titulo": "Comércio de Itapetininga tem horário estendido durante as festas de fim de ano; veja programação",
+        "enlace": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/06/comercio-de-itapetininga-tem-horario-estendido-durante-as-festas-de-fim-de-ano-veja-programacao.ghtml",
+        "desc": "Rua Doutor Virgílio de Rezende, uma das mais movimentadas de Itapetininga (SP) Diogo Del Cistia/g1 Os estabelecimentos comerciais de Itapetininga (SP) passarão a funcionar em horár…",
+        "fecha": "2026-12-06T12:55:11",
         "fuente": "G1 Globo"
       }
     ],
     "nacional_jp": [
       {
-        "titulo": "Honda to promote 49-year-old Mahito Shikama to president",
-        "enlace": "https://www.japantimes.co.jp/business/2026/12/06/companies/honda-shikama-president/",
-        "desc": "Shikama is expected to take office on April 1, 2027, as the automaker is facing the challenge of rebuilding its management.",
-        "fecha": "2026-12-06T11:42:00+09:00",
+        "titulo": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
+        "enlace": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/",
+        "desc": "Schumer has faced questions about whether he could win another term in New York, with some Democrats demanding a change at the top.",
+        "fecha": "2026-12-06T21:26:00+09:00",
         "fuente": "Japan Times"
       },
       {
-        "titulo": "Japan to set ¥15 million income requirement for ‘Highly Skilled Professional’ visa",
-        "enlace": "https://www.japantimes.co.jp/news/2026/12/06/japan/politics/15-million-income-foreign-biz-managers/",
-        "desc": "The Immigration Services Agency is also planning new requirements for those in the academic research field.",
-        "fecha": "2026-12-06T10:47:00+09:00",
+        "titulo": "Takaichi defends makeup expenses in political funds report",
+        "enlace": "https://www.japantimes.co.jp/news/2026/12/06/japan/takaichi-defends-makeup-expenses/",
+        "desc": "Prime Minister Takaichi hired styling professionals to soften her perceived \"stern\" appearance and boost her appeal among female voters.",
+        "fecha": "2026-12-06T20:39:00+09:00",
         "fuente": "Japan Times"
       }
     ],
@@ -347,38 +332,38 @@
         "fuente": "El Mundo Internacional"
       },
       {
-        "titulo": "EEUU fusila a Nidal Hasan, autor de la matanza de 2009 en una base militar en Texas",
-        "enlace": "https://www.elconfidencial.com/mundo/2026-12-05/eeuu-fusila-nidal-hasan-matanza-fort-hood-texas_4479531/",
-        "desc": "El exmayor y psiquiatra militar ha sido ejecutado este sábado en Fort Hood tras rechazar el Supremo su último recurso. Es la primera pena capital militar en EEUU desde 1961 y el pr…",
-        "fecha": "2026-12-06T03:50:29.325996+00:00",
+        "titulo": "El líder demócrata en el Senado de EEUU no renovará su cargo después de chocar con la línea progresista del partido",
+        "enlace": "https://www.elconfidencial.com/mundo/2026-12-06/el-lider-democrata-en-el-senado-de-eeuu-no-renovara-su-cargo_4479600/",
+        "desc": "Chuck Schumer logró mantener su liderazgo en la Cámara Alta en una votación a puerta cerrada, pero ahora ha hecho saber que no mantendrá su cargo en 2028 tras acumular críticas por…",
+        "fecha": "2026-12-06T13:03:17.160019+00:00",
         "fuente": "El Confidencial Mundo"
       },
       {
-        "titulo": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
-        "enlace": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo?at_medium=RSS&at_campaign=rss",
-        "desc": "En tan solo unos años, el fabricante de chips se convirtió en una de las empresas tecnológicas más importantes del mundo. La BBC analiza su espectacular ascenso.",
-        "fecha": "2026-12-05T23:06:24+00:00",
+        "titulo": "Multitudes se congregan en Bondi Beach, Australia, para conmemorar el primer aniversario de un tiroteo masivo durante una celebración de Hanukkah",
+        "enlace": "https://www.bbc.com/mundo/articles/cm93rwrgn2eno?at_medium=RSS&at_campaign=rss",
+        "desc": "La congregación conmemora el ataque del 14 de diciembre de 2025, el peor tiroteo masivo en Australia en casi tres décadas, que dejó 15 muertos, entre ellos una niña de 10 años.",
+        "fecha": "2026-12-06T10:31:34+00:00",
         "fuente": "BBC Mundo"
       },
       {
-        "titulo": "Últimas noticias | 05 diciembre 2026 - Tarde",
-        "enlace": "https://es.euronews.com/video/2026/12/05/ultimas-noticias-05-diciembre-2026-tarde",
-        "desc": "Ponte al día con las noticias más importantes de Europa y el mundo este 05 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, via…",
-        "fecha": "2026-12-05T18:00:34+01:00",
+        "titulo": "Así se celebra la comunidad judía húngara el inicio de Janucá",
+        "enlace": "https://es.euronews.com/2026/12/06/asi-se-celebra-en-hungria-la-comunidad-judia-hungara-celebra-januca",
+        "desc": "La comunidad judía de Budapest encendió este año también, frente a la estación Nyugati, las primeras velas de la menorá festiva, la llamada janukiá, dando comienzo a Janucá.",
+        "fecha": "2026-12-06T12:52:40+01:00",
         "fuente": "Euronews ES"
       },
       {
-        "titulo": "US military executes Fort Hood attacker by firing squad",
-        "enlace": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-        "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-        "fecha": "2026-12-05T21:48:29+00:00",
+        "titulo": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+        "enlace": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+        "desc": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+        "fecha": "2026-12-06T10:51:18+00:00",
         "fuente": "BBC World"
       },
       {
-        "titulo": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
-        "enlace": "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base",
-        "desc": "GoPro footage shows Hamas fighters using a Gaza warehouse with World Central Kitchen aid boxes as a combat base, the IDF says, as U.N. pressure mounts.",
-        "fecha": "2026-12-05T15:18:25-05:00",
+        "titulo": "Netanyahu rival looks to secure leadership in final hours before deadline",
+        "enlace": "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline",
+        "desc": "Gadi Eisenkot sits at just 47 Knesset seats with hours left before Sunday&apos;s deadline, courting Haredi and Arab parties to oust Benjamin Netanyahu.",
+        "fecha": "2026-12-06T07:39:16-05:00",
         "fuente": "Fox News Mundo"
       },
       {
@@ -396,54 +381,54 @@
         "fuente": "El Mundo Internacional"
       },
       {
-        "titulo": "Crecen las exigencias de que se investigue al ICE tras otro tiroteo contra un hondureño en Estados Unidos",
-        "enlace": "https://www.elconfidencial.com/mundo/2026-12-05/crecen-las-exigencias-de-que-se-investigue-al-ice-tras-otro-tiroteo_4479503/",
-        "desc": "Defensores de los inmigrantes exigen una investigación sobre el incidente en el que un agente disparó e hirió a un inmigrante hondureño en San Antonio, Texas, este viernes cuando s…",
-        "fecha": "2026-12-06T03:50:29.326028+00:00",
+        "titulo": "Israel mata al líder del brazo armado de Hamás y a otras 3 personas en un ataque en Gaza",
+        "enlace": "https://www.elconfidencial.com/mundo/2026-12-06/ejercito-israeli-mata-jefe-hamas-1tps_4479534/",
+        "desc": "Dos proyectiles impactaron en un apartamento del barrio de Al Sahaba y causaron tres fallecidos adicionales, según Defensa y fuentes del hospital Al Shifa",
+        "fecha": "2026-12-06T13:03:17.160059+00:00",
         "fuente": "El Confidencial Mundo"
       }
     ],
     "internacional_en": [
       {
-        "titulo": "US military executes Fort Hood attacker by firing squad",
-        "enlace": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-        "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-        "fecha": "2026-12-05T21:48:29+00:00",
+        "titulo": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+        "enlace": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+        "desc": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+        "fecha": "2026-12-06T10:51:18+00:00",
         "fuente": "BBC World"
       },
       {
-        "titulo": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
-        "enlace": "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base",
-        "desc": "GoPro footage shows Hamas fighters using a Gaza warehouse with World Central Kitchen aid boxes as a combat base, the IDF says, as U.N. pressure mounts.",
-        "fecha": "2026-12-05T15:18:25-05:00",
+        "titulo": "Netanyahu rival looks to secure leadership in final hours before deadline",
+        "enlace": "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline",
+        "desc": "Gadi Eisenkot sits at just 47 Knesset seats with hours left before Sunday&apos;s deadline, courting Haredi and Arab parties to oust Benjamin Netanyahu.",
+        "fecha": "2026-12-06T07:39:16-05:00",
         "fuente": "Fox News"
       },
       {
-        "titulo": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
-        "enlace": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-        "desc": "",
-        "fecha": "2026-12-05T19:40:17+00:00",
+        "titulo": "Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says",
+        "enlace": "https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm",
+        "desc": "Europe has no intention of imposing a blockade on the Russian exclave of Kaliningrad, French Minister Jean-Noël Barrot said Sunday during a visit to neighbouring Lithuania. He dism…",
+        "fecha": "2026-12-06T12:45:25+00:00",
         "fuente": "France 24 EN"
       },
       {
-        "titulo": "Fort Hood terrorist Nidal Hasan declined final meal — but US granted dying request to comply with Islamic beliefs",
-        "enlace": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-refused-last-minute-accomodations-before-execution/",
-        "desc": "Fort Hood terrorist Nidal Hasan declined to feast on a last meal before he was shot to death at the same base he gunned down unsuspecting soldiers in a 2009.",
-        "fecha": "2026-12-05T22:42:09-05:00",
+        "titulo": "‘The Secret’ 20 years on — $300M sales, feuding gurus and lawsuits: ‘Blame isn’t a part of my life’",
+        "enlace": "https://nypost.com/2026/12/06/lifestyle/the-secret-20-years-on-300m-sales-feuding-gurus-and-lawsuits/",
+        "desc": "“The Universe did our marketing,” the Australian self-help guru told The Post, recalling what she would say when people asked about the film’s extraordinary success.",
+        "fecha": "2026-12-06T08:00:00-05:00",
         "fuente": "New York Post"
       },
       {
-        "titulo": "Human remains found after shark attack on surfer in Australia",
-        "enlace": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
-        "desc": "A surfboard was also found by the search and rescue operation launched after the reported shark attack.",
-        "fecha": "2026-12-06T03:50:33.433691+00:00",
+        "titulo": "German car industry lags in international comparison",
+        "enlace": "https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-rdf",
+        "desc": "Key German carmakers turned in losses in the third quarter, while international rivals have posted revenue rises, an analysis shows. The industry is facing a multitude of challenge…",
+        "fecha": "2026-12-06T13:03:23.985676+00:00",
         "fuente": "DW English"
       },
       {
-        "titulo": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
-        "enlace": "https://www.euronews.com/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
-        "desc": "Former US Army Major Nidal Hasan has been executed at Fort Hood, more than 17 years after killing 13 people in a shooting at the Texas military base.",
-        "fecha": "2026-12-05T21:40:07+01:00",
+        "titulo": "Turkish Cypriots head to the polls in pivotal parliamentary and local elections",
+        "enlace": "https://www.euronews.com/2026/12/06/turkish-cypriots-head-to-the-polls-in-pivotal-parliamentary-and-local-elections",
+        "desc": "The vote comes a year after Turkish Cypriots overwhelmingly elected Tufan Erhürman as president of the self-declared territory in the island's north. Erhürman is a pro-reunificatio…",
+        "fecha": "2026-12-06T13:35:36+01:00",
         "fuente": "Euronews EN"
       },
       {
@@ -454,28 +439,63 @@
         "fuente": "OAN"
       },
       {
-        "titulo": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "enlace": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-        "fecha": "2026-12-06T03:21:21+00:00",
+        "titulo": "Hamas military chief killed in overnight Gaza strike",
+        "enlace": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "desc": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+        "fecha": "2026-12-06T12:17:02+00:00",
         "fuente": "BBC World"
       },
       {
-        "titulo": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
-        "enlace": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
-        "desc": "Barrick Mining confirmed a deadly attack on its Reko Diq gold project in Balochistan, Pakistan, and officials say dozens of workers remain held hostage.",
-        "fecha": "2026-12-05T11:18:46-05:00",
+        "titulo": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
+        "enlace": "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base",
+        "desc": "GoPro footage shows Hamas fighters using a Gaza warehouse with World Central Kitchen aid boxes as a combat base, the IDF says, as U.N. pressure mounts.",
+        "fecha": "2026-12-05T15:18:25-05:00",
         "fuente": "Fox News"
       },
       {
-        "titulo": "Food fighters & the French feast police",
-        "enlace": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
-        "desc": "The “Giant Banquet that makes France Dance” is the strap line of the Canon Francais, a french touring banquet company that goes up and down the country organising feasts for thousa…",
-        "fecha": "2026-12-05T19:27:20+00:00",
+        "titulo": "Premier League: Chelsea impress in victory over 10-man Liverpool",
+        "enlace": "https://www.france24.com/en/tv-shows/sports/20261206-premier-league-chelsea-impress-in-victory-over-10-man-liverpool",
+        "desc": "Chelsea registered successive Premier League wins for the first time since mid-October by beating 10-man Liverpool at Stamford Bridge (3-0).",
+        "fecha": "2026-12-06T10:51:55+00:00",
         "fuente": "France 24 EN"
       }
     ],
     "internacional_fr": [
+      {
+        "titulo": "«J’ai choisi de devenir mercenaire pour l’aventure» : le récit de l’incroyable vie de Richard Rouget, alias «Sanders»",
+        "enlace": "https://www.lefigaro.fr/international/j-ai-choisi-de-devenir-mercenaire-pour-l-aventure-le-recit-de-l-incroyable-vie-de-richard-rouget-alias-sanders-20261206",
+        "desc": "PORTRAIT - L’ancien mercenaire en Afrique et en Irak raconte sa vie mouvementée dans un livre coécrit avec son ami Jean-Louis Tremblais, ex-grand reporter au Fig Mag. Un document é…",
+        "fecha": "2026-12-06T12:00:00+01:00",
+        "fuente": "Le Figaro Monde"
+      },
+      {
+        "titulo": "Venezuela : le convoi de l'opposante Machado caillassé, Rodriguez appelle au calme",
+        "enlace": "https://www.france24.com/fr/vid%C3%A9o/20261206-venezuela-le-convoi-de-l-opposante-machado-caillass%C3%A9-rodriguez-appelle-au-calme",
+        "desc": "Le convoi de la dirigeante d'opposition Maria Corina Machado a été caillassé samedi 5 décembre durant un déplacement dans l'ouest du Venezuela pour réclamer des élections libres dè…",
+        "fecha": "2026-12-06T12:25:14+00:00",
+        "fuente": "France 24 FR"
+      },
+      {
+        "titulo": "L'Europe n'a pas l'intention d'isoler Kaliningrad, dit le chef de la diplomatie française",
+        "enlace": "https://www.rfi.fr/fr/europe/20261206-l-europe-n-a-pas-l-intention-d-isoler-kaliningrad-dit-le-chef-de-la-diplomatie-fran%C3%A7aise",
+        "desc": "Les Européens n'ont pas l'intention d'isoler l'exclave russe de Kaliningrad et ne nourrissent aucune ambition territoriale sur le continent, a déclaré, dimanche 6 décembre 2026, en…",
+        "fecha": "2026-12-06T12:33:12+00:00",
+        "fuente": "RFI"
+      },
+      {
+        "titulo": "L’info du jour | 6 décembre 2026 - Mi-journée",
+        "enlace": "https://fr.euronews.com/video/2026/12/06/linfo-du-jour-6-decembre-2026-mi-journee",
+        "desc": "Suivez les derniers développements de l'actualité en Europe et dans le monde en ce 6 décembre 2026. Retrouvez les dernières infos sur la politique, l'économie, la culture et le div…",
+        "fecha": "2026-12-06T12:00:53+01:00",
+        "fuente": "Euronews FR"
+      },
+      {
+        "titulo": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+        "enlace": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+        "desc": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+        "fecha": "2026-12-06T10:51:18+00:00",
+        "fuente": "BBC World EN"
+      },
       {
         "titulo": "« Ce sera toujours mieux qu’ici » : à Cuba, le prix exorbitant de la résistance aux sanctions de Donald Trump",
         "enlace": "https://www.lefigaro.fr/international/ce-sera-toujours-mieux-qu-ici-a-cuba-le-prix-exorbitant-de-la-resistance-aux-sanctions-de-donald-trump-20261205",
@@ -484,212 +504,163 @@
         "fuente": "Le Figaro Monde"
       },
       {
-        "titulo": "Sénégal : Diomaye Faye au chevet des familles après le drame de Bargny",
-        "enlace": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-s%C3%A9n%C3%A9gal-diomaye-faye-au-chevet-des-familles-apr%C3%A8s-le-drame-de-bargny",
-        "desc": "Le Sénégal est confronté à l'un des drames migratoires les plus meurtriers de son histoire récente. Après la mort d'environ 200 personnes qui tentaient de rejoindre l'Europe par la…",
-        "fecha": "2026-12-05T22:48:04+00:00",
+        "titulo": "Après \"Papicha\" et \"Houria\", Mounia Meddour est de retour avec \"Malika\"",
+        "enlace": "https://www.france24.com/fr/vid%C3%A9o/20261206-apr%C3%A8s-papicha-et-houria-mounia-meddour-est-de-retour-avec-malika",
+        "desc": "Elle a décroché un César pour son premier film, \"Papicha\", en 2020. Depuis, elle n'a pas cessé de filmer des femmes libres qui, chacune à leur manière, ont trouvé dans l'art un esp…",
+        "fecha": "2026-12-06T11:51:16+00:00",
         "fuente": "France 24 FR"
       },
       {
-        "titulo": "États-Unis: l'auteur de la tuerie de la base de Fort Hood a été exécuté par un peloton de l'armée, une première depuis 1945",
-        "enlace": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-un-peloton-d-ex%C3%A9cution-de-l-arm%C3%A9e-a-fusill%C3%A9-l-auteur-de-la-tuerie-de-la-base-de-fort-hood",
-        "desc": "L'auteur d'un attentat mortel contre des soldats étatsuniens sur une base militaire du Texas en 2009 a été exécuté samedi 5 décembre par fusillade d'un peloton d'exécution, une pre…",
-        "fecha": "2026-12-05T19:40:21+00:00",
+        "titulo": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
+        "enlace": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms",
+        "desc": "L'Organisation mondiale de la santé (OMS) a averti, dimanche 6 décembre, que l'escalade de la violence en République démocratique du Congo rendait « presque impossible » la lutte c…",
+        "fecha": "2026-12-06T12:06:06+00:00",
         "fuente": "RFI"
       },
       {
-        "titulo": "L’info du jour | 5 décembre 2026 - Soir",
-        "enlace": "https://fr.euronews.com/video/2026/12/05/linfo-du-jour-5-decembre-2026-soir",
-        "desc": "Suivez les derniers développements de l'actualité en Europe et dans le monde en ce 5 décembre 2026. Retrouvez les dernières infos sur la politique, l'économie, la culture et le div…",
-        "fecha": "2026-12-05T18:00:35+01:00",
+        "titulo": "Israël affirme avoir tué le chef militaire du Hamas à Gaza",
+        "enlace": "https://fr.euronews.com/2026/12/06/israel-affirme-avoir-vise-nafez-sabih-chef-de-la-branche-militaire-du-hamas-a-gaza",
+        "desc": "Nafez Sabih est le cinquième chef de la branche militaire du Hamas à avoir été ciblé depuis le début de la guerre à Gaza, en octobre 2023.",
+        "fecha": "2026-12-06T08:55:07+01:00",
         "fuente": "Euronews FR"
       },
       {
-        "titulo": "US military executes Fort Hood attacker by firing squad",
-        "enlace": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-        "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-        "fecha": "2026-12-05T21:48:29+00:00",
-        "fuente": "BBC World EN"
-      },
-      {
-        "titulo": "Ancien officier des Bérets verts, à l’origine du «Signalgate»… Qui est Mike Waltz, le nouveau porte-parole de la Maison-Blanche ?",
-        "enlace": "https://www.lefigaro.fr/international/ancien-officier-des-berets-verts-a-l-origine-du-signalgate-qui-est-mike-waltz-le-nouveau-porte-parole-de-la-maison-blanche-20261205",
-        "desc": "L’Ambassadeur des États-Unis à l’ONU, qui avait perdu son poste de Conseiller à la Sécurité nationale après le scandale du Signalgate en mai 2025, prendra ses fonctions le 1er janv…",
-        "fecha": "2026-12-05T17:26:00+01:00",
-        "fuente": "Le Figaro Monde"
-      },
-      {
-        "titulo": "Afrique : du marché au supermarché, comment évoluent nos habitudes de consommation ?",
-        "enlace": "https://www.france24.com/fr/vid%C3%A9o/20261205-afrique-du-march%C3%A9-au-supermarch%C3%A9-comment-%C3%A9voluent-nos-habitudes-de-consommation",
-        "desc": "Du panier du marché au caddie du supermarché, les habitudes de consommation évoluent en Afrique. Urbanisation, émergence des classes moyennes, mondialisation des modes de vie : les…",
-        "fecha": "2026-12-05T22:17:41+00:00",
-        "fuente": "France 24 FR"
-      },
-      {
-        "titulo": "Présidentielle en Gambie: après un vote dans le calme et marqué par l’affluence, place au décompte",
-        "enlace": "https://www.rfi.fr/fr/afrique/20261205-pr%C3%A9sidentielle-en-gambie-apr%C3%A8s-un-vote-dans-le-calme-et-marqu%C3%A9-par-l-affluence-place-au-d%C3%A9compte",
-        "desc": "Les Gambiens étaient appelés aux urnes samedi 5 décembre pour désigner leur président pour cinq ans. Ils devaient choisir entre sept candidats, dont le président sortant Adama Barr…",
-        "fecha": "2026-12-05T21:28:12+00:00",
-        "fuente": "RFI"
-      },
-      {
-        "titulo": "Mark Carney va recevoir le prix Charlemagne pour le renforcement des liens Canada-UE",
-        "enlace": "https://fr.euronews.com/2026/12/05/mark-carney-va-recevoir-le-prix-charlemagne-pour-le-renforcement-des-liens-canada-ue",
-        "desc": "Baptisé d'après le souverain franc Charlemagne, ce prix annuel récompense les personnes ayant apporté une contribution importante à l'unité et à la coopération européennes.",
-        "fecha": "2026-12-05T14:59:42+01:00",
-        "fuente": "Euronews FR"
-      },
-      {
-        "titulo": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "enlace": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-        "fecha": "2026-12-06T03:21:21+00:00",
+        "titulo": "Hamas military chief killed in overnight Gaza strike",
+        "enlace": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "desc": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+        "fecha": "2026-12-06T12:17:02+00:00",
         "fuente": "BBC World EN"
       }
     ],
     "internacional_de": [
       {
-        "titulo": "New York City: Proteste nach tödlicher U-Bahn-Attacke auf Chinesen Jie Cai Liang",
-        "enlace": "https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang-a-d2641ce8-1691-4300-bdca-f4d5d1fc8422#ref=rss",
-        "desc": "Drei Minderjährige haben einen chinesischen Einwanderer in einer New Yorker U-Bahn brutal angegriffen, der Mann erlag seinen Verletzungen. Jetzt sind Tausende Menschen in der Stadt…",
-        "fecha": "2026-12-06T04:10:00+01:00",
+        "titulo": "KI und Tod: Mein Vater nahm sich vor 42 Jahren das Leben - jetzt beantwortet er endlich meine Fragen",
+        "enlace": "https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen-a-91b8f9e3-6db2-4045-bab0-43abecfd9efd#ref=rss",
+        "desc": "Ich war 16, als mein Vater sein Auto gegen einen Baum steuerte. Zunächst durfte ich nicht darüber sprechen. Nun habe ich eine KI mit seinen Daten gefüttert.",
+        "fecha": "2026-12-06T13:54:00+01:00",
         "fuente": "Der Spiegel"
       },
       {
-        "titulo": "Todesstrafe weltweit: Wo Hinrichtungen 2026 zunehmen",
-        "enlace": "https://www.dw.com/de/todesstrafe-weltweit-wo-hinrichtungen-2026-zunehmen/a-76583746?maca=de-rss-de-all-1119-rdf",
-        "desc": "Nach der Erschießung des Amokläufers von Fort Hood ist die Todesstrafe wieder in den Fokus geraten. Dabei gibt es globale Trends: Wo werden Hinrichtungen vollstreckt und wo nimmt d…",
-        "fecha": "2026-12-06T03:50:36.764134+00:00",
+        "titulo": "Erbe der Geschichte: Endlose Suche nach Vermissten in Lateinamerika",
+        "enlace": "https://www.dw.com/de/erbe-der-geschichte-endlose-suche-nach-vermissten-in-lateinamerika/a-80142816?maca=de-rss-de-all-1119-rdf",
+        "desc": "Tausende Menschen sind in Argentinien, Kolumbien und Mexiko verschwunden. Die Täter müssen kaum mit Strafverfolgung rechnen. Die Suche nach den Vermissten lastet vor allem auf den …",
+        "fecha": "2026-12-06T13:03:28.738447+00:00",
         "fuente": "DW Deutsch"
       },
       {
-        "titulo": "Nachrichten des Tages | 5. Dezember 2026 - Abendausgabe",
-        "enlace": "https://de.euronews.com/video/2026/12/05/nachrichten-des-tages-5-dezember-2026-abendausgabe",
-        "desc": "Informieren Sie sich über das aktuelle Geschehen in Europa und der Welt an diesem 5. Dezember 2026 - Politik, Wirtschaft, Unterhaltung, Kultur und Reisen.",
-        "fecha": "2026-12-05T18:00:11+01:00",
+        "titulo": "Nachrichten des Tages | 6. Dezember 2026 - Mittagsausgabe",
+        "enlace": "https://de.euronews.com/video/2026/12/06/nachrichten-des-tages-6-dezember-2026-mittagsausgabe",
+        "desc": "Informieren Sie sich über das aktuelle Geschehen in Europa und der Welt an diesem 6. Dezember 2026 - Politik, Wirtschaft, Unterhaltung, Kultur und Reisen.",
+        "fecha": "2026-12-06T12:00:26+01:00",
         "fuente": "Euronews DE"
       },
       {
-        "titulo": "US military executes Fort Hood attacker by firing squad",
-        "enlace": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-        "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-        "fecha": "2026-12-05T21:48:29+00:00",
+        "titulo": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+        "enlace": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+        "desc": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+        "fecha": "2026-12-06T10:51:18+00:00",
         "fuente": "BBC World EN"
       },
       {
-        "titulo": "Ukraine-Krieg: Russland greift laut Wolodymyr Selenskyj vor Weihnachtsbaum in Saporischschja an",
-        "enlace": "https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an-a-f22130ed-e1a0-44a2-864c-16ffb7793631#ref=rss",
-        "desc": "Der ukrainische Präsident spricht von einem »äußerst zynischen russischen Angriff«: In Saporischschja schlug demnach eine Kampfdrohne ein, als Menschen vor einem Weihnachtsbaum pos…",
-        "fecha": "2026-12-06T03:24:00+01:00",
+        "titulo": "G20-Gipfel in den USA: Wolodymyr Selenskyj nach eigenen Angaben nicht eingeladen",
+        "enlace": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen-a-c94dfbe9-2ea7-4026-aeb3-6f6436f22c02#ref=rss",
+        "desc": "»Er hat Putin eingeladen. Und Putin kommt nicht.« Der ukrainische Präsident Wolodymyr Selenskyj wird nicht zum Gipfeltreffen der G20-Länder reisen – und kann sich eine Spitze gegen…",
+        "fecha": "2026-12-06T13:51:00+01:00",
         "fuente": "Der Spiegel"
       },
       {
-        "titulo": "Förderung der rechtsextremen europäischen ESN auf dem Prüfstand",
-        "enlace": "https://www.dw.com/de/förderung-der-rechtsextremen-europäischen-esn-auf-dem-prüfstand/a-80149360?maca=de-rss-de-all-1119-rdf",
-        "desc": "Das rechtsextreme Parteienbündnis Europa der Souveränen Nationen (ESN) hat nach Einschätzung eines EU-Expertengremiums gegen die Grundwerte der Europäischen Union verstoßen. Ihr kö…",
-        "fecha": "2026-12-06T03:50:36.764173+00:00",
+        "titulo": "Steinmeier setzt auf Vertrauensbildung im Nahen Osten",
+        "enlace": "https://www.dw.com/de/steinmeier-setzt-auf-vertrauensbildung-im-nahen-osten/a-80152243?maca=de-rss-de-all-1119-rdf",
+        "desc": "Einst trug der KSZE-Prozess zur Entspannung im Kalten Krieg zwischen Ost und West bei. Im Nahen Osten wirbt der Bundespräsident für ein ähnliches Vorgehen.",
+        "fecha": "2026-12-06T13:03:28.738484+00:00",
         "fuente": "DW Deutsch"
       },
       {
-        "titulo": "Trump ernennt UN-Botschafter Mike Waltz zum Sprecher des Weißen Hauses",
-        "enlace": "https://de.euronews.com/2026/12/05/trump-botschafter-mike-waltz-sprecher-weisses-haus",
-        "desc": "Trump muss sich auf einen Kongress einstellen, der von Demokraten kontrolliert wird. Der neu zusammengesetzte Kongress plant Ermittlungen gegen Trump.",
-        "fecha": "2026-12-05T16:32:52+01:00",
+        "titulo": "Israel greift erneut Hamas-Militärchef an – Nafez Sabih offenbar in Gaza getötet",
+        "enlace": "https://de.euronews.com/2026/12/06/israel-greift-erneut-hamas-militarchef-an-nafez-sabih-offenbar-in-gaza-getotet",
+        "desc": "Bei einem israelischen Luftangriff auf ein Wohngebäude in Gaza-Stadt ist nach israelischen Angaben Hamas-Militärchef Nafez Sabih getötet worden. Er ist bereits der fünfte Kommandeu…",
+        "fecha": "2026-12-06T10:24:31+01:00",
         "fuente": "Euronews DE"
       },
       {
-        "titulo": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "enlace": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-        "fecha": "2026-12-06T03:21:21+00:00",
+        "titulo": "Hamas military chief killed in overnight Gaza strike",
+        "enlace": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "desc": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+        "fecha": "2026-12-06T12:17:02+00:00",
         "fuente": "BBC World EN"
       }
     ],
     "internacional_it": [
       {
-        "titulo": "La Corte penale resiste all’assalto di Trump e Putin. Uno scudo Ue per salvarla",
-        "enlace": "https://www.repubblica.it/esteri/2026/12/06/news/corte_penale_trump_putin_scudo_ue-425775538/?rss",
-        "desc": "All’Aia l’assemblea degli Stati parte: “Cpi temuta perché difende la giustizia”. Da aprile scatta il blocco dei fondi Usa, si cerca soluzione. In piazza una catena umana",
-        "fecha": "2026-12-06T01:00:00+01:00",
-        "fuente": "La Repubblica"
-      },
-      {
-        "titulo": "Le notizie del giorno | 05 dicembre 2026 - Serale",
-        "enlace": "https://it.euronews.com/video/2026/12/05/le-notizie-del-giorno-05-dicembre-2026-serale",
-        "desc": "Segui l'attualità dall'Europa e dal mondo del 05 dicembre 2026. Ricevi le ultime notizie su economia, spettacolo, politica, cultura, viaggi.",
-        "fecha": "2026-12-05T18:00:21+01:00",
+        "titulo": "Le notizie del giorno | 06 dicembre 2026 - Pomeridiane",
+        "enlace": "https://it.euronews.com/video/2026/12/06/le-notizie-del-giorno-06-dicembre-2026-pomeridiane",
+        "desc": "Segui l'attualità dall'Europa e dal mondo del 06 dicembre 2026. Ricevi le ultime notizie su economia, spettacolo, politica, cultura, viaggi.",
+        "fecha": "2026-12-06T12:00:15+01:00",
         "fuente": "Euronews IT"
       },
       {
-        "titulo": "US military executes Fort Hood attacker by firing squad",
-        "enlace": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-        "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-        "fecha": "2026-12-05T21:48:29+00:00",
+        "titulo": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+        "enlace": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+        "desc": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+        "fecha": "2026-12-06T10:51:18+00:00",
         "fuente": "BBC World EN"
       },
       {
-        "titulo": "Le purghe infinite di Xi: con il leader di Shanghai cadono anche gli amici",
-        "enlace": "https://www.repubblica.it/esteri/2026/12/06/news/purghe_xi_epurazioni_pechino-425775088/?rss",
-        "desc": "Sono caduti nella rete quattro membri su 24 del Politburo, l’organo direttivo del Partito. Non accadeva dalla Rivoluzione culturale di Mao",
-        "fecha": "2026-12-06T00:01:00+01:00",
-        "fuente": "La Repubblica"
-      },
-      {
-        "titulo": "Mark Carney riceverà il premio Carlo Magno per i legami Canada-UE",
-        "enlace": "https://it.euronews.com/2026/12/05/mark-carney-ricevera-il-premio-carlo-magno-per-i-legami-canada-ue",
-        "desc": "Intitolato al sovrano franco Carlo Magno, il premio annuale riconosce le persone che hanno dato un contributo significativo all'unità e alla cooperazione europee",
-        "fecha": "2026-12-05T15:16:03+01:00",
+        "titulo": "Israele: colpito a Gaza Nafez Sabih, capo dell'ala militare di Hamas",
+        "enlace": "https://it.euronews.com/2026/12/06/israele-colpito-a-gaza-nafez-sabih-capo-dellala-militare-di-hamas",
+        "desc": "Nafez Sabih è il quinto capo dell'ala militare di Hamas a essere preso di mira dall'inizio della guerra a Gaza, scoppiata nell'ottobre 2023.",
+        "fecha": "2026-12-06T09:26:25+01:00",
         "fuente": "Euronews IT"
       },
       {
-        "titulo": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "enlace": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-        "fecha": "2026-12-06T03:21:21+00:00",
+        "titulo": "Hamas military chief killed in overnight Gaza strike",
+        "enlace": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "desc": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+        "fecha": "2026-12-06T12:17:02+00:00",
         "fuente": "BBC World EN"
       }
     ],
     "internacional_pt": [
       {
-        "titulo": "3h Mau tempo nos Açores: aviso amarelo prolongado",
-        "enlace": "https://www.rtp.pt/noticias/noticiario-antena1/3h-mau-tempo-nos-acores-aviso-amarelo-prolongado_a1_1783674",
-        "desc": "",
-        "fecha": "2026-12-06T03:15:02+00:00",
+        "titulo": "Centros de dados consumirem muita água \"é um mito\"",
+        "enlace": "https://www.rtp.pt/noticias/conversa-capital/centros-de-dados-consumirem-muita-agua-e-um-mito_v1783418",
+        "desc": "O presidente da Portugal DC, que representa as empresas que detêm os Centros de Dados, garante que essas infraestruturas não consomem tanta água como tem sido veiculado.",
+        "fecha": "2026-12-06T13:02:21+00:00",
         "fuente": "RTP Notícias"
       },
       {
-        "titulo": "As notícias das 3h",
-        "enlace": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2516/",
-        "desc": "As notícias na Rádio Observador. Aconteça o que acontecer.",
-        "fecha": "2026-12-06T03:16:08+00:00",
+        "titulo": "Mangione recusa ser \"herói\" e defesa pede 25 anos de prisão",
+        "enlace": "https://observador.pt/2026/12/06/luigi-mangione-que-matou-ceo-da-unitedhealthcare-recusa-imagem-de-heroi-defesa-pede-25-anos-de-prisao/",
+        "desc": "Defesa de Luigi Mangione enviou documento à juíza federal Margaret a pedir uma pena de prisão não superior a 25 anos. Jovem que matou CEO da UnitedHealthcare diz-se arrependido e r…",
+        "fecha": "2026-12-06T13:02:37+00:00",
         "fuente": "Observador"
       },
       {
-        "titulo": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
-        "enlace": "https://www.bbc.com/portuguese/articles/cw23jekdnmexo?at_medium=RSS&at_campaign=rss",
-        "desc": "Enquanto novas infecções cresceram 25% na América Latina entre 2010 e 2025, o Brasil registrou, pela primeira vez em 40 anos, queda simultânea de novas infecções, casos de aids e m…",
-        "fecha": "2026-12-05T17:47:07+00:00",
+        "titulo": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
+        "enlace": "https://www.bbc.com/portuguese/articles/c6rrgqner9zpo?at_medium=RSS&at_campaign=rss",
+        "desc": "Pequim conseguiu manter uma presença marcante na América Latina, muitas vezes de forma discreta, apesar das tentativas dos EUA de limitá-la.",
+        "fecha": "2026-12-06T11:00:38+00:00",
         "fuente": "BBC Brasil"
       },
       {
-        "titulo": "2h Benfica vence Nacional por 4-0",
-        "enlace": "https://www.rtp.pt/noticias/noticiario-antena1/2h-benfica-vence-nacional-por-4-0_a1_1783671",
-        "desc": "",
-        "fecha": "2026-12-06T02:16:02+00:00",
+        "titulo": "Hamas confirma a morte do chefe militar do grupo num ataque israelita em Gaza",
+        "enlace": "https://www.rtp.pt/noticias/mundo/hamas-confirma-a-morte-do-chefe-militar-do-grupo-num-ataque-israelita-em-gaza_n1783724",
+        "desc": "Um alto responsável do Hamas confirmou hoje a morte do chefe militar do grupo islamita palestiniano num ataque israelita, noticiou a imprensa internacional.",
+        "fecha": "2026-12-06T12:41:10+00:00",
         "fuente": "RTP Notícias"
       },
       {
-        "titulo": "2h. Carneiro diz que AD desconhece dificuldades das pessoas",
-        "enlace": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2489/",
-        "desc": "O secretário geral do PS já tinha acusado o governo de não ser sensível aos problemas das pessoas. Ainda, o Benfica venceu o Nacional por 4-0.",
-        "fecha": "2026-12-06T02:13:47+00:00",
+        "titulo": "Como a Megaspeed assumiu papel central em caso geopolítico",
+        "enlace": "https://observador.pt/especiais/de-spin-off-de-jogos-as-suspeitas-de-desvio-de-chips-da-nvidia-como-a-desconhecida-megaspeed-assumiu-o-papel-central-num-caso-geopolitico/",
+        "desc": "A Megaspeed está sediada em Singapura, mas tem presença também na Malásia, Tailândia e Indonésia",
+        "fecha": "2026-12-06T13:00:48+00:00",
         "fuente": "Observador"
       },
       {
-        "titulo": "O que está por trás da ascensão de churrascarias na Coreia do Norte?",
-        "enlace": "https://www.bbc.com/portuguese/articles/cwx2e4kk2re6o?at_medium=RSS&at_campaign=rss",
-        "desc": "A proliferação de novas churrascarias sinaliza o surgimento de uma classe consumidora e a recuperação da economia na Coreia do Norte. Mas de onde vem esse movimento?",
-        "fecha": "2026-12-05T22:22:56+00:00",
+        "titulo": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
+        "enlace": "https://www.bbc.com/portuguese/articles/cm3wgl6zj2pvo?at_medium=RSS&at_campaign=rss",
+        "desc": "Livro de João Goulart Filho e do jornalista Alex Solnik reúne indícios de que Jango teria sido envenenado em uma ação da ditadura brasileira com apoio de regimes vizinhos.",
+        "fecha": "2026-12-06T12:11:57+00:00",
         "fuente": "BBC Brasil"
       }
     ],
@@ -702,24 +673,24 @@
         "fuente": "Marca"
       },
       {
-        "titulo": "4-1: El Barça de las rotaciones no da opción al Celta",
-        "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259614/barca-rotaciones-no-da-opcion-celta.html",
-        "desc": "E l Barça de las rotaciones no falló&nbsp; y arrolló al Celta con una nueva goleada que comenzó Gavi , en un acto de justicia divina, y que acabó de decantarse cuando, al filo de l…",
-        "fecha": "2026-12-05T23:01:07+01:00",
+        "titulo": "Pedri, diez días de baja como mínimo, se pierde el Barça-City",
+        "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261206/1004259851/pedri-diez-dias-baja-minimo-pierde-barca-city.html",
+        "desc": "Mazazo para Hansi Flick antes del Barça-Manchester City de este martes (21 h.). Pedri González acabó el partido ante el Celta de Vigo con molestias en la parte superior del muslo, …",
+        "fecha": "2026-12-06T13:37:42+01:00",
         "fuente": "Mundo Deportivo"
       },
       {
-        "titulo": "Qué ha pasado hoy en la Liga Endesa: Pleno de victorias a domicilio en la jornada del sábado",
-        "enlace": "https://www.gigantes.com/liga-endesa/que-ha-pasado-hoy-jornada10-acb-2026/",
-        "desc": "Esto ha ocurrido en el inicio de la jornada La entrada Qué ha pasado hoy en la Liga Endesa: Pleno de victorias a domicilio en la jornada del sábado se publicó primero en Gigantes d…",
-        "fecha": "2026-12-05T21:57:21+00:00",
+        "titulo": "La interesante reflexión de Gala Mestres sobre la maternidad y el regreso a las canchas",
+        "enlace": "https://www.gigantes.com/liga-femenina/gala-mestres-reflexion-maternidad/",
+        "desc": "La jugadora del BAXI Ferrol brilló ante Movistar Estudiantes unos meses después de su maternidad y dejó unas interesantes frases La entrada La interesante reflexión de Gala Mestres…",
+        "fecha": "2026-12-06T11:40:10+00:00",
         "fuente": "Gigantes Basket"
       },
       {
-        "titulo": "Chaos, confusion and a game that nearly didn't happen",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-        "desc": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-        "fecha": "2026-12-05T22:58:35+00:00",
+        "titulo": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+        "desc": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+        "fecha": "2026-12-06T11:59:19+00:00",
         "fuente": "BBC Sport EN"
       },
       {
@@ -730,70 +701,70 @@
         "fuente": "Marca"
       },
       {
-        "titulo": "El 1x1 del FC Barcelona ante el Celta",
-        "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259542/1x1-fc-barcelona-celta.html",
+        "titulo": "FIATC Girona - Barça, en directo",
+        "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20261206/1004259568/basquet-girona-barca-directo-liga-endesa-baloncesto.html",
         "desc": "",
-        "fecha": "2026-12-05T23:07:40+01:00",
+        "fecha": "2026-12-06T11:48:37+01:00",
         "fuente": "Mundo Deportivo"
       },
       {
-        "titulo": "El Surne Bilbao firma la máxima anotación de su historia con un exhibición ante el Monbus Obradoiro",
-        "enlace": "https://www.gigantes.com/liga-endesa/record-anotador-surne-bilbao-obradoiro/",
-        "desc": "Partido de récord de los de Jaume Ponsarnau La entrada El Surne Bilbao firma la máxima anotación de su historia con un exhibición ante el Monbus Obradoiro se publicó primero en Gig…",
-        "fecha": "2026-12-05T21:49:09+00:00",
+        "titulo": "Quién es Jalen Adams, el anotador que llega al Asisa Joventut desde China",
+        "enlace": "https://www.gigantes.com/liga-endesa/quien-es-jalen-adams-anotador-llega-joventut-china/",
+        "desc": "Llega desde China después de pasar por numerosos equipos La entrada Quién es Jalen Adams, el anotador que llega al Asisa Joventut desde China se publicó primero en Gigantes del Bas…",
+        "fecha": "2026-12-06T09:36:50+00:00",
         "fuente": "Gigantes Basket"
       },
       {
-        "titulo": "Wiegman building England 2.0 as World Cup beckons",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-        "desc": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-        "fecha": "2026-12-05T19:31:15+00:00",
+        "titulo": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
+        "desc": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.",
+        "fecha": "2026-12-06T06:23:39+00:00",
         "fuente": "BBC Sport EN"
       }
     ],
     "deportes_en": [
       {
-        "titulo": "Chaos, confusion and a game that nearly didn't happen",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-        "desc": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-        "fecha": "2026-12-05T22:58:35+00:00",
+        "titulo": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+        "desc": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+        "fecha": "2026-12-06T11:59:19+00:00",
         "fuente": "BBC Sport"
       },
       {
-        "titulo": "Trump to face world champion and new No 1 Wu in Sunday's UK final",
-        "enlace": "https://www.skysports.com/snooker/news/12040/13620324/uk-championship-snooker-semi-finals-judd-trump-into-sixth-final-will-play-world-champion-and-new-no-1-wu-yize",
-        "desc": "Judd Trump is into his third straight UK Championship final and a sixth in total with the two-time winner to meet reigning world champion and new world No 1 Wu Yize in Sunday's sho…",
-        "fecha": "2026-12-06T00:30:00+00:00",
+        "titulo": "Everton vs Fulham team news as Dibling returns LIVE!",
+        "enlace": "https://www.skysports.com/football/everton-vs-fulham/live/559578",
+        "desc": "",
+        "fecha": "2026-12-03T11:21:00+00:00",
         "fuente": "Sky Sports"
       },
       {
-        "titulo": "Wiegman building England 2.0 as World Cup beckons",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-        "desc": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-        "fecha": "2026-12-05T19:31:15+00:00",
+        "titulo": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
+        "desc": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.",
+        "fecha": "2026-12-06T06:23:39+00:00",
         "fuente": "BBC Sport"
       },
       {
-        "titulo": "Euro latest: Gordon scores and Raphinha brings up 100th Barcelona goal in win",
-        "enlace": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+        "titulo": "Livramento starts for Magpies | Sunderland without Brobbey LIVE!",
+        "enlace": "https://www.skysports.com/football/newcastle-united-vs-sunderland/live/559581",
         "desc": "",
-        "fecha": "2026-12-05T22:35:00+00:00",
+        "fecha": "2026-12-06T12:20:00+00:00",
         "fuente": "Sky Sports"
       }
     ],
     "deportes_fr": [
       {
-        "titulo": "Chaos, confusion and a game that nearly didn't happen",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-        "desc": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-        "fecha": "2026-12-05T22:58:35+00:00",
+        "titulo": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+        "desc": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+        "fecha": "2026-12-06T11:59:19+00:00",
         "fuente": "BBC Sport EN"
       },
       {
-        "titulo": "Wiegman building England 2.0 as World Cup beckons",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-        "desc": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-        "fecha": "2026-12-05T19:31:15+00:00",
+        "titulo": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
+        "desc": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.",
+        "fecha": "2026-12-06T06:23:39+00:00",
         "fuente": "BBC Sport EN"
       }
     ],
@@ -802,44 +773,44 @@
         "titulo": "Zukunft des Schachsports: schneller Denken statt Dauergrübeln",
         "enlace": "https://www.dw.com/de/zukunft-des-schachsports-schneller-denken-statt-dauergrübeln/a-80104612?maca=de-rss-de-sport-4020-rdf",
         "desc": "Die Schach-WM 2026 findet in einer Bibliothek statt - ohne Publikum, aber vor 500.000 Online-Zuschauern. Der Schach-Weltverband will das Spiel durch neue , schnellere Varianten att…",
-        "fecha": "2026-12-06T03:50:50.167629+00:00",
+        "fecha": "2026-12-06T13:03:45.447987+00:00",
         "fuente": "DW Sport"
       },
       {
-        "titulo": "Chaos, confusion and a game that nearly didn't happen",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-        "desc": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-        "fecha": "2026-12-05T22:58:35+00:00",
+        "titulo": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+        "desc": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+        "fecha": "2026-12-06T11:59:19+00:00",
         "fuente": "BBC Sport EN"
       },
       {
         "titulo": "\"Junge Wilde\" aus Asien im Duell: Wer wird Schach-Weltmeister 2026?",
         "enlace": "https://www.dw.com/de/junge-wilde-aus-asien-im-duell-wer-wird-schach-weltmeister-2026/a-80000090?maca=de-rss-de-sport-4020-rdf",
         "desc": "Indiens Titelverteidiger Gukesh Dommaraju gegen Herausforderer Jakhovir Sindarov aus Usbeskistan: Bis Mitte Dezember ringen zwei junge Großmeister in Genf um die Schachkrone. Dass …",
-        "fecha": "2026-12-06T03:50:50.167657+00:00",
+        "fecha": "2026-12-06T13:03:45.448023+00:00",
         "fuente": "DW Sport"
       },
       {
-        "titulo": "Wiegman building England 2.0 as World Cup beckons",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-        "desc": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-        "fecha": "2026-12-05T19:31:15+00:00",
+        "titulo": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
+        "desc": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.",
+        "fecha": "2026-12-06T06:23:39+00:00",
         "fuente": "BBC Sport EN"
       }
     ],
     "deportes_it": [
       {
-        "titulo": "Chaos, confusion and a game that nearly didn't happen",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-        "desc": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-        "fecha": "2026-12-05T22:58:35+00:00",
+        "titulo": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+        "desc": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+        "fecha": "2026-12-06T11:59:19+00:00",
         "fuente": "BBC Sport EN"
       },
       {
-        "titulo": "Wiegman building England 2.0 as World Cup beckons",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-        "desc": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-        "fecha": "2026-12-05T19:31:15+00:00",
+        "titulo": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
+        "desc": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.",
+        "fecha": "2026-12-06T06:23:39+00:00",
         "fuente": "BBC Sport EN"
       }
     ],
@@ -860,24 +831,24 @@
         "fuente": "El Mundo Ciencia"
       },
       {
-        "titulo": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
-        "enlace": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo?at_medium=RSS&at_campaign=rss",
-        "desc": "En tan solo unos años, el fabricante de chips se convirtió en una de las empresas tecnológicas más importantes del mundo. La BBC analiza su espectacular ascenso.",
-        "fecha": "2026-12-05T23:06:24+00:00",
+        "titulo": "Multitudes se congregan en Bondi Beach, Australia, para conmemorar el primer aniversario de un tiroteo masivo durante una celebración de Hanukkah",
+        "enlace": "https://www.bbc.com/mundo/articles/cm93rwrgn2eno?at_medium=RSS&at_campaign=rss",
+        "desc": "La congregación conmemora el ataque del 14 de diciembre de 2025, el peor tiroteo masivo en Australia en casi tres décadas, que dejó 15 muertos, entre ellos una niña de 10 años.",
+        "fecha": "2026-12-06T10:31:34+00:00",
         "fuente": "BBC Ciencia ES"
       },
       {
         "titulo": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
         "enlace": "https://www.nature.com/articles/d41586-026-03994-0",
         "desc": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga …",
-        "fecha": "2026-12-06T03:51:00.065364+00:00",
+        "fecha": "2026-12-06T13:03:56.138540+00:00",
         "fuente": "Nature EN"
       },
       {
-        "titulo": "APOD: 2026 December 5 – MESSENGER’s First Day",
-        "enlace": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-        "desc": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!…",
-        "fecha": "2026-12-05T05:05:00+00:00",
+        "titulo": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+        "enlace": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+        "desc": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the …",
+        "fecha": "2026-12-06T05:05:00+00:00",
         "fuente": "NASA EN"
       },
       {
@@ -895,24 +866,24 @@
         "fuente": "El Mundo Ciencia"
       },
       {
-        "titulo": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
-        "enlace": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
-        "desc": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldad…",
-        "fecha": "2026-12-05T20:44:07+00:00",
+        "titulo": "Por qué no hay una palabra que signifique \"por favor\" en los idiomas nórdicos",
+        "enlace": "https://www.bbc.com/mundo/articles/ck9qzxyp5x2xo?at_medium=RSS&at_campaign=rss",
+        "desc": "Que no tengan una palabra específica no significa que la corrección y los buenos modales no sean apreciados en Suecia, Finlandia, Noruega y Dinamarca.",
+        "fecha": "2026-12-06T10:00:06+00:00",
         "fuente": "BBC Ciencia ES"
       },
       {
         "titulo": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
         "enlace": "https://www.nature.com/articles/s41586-026-11503-6",
         "desc": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-        "fecha": "2026-12-06T03:51:00.065398+00:00",
+        "fecha": "2026-12-06T13:03:56.138581+00:00",
         "fuente": "Nature EN"
       },
       {
-        "titulo": "Sols 5091-5096: The Little Camera That Could",
-        "enlace": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-        "desc": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small…",
-        "fecha": "2026-12-05T00:20:06+00:00",
+        "titulo": "APOD: 2026 December 5 – MESSENGER’s First Day",
+        "enlace": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+        "desc": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!…",
+        "fecha": "2026-12-05T05:05:00+00:00",
         "fuente": "NASA EN"
       }
     ],
@@ -921,14 +892,14 @@
         "titulo": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
         "enlace": "https://www.nature.com/articles/d41586-026-03994-0",
         "desc": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga …",
-        "fecha": "2026-12-06T03:51:03.374499+00:00",
+        "fecha": "2026-12-06T13:04:00.037794+00:00",
         "fuente": "Nature"
       },
       {
         "titulo": "A good shake makes bubbles unpoppable, engineers discover",
         "enlace": "https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover",
         "desc": "Bubbles made of water and other liquids can last for days—even when poked and prodded",
-        "fecha": "2026-12-06T03:51:03.807330+00:00",
+        "fecha": "2026-12-06T13:04:00.177655+00:00",
         "fuente": "Science"
       },
       {
@@ -946,49 +917,63 @@
         "fuente": "MIT Tech Review"
       },
       {
-        "titulo": "US official: China tested a new kind of space weapon nobody else has",
-        "enlace": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-        "desc": "\"China appears to have done something the United States has not done.\"",
-        "fecha": "2026-12-05T20:24:32+00:00",
+        "titulo": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+        "enlace": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+        "desc": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+        "fecha": "2026-12-06T12:15:42+00:00",
         "fuente": "Ars Technica"
       },
       {
-        "titulo": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
-        "enlace": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
-        "desc": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their …",
-        "fecha": "2026-12-05T20:30:01-05:00",
+        "titulo": "Tiny chest plates identify a whip spider family's first known fossils",
+        "enlace": "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html",
+        "desc": "The grasping arms of two whip spiders preserved in Brazilian limestone bristle with spines. Living members of their family have spines that form a pincer near the tip of each arm, …",
+        "fecha": "2026-12-06T07:00:01-05:00",
         "fuente": "Phys.org"
       },
       {
-        "titulo": "APOD: 2026 December 5 – MESSENGER’s First Day",
-        "enlace": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-        "desc": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!…",
-        "fecha": "2026-12-05T05:05:00+00:00",
+        "titulo": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+        "enlace": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+        "desc": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the …",
+        "fecha": "2026-12-06T05:05:00+00:00",
         "fuente": "NASA"
       },
       {
-        "titulo": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-        "enlace": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-        "desc": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dem…",
-        "fecha": "2026-12-04T13:28:02-05:00",
+        "titulo": "A hidden and potentially curable cause of high blood pressure may affect millions",
+        "enlace": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+        "desc": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative…",
+        "fecha": "2026-12-05T18:50:41-05:00",
         "fuente": "Science Daily"
       },
       {
         "titulo": "Five celestial events to look out for this winter",
         "enlace": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
         "desc": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
-        "fecha": "2026-12-06T00:49:54+00:00",
+        "fecha": "2026-12-06T09:49:06+00:00",
         "fuente": "BBC Science"
       },
       {
         "titulo": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
         "enlace": "https://www.nature.com/articles/s41586-026-11503-6",
         "desc": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-        "fecha": "2026-12-06T03:51:03.374530+00:00",
+        "fecha": "2026-12-06T13:04:00.037833+00:00",
         "fuente": "Nature"
       }
     ],
     "ciencia_fr": [
+      {
+        "titulo": "L’Europe à la conquête de son indépendance spatiale",
+        "enlace": "https://www.sciencesetavenir.fr/espace/bientot-des-astronautes-europeens-sans-dependre-de-la-nasa_196277?xtor=RSS-9",
+        "desc": "Longtemps&nbsp;dépendante des États-Unis pour ses missions spatiales, l’Union européenne veut désormais voler de ses propres ailes. Les récentes décisions de la NASA accélèrent cet…",
+        "fecha": "2026-12-06T09:00:00+00:00",
+        "fuente": "Sciences et Avenir"
+      },
+      {
+        "titulo": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+        "enlace": "https://www.nature.com/articles/d41586-026-03994-0",
+        "desc": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga …",
+        "fecha": "2026-12-06T13:04:04.995679+00:00",
+        "fuente": "Nature EN"
+      },
       {
         "titulo": "Sépultures : quand les morts effrayaient les vivants",
         "enlace": "https://www.sciencesetavenir.fr/archeo-paleo/sepultures-quand-les-morts-effrayaient-les-vivants_196286?xtor=RSS-4",
@@ -997,24 +982,10 @@
         "fuente": "Sciences et Avenir"
       },
       {
-        "titulo": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-        "enlace": "https://www.nature.com/articles/d41586-026-03994-0",
-        "desc": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga …",
-        "fecha": "2026-12-06T03:51:07.593073+00:00",
-        "fuente": "Nature EN"
-      },
-      {
-        "titulo": "Santé mentale, l’invisible fardeau de nos aînés",
-        "enlace": "https://www.sciencesetavenir.fr/sante/sante-mentale-l-invisible-fardeau-de-nos-aines_196284?xtor=RSS-16",
-        "desc": "Après soixante-dix ans, une personne sur sept vit avec un trouble mental. Souvent banalisée aggravée par l'isolement, cette souffrance reste taboue, même chez les premiers concerné…",
-        "fecha": "2026-12-05T09:00:00+00:00",
-        "fuente": "Sciences et Avenir"
-      },
-      {
         "titulo": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
         "enlace": "https://www.nature.com/articles/s41586-026-11503-6",
         "desc": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-        "fecha": "2026-12-06T03:51:07.593110+00:00",
+        "fecha": "2026-12-06T13:04:04.995718+00:00",
         "fuente": "Nature EN"
       }
     ],
@@ -1023,28 +994,28 @@
         "titulo": "Satelliten-Krieg? Was Weltall-Waffen können",
         "enlace": "https://www.dw.com/de/satelliten-krieg-was-weltall-waffen-können/a-80142489?maca=de-rss-de-wissenschaft-4019-rdf",
         "desc": "USA, Russland, China und jetzt auch Deutschland: Immer mehr Länder wollen im Weltraum aufrüsten. Warum Satelliten die Hauptziele sind und wie die Waffen sich unterscheiden.",
-        "fecha": "2026-12-06T03:51:10.164492+00:00",
+        "fecha": "2026-12-06T13:04:08.157952+00:00",
         "fuente": "DW Wissen"
       },
       {
         "titulo": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
         "enlace": "https://www.nature.com/articles/d41586-026-03994-0",
         "desc": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga …",
-        "fecha": "2026-12-06T03:51:10.264364+00:00",
+        "fecha": "2026-12-06T13:04:08.249140+00:00",
         "fuente": "Nature EN"
       },
       {
         "titulo": "Ist Tränengas für Frauen besonders gefährlich?",
         "enlace": "https://www.dw.com/de/ist-tränengas-für-frauen-besonders-gefährlich/a-80128617?maca=de-rss-de-wissenschaft-4019-rdf",
         "desc": "Krämpfe, Blutungen und sogar Fehlgeburten: Nicht nur bei den Protesten in Frankreich hat Tränengas offenbar vielen Frauen teils schwer geschadet. Wird die Gefahr von CS-Gas untersc…",
-        "fecha": "2026-12-06T03:51:10.164522+00:00",
+        "fecha": "2026-12-06T13:04:08.157984+00:00",
         "fuente": "DW Wissen"
       },
       {
         "titulo": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
         "enlace": "https://www.nature.com/articles/s41586-026-11503-6",
         "desc": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-        "fecha": "2026-12-06T03:51:10.264397+00:00",
+        "fecha": "2026-12-06T13:04:08.249179+00:00",
         "fuente": "Nature EN"
       }
     ],
@@ -1053,44 +1024,44 @@
         "titulo": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
         "enlace": "https://www.nature.com/articles/d41586-026-03994-0",
         "desc": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga …",
-        "fecha": "2026-12-06T03:51:13.219997+00:00",
+        "fecha": "2026-12-06T13:04:11.804142+00:00",
         "fuente": "Nature EN"
       },
       {
         "titulo": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
         "enlace": "https://www.nature.com/articles/s41586-026-11503-6",
         "desc": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-        "fecha": "2026-12-06T03:51:13.220032+00:00",
+        "fecha": "2026-12-06T13:04:11.804181+00:00",
         "fuente": "Nature EN"
       }
     ],
     "ciencia_pt": [
       {
-        "titulo": "As notícias das 3h",
-        "enlace": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2516/",
-        "desc": "As notícias na Rádio Observador. Aconteça o que acontecer.",
-        "fecha": "2026-12-06T03:16:08+00:00",
+        "titulo": "Mangione recusa ser \"herói\" e defesa pede 25 anos de prisão",
+        "enlace": "https://observador.pt/2026/12/06/luigi-mangione-que-matou-ceo-da-unitedhealthcare-recusa-imagem-de-heroi-defesa-pede-25-anos-de-prisao/",
+        "desc": "Defesa de Luigi Mangione enviou documento à juíza federal Margaret a pedir uma pena de prisão não superior a 25 anos. Jovem que matou CEO da UnitedHealthcare diz-se arrependido e r…",
+        "fecha": "2026-12-06T13:02:37+00:00",
         "fuente": "Observador Tech"
       },
       {
-        "titulo": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
-        "enlace": "https://www.bbc.com/portuguese/articles/cw23jekdnmexo?at_medium=RSS&at_campaign=rss",
-        "desc": "Enquanto novas infecções cresceram 25% na América Latina entre 2010 e 2025, o Brasil registrou, pela primeira vez em 40 anos, queda simultânea de novas infecções, casos de aids e m…",
-        "fecha": "2026-12-05T17:47:07+00:00",
+        "titulo": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
+        "enlace": "https://www.bbc.com/portuguese/articles/c6rrgqner9zpo?at_medium=RSS&at_campaign=rss",
+        "desc": "Pequim conseguiu manter uma presença marcante na América Latina, muitas vezes de forma discreta, apesar das tentativas dos EUA de limitá-la.",
+        "fecha": "2026-12-06T11:00:38+00:00",
         "fuente": "BBC Brasil Tec"
       },
       {
-        "titulo": "2h. Carneiro diz que AD desconhece dificuldades das pessoas",
-        "enlace": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2489/",
-        "desc": "O secretário geral do PS já tinha acusado o governo de não ser sensível aos problemas das pessoas. Ainda, o Benfica venceu o Nacional por 4-0.",
-        "fecha": "2026-12-06T02:13:47+00:00",
+        "titulo": "Como a Megaspeed assumiu papel central em caso geopolítico",
+        "enlace": "https://observador.pt/especiais/de-spin-off-de-jogos-as-suspeitas-de-desvio-de-chips-da-nvidia-como-a-desconhecida-megaspeed-assumiu-o-papel-central-num-caso-geopolitico/",
+        "desc": "A Megaspeed está sediada em Singapura, mas tem presença também na Malásia, Tailândia e Indonésia",
+        "fecha": "2026-12-06T13:00:48+00:00",
         "fuente": "Observador Tech"
       },
       {
-        "titulo": "O que está por trás da ascensão de churrascarias na Coreia do Norte?",
-        "enlace": "https://www.bbc.com/portuguese/articles/cwx2e4kk2re6o?at_medium=RSS&at_campaign=rss",
-        "desc": "A proliferação de novas churrascarias sinaliza o surgimento de uma classe consumidora e a recuperação da economia na Coreia do Norte. Mas de onde vem esse movimento?",
-        "fecha": "2026-12-05T22:22:56+00:00",
+        "titulo": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
+        "enlace": "https://www.bbc.com/portuguese/articles/cm3wgl6zj2pvo?at_medium=RSS&at_campaign=rss",
+        "desc": "Livro de João Goulart Filho e do jornalista Alex Solnik reúne indícios de que Jango teria sido envenenado em uma ação da ditadura brasileira com apoio de regimes vizinhos.",
+        "fecha": "2026-12-06T12:11:57+00:00",
         "fuente": "BBC Brasil Tec"
       }
     ],
@@ -1099,21 +1070,21 @@
         "titulo": "Tressis hace dos fichajes en Abanca para abrir nueva oficina en A Coruña y ampliar presencia en Galicia",
         "enlace": "https://www.elconfidencial.com/mercados/2026-12-04/tressis-fichajes-abanca-galicia-abre-oficina-a-coruna-1hms_4479006/",
         "desc": "Paula Roibás Martínez y María Pita Apesteguía dirigirán el nuevo centro, tras más de dos décadas asesorando a grandes patrimonios en la comunidad",
-        "fecha": "2026-12-06T03:51:17.563242+00:00",
+        "fecha": "2026-12-06T13:04:18.208463+00:00",
         "fuente": "El Confidencial Eco"
       },
       {
-        "titulo": "El sector textil hace saltar las alarmas para la campaña de invierno por la inflación",
-        "enlace": "https://www.abc.es/economia/sector-textil-saltar-alarmas-campana-invierno-inflacion-20261206011524-nt.html",
-        "desc": "El sector textil español se encuentra en un peliaguado «sí pero no». A nivel de negocio ha encontrado cierta estabilidad, los objetivos y estrategias parecen evidentes por las diná…",
-        "fecha": "2026-12-06T01:15:24+01:00",
+        "titulo": "Los robots tendrán un impacto económico enorme",
+        "enlace": "https://www.abc.es/economia/robots-impacto-economico-enorme-20261206124830-nt.html",
+        "desc": "Los robots humanoides captan la imaginación de una forma en que los chatbots no pueden. Así que los futuristas llevan mucho tiempo decepcionados por el fracaso de la humanidad a la…",
+        "fecha": "2026-12-06T12:48:30+01:00",
         "fuente": "ABC Economía"
       },
       {
-        "titulo": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
-        "desc": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related As…",
-        "fecha": "2026-12-06T01:00:00+00:00",
+        "titulo": "Could Change Affordable Housing in America",
+        "enlace": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
+        "desc": "In Denver, something unexpected is happening: market-rate apartments are renting for less than subsidized affordable housing units, leaving government-supported properties with ris…",
+        "fecha": "2026-12-06T13:00:37+00:00",
         "fuente": "Bloomberg"
       },
       {
@@ -1127,21 +1098,21 @@
         "titulo": "Citi rebaja su recomendación sobre la bolsa española por la debilidad de los resultados",
         "enlace": "https://www.elconfidencial.com/mercados/2026-12-04/citi-rebaja-bolsa-espanola-1hms_4478978/",
         "desc": "El banco calcula que el beneficio por acción en la bolsa española crecerá un 9% en 2027, muy por debajo de otros mercados como Países Bajos (19%), Alemania (15%) y Suecia (15%)",
-        "fecha": "2026-12-06T03:51:17.563272+00:00",
+        "fecha": "2026-12-06T13:04:18.208500+00:00",
         "fuente": "El Confidencial Eco"
       },
       {
-        "titulo": "Decálogo para abaratar tu declaración de la Renta antes de que finalice el año",
-        "enlace": "https://www.abc.es/economia/decalogo-abaratar-declaracion-renta-finalice-ano-20261206011510-nt.html",
-        "desc": "El año 2026 se acerca a su fin pero en estos días que restan para cambiar de calendario los contribuyentes aún disponen de margen para tratar de ahorrarse un buen puñado de euros a…",
-        "fecha": "2026-12-06T01:15:10+01:00",
+        "titulo": "Los Premios Dr. Fleming reconocen la excelencia, la vocación y el compromiso de ocho referentes de la sanidad",
+        "enlace": "https://www.abc.es/economia/premios-fleming-reconocen-excelencia-vocacion-compromiso-ocho-20261206104758-nt.html",
+        "desc": "La excelencia sanitaria tiene muchas formas: investigar, diagnosticar, operar, acompañar, rehabilitar, innovar y, sobre todo, cuidar. Bajo esta filosofía, la Sociedad Europea celeb…",
+        "fecha": "2026-12-06T10:47:58+01:00",
         "fuente": "ABC Economía"
       },
       {
-        "titulo": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
-        "desc": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase…",
-        "fecha": "2026-12-06T00:13:07+00:00",
+        "titulo": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
+        "desc": "Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadli…",
+        "fecha": "2026-12-06T12:24:01+00:00",
         "fuente": "Bloomberg"
       },
       {
@@ -1154,17 +1125,17 @@
     ],
     "economia_en": [
       {
-        "titulo": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
-        "desc": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related As…",
-        "fecha": "2026-12-06T01:00:00+00:00",
+        "titulo": "Could Change Affordable Housing in America",
+        "enlace": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
+        "desc": "In Denver, something unexpected is happening: market-rate apartments are renting for less than subsidized affordable housing units, leaving government-supported properties with ris…",
+        "fecha": "2026-12-06T13:00:37+00:00",
         "fuente": "Bloomberg"
       },
       {
-        "titulo": "Economist warns homeowners of risky borrowing habit that could leave them in a financial bind",
-        "enlace": "https://www.foxbusiness.com/media/economist-warns-homeowners-risky-borrowing-habit-could-leave-them-financial-bind",
-        "desc": "Economist E.J. Antoni warns that homeowners who treat their homes like a &quot;piggy bank&quot; could face financial trouble if property values fall",
-        "fecha": "2026-12-05T07:00:18-05:00",
+        "titulo": "CEO SUNDAY: L.L.Bean boss shares the parenting lesson behind his leadership style",
+        "enlace": "https://www.foxbusiness.com/business-leaders/ceo-sunday-l-l-bean-boss-shares-parenting-lesson-behind-his-leadership-style",
+        "desc": "L.L.Bean CEO Greg Elder reflects on his retail career, the Maine outdoor brand’s store expansion strategy and how fatherhood shaped his leadership.",
+        "fecha": "2026-12-06T07:00:08-05:00",
         "fuente": "Fox Business"
       },
       {
@@ -1182,17 +1153,17 @@
         "fuente": "The Economist"
       },
       {
-        "titulo": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
-        "desc": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase…",
-        "fecha": "2026-12-06T00:13:07+00:00",
+        "titulo": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
+        "desc": "Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadli…",
+        "fecha": "2026-12-06T12:24:01+00:00",
         "fuente": "Bloomberg"
       },
       {
-        "titulo": "Edmunds names its top-rated vehicles for 2027; see which models won",
-        "enlace": "https://www.foxbusiness.com/lifestyle/edmunds-names-its-top-rated-vehicles-2027-see-which-models-won",
-        "desc": "Find out which models won Edmunds&apos; 2027 Top Rated Awards and made the 16-vehicle recommended list as car buyers balance sticker prices and everyday utility.",
-        "fecha": "2026-12-05T07:00:16-05:00",
+        "titulo": "Iconic Los Angeles restaurant Roscoe's House of Chicken 'N Waffles suspends all operations after 50 years",
+        "enlace": "https://www.foxbusiness.com/lifestyle/iconic-los-angeles-restaurant-roscoes-house-chicken-n-waffles-suspends-all-operations-after-50-years",
+        "desc": "Roscoe&apos;s House of Chicken &apos;N Waffles suspends all operations after 50 years, closing its six Los Angeles-area soul food locations until further notice.",
+        "fecha": "2026-12-06T02:11:28-05:00",
         "fuente": "Fox Business"
       },
       {
@@ -1212,93 +1183,93 @@
     ],
     "economia_fr": [
       {
-        "titulo": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
-        "desc": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related As…",
-        "fecha": "2026-12-06T01:00:00+00:00",
+        "titulo": "Could Change Affordable Housing in America",
+        "enlace": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
+        "desc": "In Denver, something unexpected is happening: market-rate apartments are renting for less than subsidized affordable housing units, leaving government-supported properties with ris…",
+        "fecha": "2026-12-06T13:00:37+00:00",
         "fuente": "Bloomberg EN"
       },
       {
-        "titulo": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
-        "desc": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase…",
-        "fecha": "2026-12-06T00:13:07+00:00",
+        "titulo": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
+        "desc": "Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadli…",
+        "fecha": "2026-12-06T12:24:01+00:00",
         "fuente": "Bloomberg EN"
       }
     ],
     "economia_de": [
       {
-        "titulo": "Versorgung: Vor der Reform: Deutlich mehr neue Pflege-Anträge",
-        "enlace": "https://www.handelsblatt.com/politik/deutschland/versorgung-vor-der-reform-deutlich-mehr-neue-pflege-antraege/100275379.html",
-        "desc": "Bei der Pflegeversicherung sind Einsparungen in Sicht - und damit auch Folgen für Menschen, die künftig überhaupt erst Pflegeleistungen erhalten möchten. Viele kümmern sich deshalb…",
-        "fecha": "2026-12-06T03:15:04+00:00",
+        "titulo": "Reformpläne: Koalition streitet weiter über geplante Rentenreform",
+        "enlace": "https://www.handelsblatt.com/politik/deutschland/reformplaene-koalition-streitet-weiter-ueber-geplante-rentenreform/100275436.html",
+        "desc": "Die Regierung streitet über die Rente – und wollte dann eigentlich nur noch einen Kompromiss in das ansonsten fertige Reformgesetz schreiben. Doch es hakt weiter und die Zeit wird …",
+        "fecha": "2026-12-06T12:19:58+00:00",
         "fuente": "Handelsblatt"
       },
       {
-        "titulo": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
-        "desc": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related As…",
-        "fecha": "2026-12-06T01:00:00+00:00",
+        "titulo": "Could Change Affordable Housing in America",
+        "enlace": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
+        "desc": "In Denver, something unexpected is happening: market-rate apartments are renting for less than subsidized affordable housing units, leaving government-supported properties with ris…",
+        "fecha": "2026-12-06T13:00:37+00:00",
         "fuente": "Bloomberg EN"
       },
       {
-        "titulo": "Rechtsstreit in Karlsruhe: Welche Signalwirkung das Urteil zur dm-Versandapotheke hat",
-        "enlace": "https://www.handelsblatt.com/politik/deutschland/rechtsstreit-in-karlsruhe-welche-signalwirkung-das-urteil-zur-dm-versandapotheke-hat/100275377.html",
-        "desc": "Darf ein Drogeriekonzern Medikamente online verkaufen, ohne den Patientenschutz zu gefährden? Das Urteil zu dm-med könnte auch für andere Händler und Versandapotheken zum Wegweiser…",
-        "fecha": "2026-12-06T03:00:07+00:00",
+        "titulo": "BYD: Kommt der neue Volks-Wagen aus China?",
+        "enlace": "https://www.handelsblatt.com/unternehmen/industrie/byd-das-steckt-hinter-der-rasanten-expansion-in-deutschland/100275186.html",
+        "desc": "BYD verkauft in Deutschland schon so viele E-Autos wie Tesla. Und positioniert jetzt die Luxusmarke Denza am Markt. Die Hintergründe des chinesischen Triumphzugs – und seine Opfer.",
+        "fecha": "2026-12-06T11:28:53+00:00",
         "fuente": "Handelsblatt"
       },
       {
-        "titulo": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
-        "desc": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase…",
-        "fecha": "2026-12-06T00:13:07+00:00",
+        "titulo": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
+        "desc": "Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadli…",
+        "fecha": "2026-12-06T12:24:01+00:00",
         "fuente": "Bloomberg EN"
       }
     ],
     "economia_it": [
       {
-        "titulo": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
-        "desc": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related As…",
-        "fecha": "2026-12-06T01:00:00+00:00",
+        "titulo": "Could Change Affordable Housing in America",
+        "enlace": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
+        "desc": "In Denver, something unexpected is happening: market-rate apartments are renting for less than subsidized affordable housing units, leaving government-supported properties with ris…",
+        "fecha": "2026-12-06T13:00:37+00:00",
         "fuente": "Bloomberg EN"
       },
       {
-        "titulo": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
-        "desc": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase…",
-        "fecha": "2026-12-06T00:13:07+00:00",
+        "titulo": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
+        "desc": "Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadli…",
+        "fecha": "2026-12-06T12:24:01+00:00",
         "fuente": "Bloomberg EN"
       }
     ],
     "economia_pt": [
       {
-        "titulo": "\"Portugal pode ter uma posição de charneira\" nos centros de dados",
-        "enlace": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/promo-cc-21h-portugal-pode-ter-uma-posicao-de-charneira-nos-centros-de-dados",
-        "desc": "A garantia é deixada pelo presidente da Portugal DC, que explica que o regulamento para os centros de dados vai permitir apenas licenciamentos mais rápidos, com zonas específicas d…",
-        "fecha": "2026-12-05T21:00:00+00:00",
+        "titulo": "\"Vamos chegar à conclusão que 2035 é a data para Alcochete abrir\". Governo mantém divergência com ANA",
+        "enlace": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/vamos-chegar-a-conclusao-que-2035-e-a-data-para-alcochete-abrir-governo-mantem-divergencia-com-ana",
+        "desc": "O Governo não está disponível para atrasar a abertura de Alcochete e mantém a data de abertura do novo aeroporto em 2035, ainda que o secretário de Estado das Infraestruturas recon…",
+        "fecha": "2026-12-06T12:32:00+00:00",
         "fuente": "Jornal de Negócios"
       },
       {
-        "titulo": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
-        "desc": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related As…",
-        "fecha": "2026-12-06T01:00:00+00:00",
+        "titulo": "Could Change Affordable Housing in America",
+        "enlace": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
+        "desc": "In Denver, something unexpected is happening: market-rate apartments are renting for less than subsidized affordable housing units, leaving government-supported properties with ris…",
+        "fecha": "2026-12-06T13:00:37+00:00",
         "fuente": "Bloomberg EN"
       },
       {
-        "titulo": "Microcubo de antigo engenheiro da Bosch emprega 40 pessoas com imaginação musical",
-        "enlace": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/microcubo-de-antigo-engenheiro-da-bosch-emprega-40-pessoas-com-imaginacao-musical",
-        "desc": "A empresa de soluções de mobiliário urbano, com sede em Gaia e fábrica na Póvoa de Varzim, foi a responsável pelo desenvolvimento, produção e instalação dos 26 instrumentos musicai…",
-        "fecha": "2026-12-05T20:31:00+00:00",
+        "titulo": "Filme tuga",
+        "enlace": "https://www.jornaldenegocios.pt/opiniao/colunistas/manuel-falcao/detalhe/filme-tuga",
+        "desc": "Na semana passada, assistimos a um fenómeno raro: os líderes dos dois maiores partidos da oposição suicidaram-se em simultâneo e deram nova esperança de vida ao primeiro-ministro.",
+        "fecha": "2026-12-06T12:30:00+00:00",
         "fuente": "Jornal de Negócios"
       },
       {
-        "titulo": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
-        "desc": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase…",
-        "fecha": "2026-12-06T00:13:07+00:00",
+        "titulo": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
+        "desc": "Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadli…",
+        "fecha": "2026-12-06T12:24:01+00:00",
         "fuente": "Bloomberg EN"
       }
     ]
