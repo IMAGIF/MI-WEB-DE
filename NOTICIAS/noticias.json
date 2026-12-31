@@ -1,12 +1,61 @@
 {
-  "actualizado": "2026-12-31T07:49:49.220853+00:00",
+  "actualizado": "2026-12-31T16:08:05.691235+00:00",
   "secciones": {
     "nacional_es": [
       {
-        "titulo": "Recorrido de la San Silvestre Vallecana 2026, kilómetro a kilómetro: dónde ganar tiempo y en qué punto empieza la cuesta de la Albufera",
-        "enlace": "https://www.abc.es/espana/madrid/recorrido-san-silvestre-vallecana-2026-kilometro-kilometro-20261231040000-nt.html",
-        "desc": "Antes de comerse las doce uvas, miles de corredores despedirán el 2026 recorriendo las calles de Madrid en una de las citas más multitudinarias del calendario del atletismo popular…",
-        "fecha": "2026-12-31T08:37:26+01:00",
+        "titulo": "El Consorcio Provincial de Bomberos de Toledo cierra 2026 con la incorporación de 17 efectivos",
+        "enlace": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/consorcio-provincial-bomberos-toledo-cierra-2026-incorporacion-20261231165838-nt.html",
+        "desc": "El Consorcio Provincial de Extinción de Incendios y Salvamento de Toledo (CPEIS) cierra el año con la incorporación de 17 nuevos bomberos, que han tomado posesión de sus plazas tra…",
+        "fecha": "2026-12-31T16:58:38+01:00",
+        "fuente": "ABC"
+      },
+      {
+        "titulo": "Ni los millones de la UE ni la buena sintonía de Moncloa: Marruecos sigue teniendo la llave de la frontera sur",
+        "enlace": "https://www.elmundo.es/espana/2026/12/31/6b3551f2fc6c83d4158b45bd.html",
+        "desc": "Desde ámbitos de Inteligencia y policiales se ha repetido hasta la saciedad que Rabat utiliza como poder blando, y a veces no tan blando, su condición de zona de paso de la migraci…",
+        "fecha": "2026-12-31T00:00:18+01:00",
+        "fuente": "El Mundo"
+      },
+      {
+        "titulo": "La estrategia de la Fiscalía en el caso Begoña: reconocerá el papel de la asesora, pero defenderá que no era ilegal",
+        "enlace": "https://www.libertaddigital.com/espana/2026-12-31/la-estrategia-de-la-fiscalia-en-el-caso-begona-reconocera-el-papel-de-la-asesora-pero-defendera-que-no-era-ilegal-7511367/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+        "desc": "Reconoce que el &quot;legítimo propietario&quot; del software es la Universidad Complutense, pero justifica que las acusadas no se lucraron con el programa.",
+        "fecha": "2026-12-31T06:24:23+01:00",
+        "fuente": "Libertad Digital"
+      },
+      {
+        "titulo": "Javier Ruiz y Sarah Santaolalla cierran 2026 con un 3,6% de cuota en La Séptima",
+        "enlace": "https://theobjective.com/medios/television/2026-12-31/javier-ruiz-sarah-santaolalla-la-septima-audiencia-2026/",
+        "desc": "El canal La Séptima, bajo sospecha por la concesión de su licencia de TDT, cierra su primero año con un 3,6% de cuota de pantalla en [&#8230;]",
+        "fecha": "2026-12-31T16:03:56+00:00",
+        "fuente": "The Objective"
+      },
+      {
+        "titulo": "Page afirma que Castilla-La Mancha tiene la conciencia tranquila y cumple con la Constitución",
+        "enlace": "https://www.elconfidencial.com/espana/2026-12-31/garcia-page-castilla-la-mancha-1tps_4496866/",
+        "desc": "En su intervención institucional, el dirigente regional reivindica la atención sanitaria, educativa y social, y elogia la respuesta ciudadana ante la tragedia ferroviaria",
+        "fecha": "2026-12-31T16:08:06.380920+00:00",
+        "fuente": "El Confidencial"
+      },
+      {
+        "titulo": "Las siete mejores fotografías deportivas que deja el 2026: Ferran, Márquez, Anunoby…",
+        "enlace": "https://okdiario.com/deportes/siete-mejores-fotografias-deportivas-que-deja-2026-ferran-marquez-anunoby-21458954",
+        "desc": "El deporte, como siempre, no ha estado exento de emociones en 2026 y, sobre todo, de grandes fotografías. El Mundial de Fútbol acaparó desde el principio todos los focos, aunque el…",
+        "fecha": "2026-12-31T17:00:30+01:00",
+        "fuente": "OKDiario"
+      },
+      {
+        "titulo": "ERC, BNG y Compromís boicotean la ronda de consultas de Feijóo en solidaridad con Bildu: \"Nadie debería ir\"",
+        "enlace": "https://www.elespanol.com/espana/politica/20261231/erc-bng-boicotean-ronda-consultas-feijoo-solidaridad-bildu-ningun-partido-deberia-acudir/1003744512668_0.html",
+        "desc": "Feijóo excluyó de estos contactos a Bildu, \"por no condenar los años de sufrimiento que padeció nuestro país por culpa del terrorismo\". Más información: Feijóo convoca una ronda de…",
+        "fecha": "2026-12-31T13:16:15+01:00",
+        "fuente": "El Español"
+      },
+      {
+        "titulo": "Agricultura rectifica y mantiene el equipo de trabajadores y las actividades del Centro del Lobo Ibérico",
+        "enlace": "https://www.abc.es/espana/castilla-leon/agricultura-rectifica-mantiene-equipo-trabajadores-actividades-centro-20261231165300-nt.html",
+        "desc": "Los trabajadores del Centro del Lobo Ibérico- Félix Rodríguez de la Fuente, ubicado en Robledo de Sanabria, en la provincia de Zamora, podrán brindar la noche de fin de año con bue…",
+        "fecha": "2026-12-31T16:53:23+01:00",
         "fuente": "ABC"
       },
       {
@@ -22,645 +71,625 @@
         "desc": "Cayetana Álvarez de Toledo persiste en su voluntad de reducir la asignación fija para &quot;equilibrar&quot; las asignaciones según la &quot;representatividad&quot;.",
         "fecha": "2026-12-31T06:27:23+01:00",
         "fuente": "Libertad Digital"
-      },
-      {
-        "titulo": "Trump prohíbe durante 15 años la importación y venta de coches chinos en EEUU",
-        "enlace": "https://theobjective.com/internacional/2026-12-31/trump-importacion-venta-ciches-chinos/",
-        "desc": "El presidente de Estados Unidos, Donald Trump, ha firmado este miércoles la ley que prohíbe la importación, venta y fabricación de automóviles chinos en el país [&#8230;]",
-        "fecha": "2026-12-31T07:31:55+00:00",
-        "fuente": "The Objective"
-      },
-      {
-        "titulo": "El Supremo avala absolver a un joven de 18 años por abuso sexual a una menor de 12 porque su madurez \"desborda su edad\"",
-        "enlace": "https://www.elconfidencial.com/espana/2026-12-31/tribunal-supremo-confirma-absolucion-1tps_4496725/",
-        "desc": "La Sala de lo Penal rechaza el recurso de la Fiscalía y avala que existía cercanía de edad y desarrollo, sin violencia, amenazas ni abuso de confianza",
-        "fecha": "2026-12-31T07:49:51.030024+00:00",
-        "fuente": "El Confidencial"
-      },
-      {
-        "titulo": "El Ayuntamiento de Madrid alerta a todos los vecinos: no podrán tirar la basura durante 48 horas a partir del 31 de diciembre",
-        "enlace": "https://okdiario.com/madrid/ayuntamiento-madrid-alerta-todos-vecinos-no-podran-tirar-basura-durante-48-horas-partir-del-31-diciembre-21496133",
-        "desc": "Las celebraciones de Nochevieja y Año Nuevo suelen aumentar la cantidad de residuos que se generan en los hogares, especialmente por las comidas familiares y los embalajes de los r…",
-        "fecha": "2026-12-31T08:49:00+01:00",
-        "fuente": "OKDiario"
-      },
-      {
-        "titulo": "Sánchez promete a nietos de republicanos españoles que intentará recuperar el poder tras visitar la tumba de Azaña",
-        "enlace": "https://www.elespanol.com/espana/politica/20261231/sanchez-promete-nietos-republicanos-espanoles-intentara-recuperar-poder-visitar-tumba-azana/1003744512105_0.html",
-        "desc": "\"Pocas veces se ha visto a un derrotado tan popular\", declaran políticos franceses de izquierda presentes. Más información: Moncloa justifica la visita de Sánchez a la tumba de Aza…",
-        "fecha": "2026-12-31T05:00:00+01:00",
-        "fuente": "El Español"
-      },
-      {
-        "titulo": "San Silvestre Vallecana 2026 hoy: horario, cajones de salida, recorrido y cortes de tráfico hoy en Madrid por la carrera",
-        "enlace": "https://www.abc.es/espana/madrid/san-silvestre-vallecana-2026-hoy-horario-cajones-salida-recorrido-cortes-traficos-madrid-carrera-20261231050000-nt.html",
-        "desc": "Como cada 31 de diciembre , cuando muchos piensan sobre el conjunto que lucirán esa noche, dónde se comerán las uvas y qué cenarán para despedir el año, otros tantos se atan las za…",
-        "fecha": "2026-12-31T08:34:59+01:00",
-        "fuente": "ABC"
-      },
-      {
-        "titulo": "Ruina y oportunidades en la Ceuta de la crisis: desplome de tiendas y restaurantes; 'boom' de farmacias, taxistas y loteros",
-        "enlace": "https://www.elmundo.es/espana/2026/12/30/6b34fc4521efa0d2748b459c.html",
-        "desc": "Los empresarios ceutíes estiman las pérdidas acumuladas en 76 millones, pero las cifras 'macro' como el paro son positivas. Algunos sectores 'afortunados' han disparado su caja, mi…",
-        "fecha": "2026-12-30T22:41:43+01:00",
-        "fuente": "El Mundo"
-      },
-      {
-        "titulo": "La base militar de Guantánamo: el caballo de Troya de EEUU en Cuba que tiene su origen en el desastre español de 1898",
-        "enlace": "https://www.libertaddigital.com/defensa/2026-12-31/la-base-militar-de-guantanamo-el-caballo-de-troya-de-eeuu-en-cuba-que-tiene-su-origen-en-el-desastre-espanol-de-1898-7510878/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-        "desc": "Un tratado de 1934 garantiza la permanencia del enclave naval. EEUU paga un alquiler de 4.085 dólares anuales, aunque Cuba no cobra el cheque.",
-        "fecha": "2026-12-31T05:40:06+01:00",
-        "fuente": "Libertad Digital"
       }
     ],
     "nacional_us": [
       {
-        "titulo": "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force",
-        "enlace": "https://www.foxnews.com/us/taiwan-confirms-f16s-caught-fire-arizona-ground-crash-belong-air-force",
-        "desc": "Taiwan&apos;s Air Force confirmed two of its F-16s collided and caught fire while taxiing at Tucson International Airport, and all personnel were reported to be safe.",
-        "fecha": "2026-12-30T19:17:20-05:00",
+        "titulo": "Fox News ‘Antisemitism Exposed’ Newsletter: Windy City windbag hates on Israel",
+        "enlace": "https://www.foxnews.com/us/fox-news-antisemitism-exposed-newsletter-windy-city-windbag-hates-israel",
+        "desc": "Fox News&apos; &quot;Antisemitism Exposed&quot; newsletter brings you stories on the rising anti-Jewish prejudice across the U.S. and the world.",
+        "fecha": "2026-12-31T10:11:49-05:00",
         "fuente": "Fox News"
       },
       {
-        "titulo": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-        "enlace": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-        "desc": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its…",
-        "fecha": "2026-12-30T17:44:09-05:00",
+        "titulo": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+        "enlace": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+        "desc": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+        "fecha": "2026-12-31T07:23:21-05:00",
         "fuente": "NPR"
       },
       {
-        "titulo": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
-        "enlace": "https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky",
-        "desc": "The Brazos County Sheriff&apos;s Office ordered residents within a half-mile to flee a fire with hazardous materials after an explosion at the GulfMex plant.",
-        "fecha": "2026-12-30T18:37:45-05:00",
+        "titulo": "Bessent says US grounded flights to leave IRGC-linked travelers stranded after vacation and more top headlines",
+        "enlace": "https://www.foxnews.com/us/bessent-says-us-grounded-flights-leave-irgc-linked-travelers-stranded-after-vacation-more-top-headlines",
+        "desc": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+        "fecha": "2026-12-31T07:04:02-05:00",
         "fuente": "Fox News"
       },
       {
-        "titulo": "California will ring in the New Year with heavy rain and snow",
-        "enlace": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-        "desc": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
-        "fecha": "2026-12-30T14:57:31-05:00",
+        "titulo": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+        "enlace": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+        "desc": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+        "fecha": "2026-12-31T06:13:35-05:00",
         "fuente": "NPR"
       }
     ],
     "nacional_mx": [],
     "nacional_ar": [
       {
-        "titulo": "Harrison Ford, actor estadounidense, sobre su vida a los 84 años: \"Estoy feliz con el lugar en el que estaba entonces y estoy feliz con el lugar en el que estoy ahora\"",
-        "enlace": "https://www.clarin.com/estados-unidos/harrison-ford-actor-estadounidense-vida-84-anos-feliz-lugar-entonces-feliz-lugar-ahora_0_uSKeyQlb4d.html",
-        "desc": "El protagonista de Indiana Jones recordó sus primeros años en Hollywood y el apoyo que recibió de dos compañeros de trabajo. A los 84 años, reflexionó sobre su carrera y la satisfa…",
-        "fecha": "2026-12-31T07:03:43+00:00",
+        "titulo": "Acusan a una exvicedirectora de una escuela primaria de colaborar con una red de narcotráfico que enviaba drogas y dinero a otros países",
+        "enlace": "https://www.clarin.com/internacional/acusan-exvicedirectora-escuela-primaria-colaborar-red-narcotrafico-enviaba-drogas-dinero-paises_0_kGfF8ojvde.html",
+        "desc": "La mujer fue detenida en el marco de una investigación por narcotráfico y fraude. Según las autoridades, habría colaborado con otras personas para enviar drogas y dinero a otros pa…",
+        "fecha": "2026-12-31T15:37:27+00:00",
         "fuente": "Clarín"
       },
       {
-        "titulo": "Estados Unidos atacó Cuba, EN VIVO: la Casa Blanca dijo que está “asegurando el hemisferio occidental”",
-        "enlace": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-la-casa-blanca-dijo-que-esta-asegurando-el-hemisferio-occidental-nid31122026/",
-        "desc": "El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos",
-        "fecha": "2026-12-31T07:20:00+00:00",
+        "titulo": "Netflix en enero: un atraco con Robert Pattinson, los secretos de Rupert Murdoch y el regreso de una serie que parecía perdida",
+        "enlace": "https://www.lanacion.com.ar/espectaculos/series-de-tv/netflix-en-enero-un-atraco-con-robert-pattinson-los-secretos-de-rupert-murdoch-y-el-regreso-de-una-nid31122026/",
+        "desc": "Un repaso por los estrenos más importantes que llegarán a la plataforma durante las primeras semanas de 2027",
+        "fecha": "2026-12-31T16:01:00+00:00",
         "fuente": "La Nación"
       },
       {
-        "titulo": "David Beckham transformó una propiedad de 8.000 m² en Inglaterra que compró en secreto en 2016: plantó más de 100 árboles, cultiva verduras y produce su propia miel",
-        "enlace": "https://www.clarin.com/internacional/david-beckham-transformo-propiedad-8000-m-inglaterra-compro-secreto-2016-planto-100-arboles-cultiva-verduras-produce-propia-miel_0_cnaSYc9duy.html",
-        "desc": "En 2016, el exfutbolista compró junto a Victoria Beckham dos antiguos graneros en los Cotswolds, cerca de Chipping Norton. Con el paso de los años, transformó el terreno en una res…",
-        "fecha": "2026-12-31T07:03:43+00:00",
+        "titulo": "La Cámpora busca voltear el DNU de Milei que permite a extranjeros obtener la ciudadanía a cambio de inversiones",
+        "enlace": "https://www.clarin.com/politica/campora-busca-voltear-dnu-milei-permite-extranjeros-obtener-ciudadania-cambio-inversiones_0_YNXNS5wT6t.html",
+        "desc": "Las diputadas kirchneristas Paula Penacca y Florencia Carignano presentaron un proyecto para derogar la medida del Gobierno. La nueva reglamentación establece un aporte de US$ 500.…",
+        "fecha": "2026-12-31T15:36:05+00:00",
         "fuente": "Clarín"
       },
       {
         "titulo": "Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de diciembre y 1° de enero",
         "enlace": "https://www.lanacion.com.ar/el-mundo/ano-nuevo-2027-en-vivo-los-festejos-en-la-argentina-y-en-el-mundo-del-31-de-diciembre-y-1-de-enero-nid31122026/",
         "desc": "El minuto a minuto de las celebraciones en distintos rincones del planeta; los primeros brindis, los espectáculos y los fuegos artificiales",
-        "fecha": "2026-12-31T07:20:00+00:00",
+        "fecha": "2026-12-31T16:00:00+00:00",
         "fuente": "La Nación"
       }
     ],
     "nacional_co": [],
     "nacional_fr": [
       {
-        "titulo": "« C’est presque de l’esclavage à rebours » : enquête sur les expulsions de migrants en Afrique par l’administration Trump",
-        "enlace": "https://www.lemonde.fr/afrique/article/2026/12/31/c-est-presque-de-l-esclavage-a-rebours-enquete-sur-les-expulsions-de-migrants-en-afrique-par-l-administration-trump_6826780_3212.html",
-        "desc": "« Afrique, les expulsés de Trump » (1/4). En renvoyant des ressortissants étrangers vers des « pays tiers », Washington fabrique des clandestins d’Etat, privés de droits et dépouil…",
-        "fecha": "2026-12-31T05:29:52+01:00",
+        "titulo": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+        "enlace": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
+        "desc": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
+        "fecha": "2026-12-31T16:00:00+01:00",
         "fuente": "Le Monde"
       },
       {
-        "titulo": "«J’ai une revanche à prendre sur la vie» : l’inébranlable détermination d’Hugo Hare, footballeur grand brûlé de Crans-Montana",
-        "enlace": "https://www.lefigaro.fr/actualite-france/j-ai-une-revanche-a-prendre-sur-la-vie-l-inebranlable-determination-d-hugo-hare-footballeur-grand-brule-de-crans-montana-20261231",
-        "desc": "PORTRAIT – Grièvement brûlé dans l’incendie du Constellation, Hugo Hare a vu son rêve de devenir footballeur professionnel brutalement contrarié. Un an après le drame, malgré les l…",
-        "fecha": "2026-12-31T08:00:00+01:00",
+        "titulo": "Tempête Eric : 67 départements désormais en vigilance orange pour la journée de vendredi, toute l’Île-de-France concernée",
+        "enlace": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231",
+        "desc": "Le pays entre dans une séquence de fortes intempéries avec le passage de la tempête Eric vendredi 1er janvier, de 6 heures du matin au Nord-Ouest à la mi-journée en Île-de-France e…",
+        "fecha": "2026-12-31T16:36:04+01:00",
         "fuente": "Le Figaro"
       },
       {
-        "titulo": "Un an après l'incendie meurtrier dans un bar, Crans-Montana rend hommage aux victimes",
-        "enlace": "https://www.france24.com/fr/europe/20261231-suisse-un-an-apr%C3%A8s-incendie-meurtrier-bar-crans-montana-rend-hommage-victimes-constellation",
-        "desc": "Marquée par le souvenir du drame, la station suisse de Crans-Montana s'apprête à vivre une Saint-Sylvestre particulière. Un an après l'incendie du bar Le Constellation, qui a fait …",
-        "fecha": "2026-12-31T07:16:05+00:00",
+        "titulo": "Edwin Yansané dévoile les secrets du chocolat chez Edwart",
+        "enlace": "https://www.france24.com/fr/vid%C3%A9o/20261231-edwin-yansan%C3%A9-d%C3%A9voile-les-secrets-du-chocolat-chez-edwart",
+        "desc": "À quelques heures du passage à la nouvelle année, les tables du réveillon se parent de leurs plus belles gourmandises. Parmi les incontournables des fêtes : le chocolat, qui se déc…",
+        "fecha": "2026-12-31T15:42:28+00:00",
         "fuente": "France 24"
       },
       {
-        "titulo": "« L’attaque américaine contre Cuba est une parfaite illustration de l’effondrement de l’ordre international et de l’hypocrisie de ses acteurs »",
-        "enlace": "https://www.lemonde.fr/idees/article/2026/12/31/l-attaque-americaine-contre-cuba-est-une-parfaite-illustration-de-l-effondrement-de-l-ordre-international-et-de-l-hypocrisie-de-ses-acteurs_6826785_3232.html",
-        "desc": "Au lendemain des bombardements de La Havane, la crise s’est déplacée à l’ONU, où la Russie, la Chine et les Etats-Unis se sont livrés à un festival de duplicité. C’était la force c…",
-        "fecha": "2026-12-31T05:30:21+01:00",
+        "titulo": "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
+        "enlace": "https://www.lemonde.fr/international/article/2026/12/31/chez-les-cubains-de-miami-l-espoir-tenace-d-une-chute-du-castrisme-j-ai-vote-pour-trump-parce-qu-il-combat-les-communistes_6826989_3210.html",
+        "desc": "Une partie de la diaspora cubaine a salué les frappes américaines sur le port de La Havane du 28 décembre, fidèle à son anticommunisme né du rejet de la révolution castriste. Mais …",
+        "fecha": "2026-12-31T15:00:06+01:00",
         "fuente": "Le Monde"
       },
       {
-        "titulo": "Après une «mauvaise» année 2026, les Français comptent sur Marine Le Pen ou David Lisnard pour inverser la tendance en 2027",
-        "enlace": "https://www.lefigaro.fr/elections/presidentielles/sondages/apres-une-mauvaise-annee-2026-les-francais-comptent-sur-marine-le-pen-ou-david-lisnard-pour-inverser-la-tendance-en-2027-20261231",
-        "desc": "SONDAGE EXCLUSIF - Toujours marqué par les violentes émeutes du 17 octobre, le pays attend des candidats à la présidentielle une rapide reprise en main en matière de pouvoir d’acha…",
-        "fecha": "2026-12-31T07:00:00+01:00",
+        "titulo": "Tempête Eric : trains interrompus, aéroports surveillés et conduite difficile... Les transports lourdement perturbés le 1er janvier",
+        "enlace": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231",
+        "desc": "Dans plusieurs régions, la SNCF a choisi d’interrompre totalement la circulation des trains ce vendredi, tandis que d’importantes perturbations sont attendues sur le reste du résea…",
+        "fecha": "2026-12-31T16:36:06+01:00",
         "fuente": "Le Figaro"
       },
       {
-        "titulo": "Premier League : Arsenal reprend le large après sa victoire à Fulham",
-        "enlace": "https://www.france24.com/fr/%C3%A9missions/sports/20261231-premier-league-arsenal-reprend-le-large-apr%C3%A8s-sa-victoire-%C3%A0-fulham",
-        "desc": "Arsenal s'est imposé sur la pelouse de Fulham (2-1) et a conforté sa place de leader en Premier League. Menés, les Gunners ont renversé la rencontre en première période grâce à des…",
-        "fecha": "2026-12-31T07:05:22+00:00",
+        "titulo": "Inde : au moins 65 morts dans une avalanche dans le Cachemire",
+        "enlace": "https://www.france24.com/fr/vid%C3%A9o/20261231-inde-au-moins-65-morts-dans-une-avalanche-dans-le-cachemire",
+        "desc": "Au moins ​65 personnes ont péri dans une avalanche dans la vallée de Gurez, dans la partie indienne du Cachemire, ​ont déclaré les autorités indiennes jeudi.",
+        "fecha": "2026-12-31T15:16:30+00:00",
         "fuente": "France 24"
       }
     ],
     "nacional_de": [
       {
-        "titulo": "Donald Trump unterzeichnet Gesetz zum Verbot chinesischer Autos auf dem US-Markt",
-        "enlace": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db#ref=rss",
-        "desc": "Die Vereinigten Staaten wollen Fahrzeuge aus China aus dem US-Markt verbannen. US-Präsident Trump hat ein entsprechendes Gesetz nun abgesegnet. Peking reagiert empört und zitiert a…",
-        "fecha": "2026-12-31T08:46:00+01:00",
+        "titulo": "Hanseatic Bank: Hackerangriff macht auch nach zehn Tagen massive Probleme",
+        "enlace": "https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b#ref=rss",
+        "desc": "Für Kunden der Hanseatic Bank endet das Jahr unschön: Wegen eines IT-Sicherheitsvorfalls, bei dem personenbezogene Daten erbeutet wurden, schränkt das Unternehmen seit Tagen seine …",
+        "fecha": "2026-12-31T16:46:00+01:00",
         "fuente": "Der Spiegel"
       },
       {
-        "titulo": "Busunfall in der Türkei: Mindestens 23 Tote bei Unfall mit Reisebus in der Türkei",
-        "enlace": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/busunfall-tuerkei-reisebus-tortum-erzurum-gxe",
-        "desc": "In der Türkei ist ein Reisebus auf vereister Straße von der Fahrbahn abgekommen und eine Böschung hinuntergestürzt. Mindestens 23 Menschen wurden getötet und 25 verletzt.",
-        "fecha": "2026-12-31T07:34:24",
+        "titulo": "China: XI Jinping lobt Chinas Fortschritte bei Künstlicher Intelligenz",
+        "enlace": "https://www.zeit.de/politik/ausland/2026-12/china-xi-jinping-neujahrsansprache",
+        "desc": "Chinas Präsident hat sich positiv über die wirtschaftliche Entwicklung seines Landes geäußert. In der Neujahrsansprache würdigte Xi Jinping auch sein Treffen mit Trump.",
+        "fecha": "2026-12-31T15:38:33",
         "fuente": "Die Zeit"
       },
       {
-        "titulo": "Sport-Quiz 2026: Wer gewann sechsmal Olympiagold, welche deutschen Fußballer scheiterten vom Punkt?",
-        "enlace": "https://www.spiegel.de/sport/fussball/sport-quiz-2026-wer-gewann-sechsmal-olympiagold-welche-deutschen-fussballer-scheiterten-vom-punkt-a-1ea41cee-4224-4f01-a0e6-cc130c7519cc#ref=rss",
-        "desc": "Man kann nicht alles wissen, oder? Bei diesen 13 Fragen zeigt sich, ob Sie das abgelaufene Sportjahr aufmerksam verfolgt haben.",
-        "fecha": "2026-12-31T08:19:00+01:00",
+        "titulo": "Arbeitsrecht 2026/2027: Was freie Mitarbeit und Befristungen für Beschäftigte bedeuten",
+        "enlace": "https://www.spiegel.de/karriere/arbeitsrecht-2026-2027-was-freie-mitarbeit-und-befristungen-fuer-beschaeftigte-bedeuten-a-69fcbaf3-b58d-4c11-9912-d8df26112f19#ref=rss",
+        "desc": "Wer jahrelang frei für denselben Auftraggeber arbeitet, kann Arbeitnehmer sein. Und bei Dienstreisen zählt auch die Fahrt als Arbeitszeit. Diese Neuerungen im Arbeitsrecht sollten …",
+        "fecha": "2026-12-31T16:26:00+01:00",
         "fuente": "Der Spiegel"
       },
       {
-        "titulo": "Ukrainekarte aktuell: Ukrainische Soldaten vertreiben Angreifer nördlich von Charkiw",
-        "enlace": "https://www.zeit.de/politik/ausland/ukraine-russland-frontverlauf-krieg-karte-aktuell",
-        "desc": "In unmittelbarer Nähe zur Grenze mit Russland sind ukrainische Kräfte kürzlich vorgerückt. Außerdem befreiten sie ein Gebiet nordöstlich von Slowjansk.",
-        "fecha": "2026-12-31T07:22:12",
+        "titulo": "Israel: Polizei untersucht Schusswaffen-Vorfall am Flughafen Ben Gurion",
+        "enlace": "https://www.zeit.de/politik/ausland/2026-12/ben-gurion-flughafen-tel-aviv-schuesse-autofahrer-sicherheitskraefte-gxe",
+        "desc": "Am Flughaven von Tel Aviv schoss Wachpersonal auf einen Mann, der dort offenbar versucht hatte, eine Barriere zu durchbrechen. Der Verdächtige wurde leicht verletzt.",
+        "fecha": "2026-12-31T15:25:03",
         "fuente": "Die Zeit"
       }
     ],
-    "nacional_it": [],
+    "nacional_it": [
+      {
+        "titulo": "Cybersicurezza, tutti gli allarmi delle banche da Amsterdam a Hong Kong",
+        "enlace": "https://www.repubblica.it/economia/2026/12/31/news/cybersicurezza_tutti_gli_allarmi_delle_banche_da_amsterdam_a_hong_kong-425838462/",
+        "desc": "L’allarme non è limitato all’Italia, ma è di portata mondiale: in queste ore lo stop precauzionale della banca olandese ASN. E in Asia si contano una quindicina di attacchi e blocc…",
+        "fecha": "2026-12-31T15:28:52+00:00",
+        "fuente": "La Repubblica"
+      },
+      {
+        "titulo": "Hotel, canna da zucchero e cobalto: un anno di trattative segrete per mettere le mani su Cuba",
+        "enlace": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_affari_trattative_segrete_per_mettere_le_mani_sull_isola-425838371/",
+        "desc": "Un’inchiesta di Usa Today racconta quali interessi ci sono dietro l’attacco all’isola: l’idea è costringere la leadership cubana a cedere il controllo dei beni statali",
+        "fecha": "2026-12-31T14:37:05+00:00",
+        "fuente": "La Repubblica"
+      }
+    ],
     "nacional_gb": [
       {
-        "titulo": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-        "enlace": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-        "desc": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
-        "fecha": "2026-12-30T23:56:58+00:00",
+        "titulo": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "enlace": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "desc": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+        "fecha": "2026-12-31T13:29:33+00:00",
         "fuente": "BBC"
       },
       {
-        "titulo": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-        "enlace": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
-        "desc": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed …",
-        "fecha": "2026-12-31T05:00:44+00:00",
+        "titulo": "‘Wiped off the face of the earth’: meet the UK man on a mission to bring back polytechnics",
+        "enlace": "https://www.theguardian.com/education/2026/dec/31/wiped-off-the-face-of-the-earth-meet-the-uk-man-on-a-mission-to-bring-back-polytechnics",
+        "desc": "They disappeared three decades ago but Richard Robinson wants them revived – and he may get a boost from the PM Polytechnics disappeared from British education more than 30 years a…",
+        "fecha": "2026-12-31T12:00:51+00:00",
         "fuente": "The Guardian"
       },
       {
-        "titulo": "Mums who campaigned for social media age restrictions get honours",
-        "enlace": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
-        "desc": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
-        "fecha": "2026-12-30T22:32:39+00:00",
+        "titulo": "Trump signs legislation to ban Chinese cars from US market",
+        "enlace": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+        "fecha": "2026-12-31T07:20:23+00:00",
         "fuente": "BBC"
       },
       {
-        "titulo": "The bomb-maker next door",
-        "enlace": "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door",
-        "desc": "His neighbours said he was a ‘gentle soul’ who stopped to talk to everybody. But when John ‘Spike’ Nelson died, police found more than 400 bombs and booby-traps in his ramshackle h…",
-        "fecha": "2026-12-31T05:00:41+00:00",
+        "titulo": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars | Simon Tisdall",
+        "enlace": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
+        "desc": "Trump knows he will have to act in the new year, as his catastrophic actions in Iran and Cuba continue to blight the world. He must be forced into a truce – before it’s too late Fo…",
+        "fecha": "2026-12-31T07:00:43+00:00",
         "fuente": "The Guardian"
       }
     ],
     "nacional_pt": [
       {
-        "titulo": "Prestação Social Única arranca. “Nenhum município sabe quantos processos vai receber”",
-        "enlace": "https://www.publico.pt/2026/12/31/sociedade/noticia/prestacao-social-unica-arranca-municipio-sabe-processos-vai-receber-2199892",
-        "desc": "De forma progressiva, apoio deverá chegar a cerca de 130 mil agregados. Face a receios de sobrecarga dos serviços municipais, tutela garante que reavaliará necessidade de transferi…",
-        "fecha": "2026-12-31T07:15:00+00:00",
+        "titulo": "Vox retira aos especialistas cuidado de espécies protegidas como o lobo e o lince",
+        "enlace": "https://www.publico.pt/2026/12/31/azul/noticia/vox-retira-encargos-conservacao-especies-protegidas-especialistas-2199829",
+        "desc": "Protecção de espécies em perigo na região espanhola de Castela e Leão deixa de estar a cargo de uma organização de conservação da natureza. Lince e lobo-ibérico estão entre as espé…",
+        "fecha": "2026-12-31T16:01:00+00:00",
         "fuente": "Público"
       },
       {
-        "titulo": "Irão: Trump pode avançar com ataques a larga escala em breve",
-        "enlace": "https://observador.pt/liveblogs/trump-pondera-avancar-com-ataques-a-larga-escala-ao-em-breve-israel-ja-foi-informado/",
-        "desc": "Após reunião com membros da administração, Trump está inclinado para avançar com ataques em larga escala. Pentágono tem uma série de planos preparados e Israel está a ser informado…",
-        "fecha": "2026-12-31T07:47:09+00:00",
+        "titulo": "Especial. 3 Fenómenos meteorológicos que chegam em 2027",
+        "enlace": "https://observador.pt/programas/quente-e-frio/especial-3-fenomenos-meteorologicos-que-chegam-em-2027/",
+        "desc": "A Rádio Observador antecipa 2027. A equipa do Observador e os autores dos nossos podcasts partilham três previsões para o ano que aí vem, em diferentes áreas da nossa vida.",
+        "fecha": "2026-12-31T16:02:41+00:00",
         "fuente": "Observador"
       },
       {
-        "titulo": "Os sefarditas e a palavra de Portugal",
-        "enlace": "https://www.publico.pt/2026/12/31/publico-brasil/opiniao/sefarditas-palavra-portugal-2199902",
-        "desc": "Milhares de famílias sefarditas entregaram o que a lei de nacionalidade lhes pediu e continuam à espera. O novo decreto é justo, mas de pouco servirá se os processos existentes não…",
-        "fecha": "2026-12-31T07:14:14+00:00",
+        "titulo": "Se Marine Le Pen vencer em França, todos os olhos vão estar postos na Itália e na Polónia",
+        "enlace": "https://www.publico.pt/2026/12/31/mundo/noticia/marine-le-pen-vencer-franca-olhos-vao-estar-postos-italia-polonia-2199772",
+        "desc": "Eleições presidenciais e legislativas do próximo ano são vistas como decisivas na Europa. Os astros da direita radical em vários países podem alinhar-se nas votações em França, na …",
+        "fecha": "2026-12-31T16:00:00+00:00",
         "fuente": "Público"
       },
       {
-        "titulo": "\"2027 tem de ser o ano para a Europa entrar nas negociações\"",
-        "enlace": "https://observador.pt/programas/gabinete-de-guerra/2027-tem-de-ser-o-ano-para-a-europa-entrar-nas-negociacoes/",
-        "desc": "O tenente-general Marco Serronha considera que a visível exaustão da Ucrânia e da Rússia abre caminho à paz. Defende ainda que a Europa tem de assumir um papel direto nas negociaçõ…",
-        "fecha": "2026-12-31T07:42:20+00:00",
+        "titulo": "15h. ISP. Revendedores perdem milhões com manobra do Governo",
+        "enlace": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2560/",
+        "desc": "ANAREC explica que o combustível comprado hoje perde valor já amanhã, ainda antes de ser comercializado. Ainda, quase dois terços das tarifas para veículos ligeiros nas portagens v…",
+        "fecha": "2026-12-31T15:20:55+00:00",
         "fuente": "Observador"
       }
     ],
     "nacional_br": [
       {
-        "titulo": "Debate sobre a economia de Lula e Trabuco pode melhorar",
-        "enlace": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/debate-sobre-a-economia-de-lula-e-trabuco-pode-melhorar.shtml",
-        "desc": "A vitória de Lula nas eleições presidenciais foi recebida com frustração e contrariedade por amplos setores do mercado financeiro , que haviam apostado no triunfo de Flávio Bolsona…",
-        "fecha": "2026-12-31T04:02:00-03:00",
+        "titulo": "Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso",
+        "enlace": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml",
+        "desc": "Definidos os ministérios do governo Lula 4, os cinco partidos do centrão que vão compor a base aliada terão um orçamento total para investimentos em 2027 maior do que o do PT, mas …",
+        "fecha": "2026-12-31T13:00:00-03:00",
         "fuente": "Folha SP"
       },
       {
-        "titulo": "'Não é hora de chorar': cubana que vive em Minas relata medo após ataque dos EUA",
-        "enlace": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/31/nao-e-hora-de-chorar-cubana-que-vive-em-minas-relata-medo-apos-ataque-dos-eua.ghtml",
-        "desc": "Rosa Villarrial durante uma visita ao seu país natal, em 2025 Acervo pessoal A milhares de quilômetros de distância, mas com familiares e amigos ainda em Cuba, a cubana Rosa Villar…",
-        "fecha": "2026-12-31T07:06:13",
+        "titulo": "Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza",
+        "enlace": "https://g1.globo.com/mundo/noticia/2026/12/31/israel-investiga-oficiais-exercito-palestinos-escudos-humanos-gaza.ghtml",
+        "desc": "Soldado de Israel em operação na Faixa de Gaza. Foto de dezembro de 2023. Forças de Defesa de Israel As autoridades israelenses interrogaram três oficiais do Exército suspeitos de …",
+        "fecha": "2026-12-31T16:01:51",
         "fuente": "G1 Globo"
       },
       {
-        "titulo": "Marina rebate Lula após ficar fora do governo e nega estar cansada",
-        "enlace": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml",
-        "desc": "A ex-ministra do Meio Ambiente Marina Silva (Rede) rebateu nesta quarta-feira (30) a declaração do presidente Luiz Inácio Lula da Silva (PT) de que ela estaria cansada de ocupar o …",
-        "fecha": "2026-12-31T00:42:00-03:00",
+        "titulo": "Motta e Alcolumbre abusam do poder para se reeleger",
+        "enlace": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/motta-e-alcolumbre-abusam-do-poder-para-se-reeleger.shtml",
+        "desc": "Os presidentes da Câmara e do Senado são dois entusiastas do fim da reeleição para chefes dos Executivos nas instâncias federal, estadual e municipal. Leia mais (12/31/2026 - 12h21…",
+        "fecha": "2026-12-31T12:21:00-03:00",
         "fuente": "Folha SP"
       },
       {
-        "titulo": "Gusttavo Lima, Jota Quest e Léo Santana: veja os shows nacionais que vão agitar o verão no ES",
-        "enlace": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/31/gusttavo-lima-jota-quest-e-leo-santana-veja-os-shows-nacionais-que-vao-agitar-o-verao-no-es.ghtml",
-        "desc": "Shows de Gusttavo Lima, Jota Quest, Léo Santana, Jorge e Mateus, Filipe Ret, João Gomes, Marcelo Falcão, Cláudia Leitte no ES Divulgação O verão de 2027 terá shows de grandes nomes…",
-        "fecha": "2026-12-31T07:00:01",
+        "titulo": "TVs Cabo Branco e Paraíba completam 40 anos em 2027; comemoração vai contar com programas especiais",
+        "enlace": "https://g1.globo.com/pb/paraiba/noticia/2026/12/31/tvs-cabo-branco-e-paraiba-completam-40-anos-em-2027-comemoracao-vai-contar-com-programas-especiais.ghtml",
+        "desc": "TVs Cabo Branco e Paraíba completam 40 anos em 2027; comemoração vai ter programas especiais Rede Paraíba As TVs Cabo Branco e Paraíba completam 40 anos nesta sexta-feira, 1° de ja…",
+        "fecha": "2026-12-31T16:01:49",
         "fuente": "G1 Globo"
       }
     ],
     "nacional_jp": [
       {
-        "titulo": "Trump signs legislation to ban Chinese cars through at least 2042",
-        "enlace": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
-        "desc": "The measure comes after U.S. lawmakers sounded the alarm on national security and job concerns.",
-        "fecha": "2026-12-31T15:37:00+09:00",
+        "titulo": "When are Japan’s public holidays, long weekends and festivals in 2027?",
+        "enlace": "https://www.japantimes.co.jp/life/2027/01/01/lifestyle/japan-public-holidays-2027/",
+        "desc": "From Golden Week getaways to iconic festivals, here's what to look forward to across the country in the coming year.",
+        "fecha": "2027-01-01T01:00:00+09:00",
         "fuente": "Japan Times"
       },
       {
-        "titulo": "Farage’s billions and Burnham’s ascent: The U.K. year in numbers",
-        "enlace": "https://www.japantimes.co.jp/news/2026/12/31/world/farage-burnham-year-uk/",
-        "desc": "Some key numbers that helped define the U.K. over the past year as Andy Burnham brandishes a shopping list of plans to transform the country in 2027.",
-        "fecha": "2026-12-31T15:32:00+09:00",
+        "titulo": "Trump hits refined copper imports with 15% import tariff",
+        "enlace": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+        "desc": "Trump has used tariffs as a pillar of his foreign and trade policies despite judicial setbacks and concerns over their inflationary impact.",
+        "fecha": "2026-12-31T19:13:00+09:00",
         "fuente": "Japan Times"
       }
     ],
     "internacional_es": [
       {
-        "titulo": "Al menos 23 muertos y 25 heridos al caer un autobús por un barranco en Turquía",
-        "enlace": "https://www.abc.es/internacional/muertos-heridos-caer-autobus-barranco-turquia-20261231082619-nt.html",
-        "desc": "Al menos 23 personas han muerto y otras 25 han resultado heridas este jueves después de que un autobús turístico se saliera de la carretera y cayera por un barranco de unos 50 metr…",
-        "fecha": "2026-12-31T08:26:19+01:00",
+        "titulo": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
+        "enlace": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html",
+        "desc": "Al menos 60 personas han muerto y varias decenas están desaparecidas tras una avalancha en una aldea remota de la parte del valle de Cachemira administrada por India, en una locali…",
+        "fecha": "2026-12-31T12:21:26+01:00",
         "fuente": "ABC Internacional"
       },
       {
         "titulo": "2027, el año en el que Donald Trump volverá a ser mortal",
         "enlace": "https://www.elmundo.es/internacional/2026/12/31/6b2a9e11e9cf4aea6b8b456f.html",
         "desc": "La carrera por la Casa Blanca desatará la batalla por la sucesión de un presidente cuyo legado empieza a convertirse más en un lastre que en un activo electoral&nbsp; Leer",
-        "fecha": "2026-12-31T00:03:04+01:00",
+        "fecha": "2026-12-31T08:56:41+01:00",
         "fuente": "El Mundo Internacional"
       },
       {
-        "titulo": "Al menos 23 muertos y 25 heridos al caer un autobús por un barranco en el este de Turquía",
-        "enlace": "https://www.elconfidencial.com/mundo/2026-12-31/accidente-autobus-turquia-erzurum-muertos-1tps_4496743/",
-        "desc": "El vehículo cubría la ruta entre Diyarbakir y Tiflis y llevaba 48 ocupantes; seis afectados permanecen graves mientras prosigue la investigación",
-        "fecha": "2026-12-31T07:50:19.962100+00:00",
+        "titulo": "Irán advierte de que está listo para la guerra en medio de los rumores sobre un nuevo ataque de EEUU",
+        "enlace": "https://www.elconfidencial.com/mundo/2026-12-31/iran-preparado-guerra-ataques-eeuu-1tps_4496847/",
+        "desc": "El canciller Abbas Araqchi visitó el colegio de Minab, bombardeado en febrero, y denunció la muerte de más de 150 personas, en su mayoría niñas",
+        "fecha": "2026-12-31T16:08:26.129942+00:00",
         "fuente": "El Confidencial Mundo"
       },
       {
-        "titulo": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
-        "enlace": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
-        "desc": "La revelación de una serie de irregularidades ocurridas en los últimos años ha llevado a las autoridades del país asiático a cerrar las puertas a la adopción de niños por parte de …",
-        "fecha": "2026-12-31T04:58:00+00:00",
+        "titulo": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas",
+        "enlace": "https://www.bbc.com/mundo/articles/cqglrrzlr839o?at_medium=RSS&at_campaign=rss",
+        "desc": "Cuando el autor Daniel Pink comenzó a preguntarse qué hacer con sus propios arrepentimientos, se dio cuenta de que tenía que investigar sobre esa emoción y encontró que es “la más …",
+        "fecha": "2026-12-31T10:26:28+00:00",
         "fuente": "BBC Mundo"
       },
       {
-        "titulo": "Mongolia entroniza a un niño de 11 años como su máximo líder espiritual budista",
-        "enlace": "https://es.euronews.com/video/2026/12/31/mongolia-entroniza-a-un-nino-de-11-anos-como-su-maximo-lider-espiritual-budista",
-        "desc": "Un niño de 11 años ha sido entronizado como el máximo líder budista de Mongolia, el Bogd, en Ulán Bator, en medio de delicadas tensiones con China.",
-        "fecha": "2026-12-31T07:16:29+01:00",
+        "titulo": "Colombia despide 2026 con una nueva oleada de ataques contra el Ejército",
+        "enlace": "https://es.euronews.com/2026/12/31/colombia-despide-2026-con-una-nueva-oleada-de-ataques-contra-el-ejercito",
+        "desc": "Los nuevos ataques contra el Ejército colombiano se producen en los departamentos de Antioquia, Tolima y Norte de Santander, en un contexto de creciente violencia por parte de los …",
+        "fecha": "2026-12-31T16:59:22+01:00",
         "fuente": "Euronews ES"
       },
       {
-        "titulo": "Trump signs legislation to ban Chinese cars from US market",
-        "enlace": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-        "fecha": "2026-12-31T07:20:23+00:00",
+        "titulo": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "enlace": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "desc": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+        "fecha": "2026-12-31T13:29:33+00:00",
         "fuente": "BBC World"
       },
       {
-        "titulo": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
-        "enlace": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
-        "desc": "Treasury Secretary Scott Bessent posted video of Iranian travelers clashing at a Thai airport, saying the U.S. stranded IRGC members and families.",
-        "fecha": "2026-12-31T01:25:10-05:00",
+        "titulo": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+        "enlace": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+        "desc": "Iranian Foreign Minister Abbas Araghchi says Tehran is ready for war as Donald Trump reportedly weighs renewed military strikes against Iran.",
+        "fecha": "2026-12-31T11:00:50-05:00",
         "fuente": "Fox News Mundo"
       },
       {
-        "titulo": "Trump sopesa reavivar el pulso contra Irán con nuevos ataques, según 'The New York Times'",
-        "enlace": "https://www.abc.es/internacional/trump-sopesa-reavivar-pulso-iran-nuevos-ataques-20261231024336-nt.html",
-        "desc": "El presidente de Estados Unidos, Donald Trump, contempla lanzar nuevos ataques militares contra Irán , según han informado este jueves de madrugada dos medios estadounidenses, apen…",
-        "fecha": "2026-12-31T02:43:37+01:00",
+        "titulo": "Rusia acusa a Ucrania de violar la tregua con ataques de drones y artillería",
+        "enlace": "https://www.abc.es/internacional/rusia-acusa-ucrania-violar-tregua-ataques-drones-20261231112041-nt.html",
+        "desc": "El ejército ruso ha acusado este jueves a Kiev de violar la tregua de fin de año con cientos de ataques con drones y artillería. En principio, la tregua se alargaría desde el 30 de…",
+        "fecha": "2026-12-31T11:20:41+01:00",
         "fuente": "ABC Internacional"
       },
       {
-        "titulo": "Gran apagón en Río de Janeiro para dar la bienvenida al año nuevo",
-        "enlace": "https://www.elmundo.es/internacional/2026/12/31/6b351b71e85ece0c158b4583.html",
-        "desc": "Los cortes del suministro eléctrico coinciden con una ola de calor extremo&nbsp; Leer",
-        "fecha": "2026-12-31T00:03:05+01:00",
+        "titulo": "Mañana en la batalla pensaré en ti",
+        "enlace": "https://www.elmundo.es/internacional/2026/12/31/6b35066cfdddff333d8b45ac.html",
+        "desc": "El final de tan negro túnel podría estar más cerca que nunca&nbsp; Leer",
+        "fecha": "2026-12-31T01:18:26+01:00",
         "fuente": "El Mundo Internacional"
       },
       {
-        "titulo": "Condenan al expresidente de Panamá Ricardo Martinelli a diez años de prisión por el caso Odebrecht",
-        "enlace": "https://www.elconfidencial.com/mundo/2026-12-31/martinelli-condenado-blanqueo-odebrecht-panama-1tps_4496726/",
-        "desc": "El expresidente se declara \"inocente\", atribuye el fallo a una \"mano peluda\" y asegura que en Panamá \"no hay justicia\" ni \"debido proceso\"",
-        "fecha": "2026-12-31T07:50:19.962140+00:00",
+        "titulo": "Más de 65 los muertos por las avalanchas provocadas por las grandes nevadas en la Cachemira india",
+        "enlace": "https://www.elconfidencial.com/mundo/2026-12-31/alud-nieve-cachemira-muertos-1tps_4496816/",
+        "desc": "Los equipos de rescate recuperan cadáveres mientras las autoridades movilizan al Ejército y alertan de nuevas víctimas por el temporal extremo",
+        "fecha": "2026-12-31T16:08:26.129976+00:00",
         "fuente": "El Confidencial Mundo"
       }
     ],
     "internacional_en": [
       {
-        "titulo": "Trump signs legislation to ban Chinese cars from US market",
-        "enlace": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-        "fecha": "2026-12-31T07:20:23+00:00",
+        "titulo": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "enlace": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "desc": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+        "fecha": "2026-12-31T13:29:33+00:00",
         "fuente": "BBC World"
       },
       {
-        "titulo": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
-        "enlace": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
-        "desc": "Treasury Secretary Scott Bessent posted video of Iranian travelers clashing at a Thai airport, saying the U.S. stranded IRGC members and families.",
-        "fecha": "2026-12-31T01:25:10-05:00",
+        "titulo": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+        "enlace": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+        "desc": "Iranian Foreign Minister Abbas Araghchi says Tehran is ready for war as Donald Trump reportedly weighs renewed military strikes against Iran.",
+        "fecha": "2026-12-31T11:00:50-05:00",
         "fuente": "Fox News"
       },
       {
-        "titulo": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
-        "enlace": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
-        "desc": "Survivors and bereaved loved ones of the deadly New Year fire in Switzerland's Crans-Montana, which left 41 people dead and 115 others injured, are bracing themselves for the first…",
-        "fecha": "2026-12-31T07:26:37+00:00",
+        "titulo": "Madagascar: Children with autism left without adequate support",
+        "enlace": "https://www.france24.com/en/video/20261231-madagascar-children-with-autism-left-without-adequate-support",
+        "desc": "In Madagascar, children with autism or attention deficit disorders are rarely diagnosed, and even less likely to receive the support they need. Their differences are often misunder…",
+        "fecha": "2026-12-31T15:08:23+00:00",
         "fuente": "France 24 EN"
       },
       {
-        "titulo": "Trump formally notifies Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
-        "enlace": "https://nypost.com/2026/12/31/us-news/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
-        "desc": "Trump called airstrikes on a naval shipyard in Havana “consistent with my responsibility to protect Americans and the United States.\"",
-        "fecha": "2026-12-31T02:17:09-05:00",
+        "titulo": "Sydney Sweeney sends red-hot message to boyfriend Scooter Braun in stunning lingerie shoot",
+        "enlace": "https://pagesix.com/2026/12/31/style/sydney-sweeney-sends-red-hot-message-to-boyfriend-scooter-braun-in-stunning-lingerie-shoot/",
+        "desc": "Sweeney and Braun were first romantically linked in the summer of 2025 after meeting at Jeff Bezos and Lauren Sánchez’s star-studded wedding in Venice.",
+        "fecha": "2026-12-31T11:05:00-05:00",
         "fuente": "New York Post"
       },
       {
-        "titulo": "New Year's Eve live: World ushers in 2027",
-        "enlace": "https://www.dw.com/en/new-year-s-eve-live-world-ushers-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
-        "desc": "DW has all the updates as the world celebrates the end of 2026 and looks forward to 2027. Stay with us for more as we ring out the old and ring in the new.",
-        "fecha": "2026-12-31T07:50:25.789912+00:00",
+        "titulo": "After US airstrikes, an uneasy calm in Havana",
+        "enlace": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf",
+        "desc": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further es…",
+        "fecha": "2026-12-31T16:08:29.761265+00:00",
         "fuente": "DW English"
       },
       {
-        "titulo": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
-        "enlace": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
-        "desc": "Some 250 rescuers, including police, ambulance and disaster teams, were dispatched to help, with 20 people pronounced dead at the scene and three more dying in hospital.",
-        "fecha": "2026-12-31T08:02:15+01:00",
+        "titulo": "New Zealand welcomes 2027 with fireworks over Auckland's Sky Tower",
+        "enlace": "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower",
+        "desc": "Auckland’s Sky Tower lit up in changing colours and fireworks as New Zealand became one of the first countries to ring in 2027 in style.",
+        "fecha": "2026-12-31T14:39:32+01:00",
         "fuente": "Euronews EN"
       },
       {
-        "titulo": "Trump to sign landmark college sports overhaul on Jan. 4",
-        "enlace": "https://www.oann.com/newsroom/trump-to-sign-landmark-college-sports-overhaul-on-jan-4/",
-        "desc": "President Donald Trump intends to sign a sweeping bill for college athletics in the New Year, overhauling the rules that govern athlete pay and transfers.",
-        "fecha": "2026-12-31T02:25:29+00:00",
+        "titulo": "Dampier accounts for 3 TDs, No. 2 Utah beats No. 6 Miami 35-18 to reach CFP semifinals",
+        "enlace": "https://www.oann.com/sports/dampier-accounts-for-3-tds-no-2-utah-beats-no-6-miami-35-18-to-reach-cfp-semifinals/",
+        "desc": "Devon Dampier leads Utah past Miami 35-18 with three touchdowns, sending the undefeated Utes to the College Football Playoff semifinals.",
+        "fecha": "2026-12-31T15:46:19+00:00",
         "fuente": "OAN"
       },
       {
-        "titulo": "New year ceasefire between Russia and Ukraine appears to be holding",
-        "enlace": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "desc": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-        "fecha": "2026-12-31T06:49:42+00:00",
+        "titulo": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "enlace": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "desc": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+        "fecha": "2026-12-31T12:33:17+00:00",
         "fuente": "BBC World"
       },
       {
-        "titulo": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
-        "enlace": "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
-        "desc": "Marco Rubio warned Raúl Castro&apos;s grandson the U.S. will strike Cuba again unless the regime cooperates, Bloomberg reported, hours after bombs hit Havana.",
-        "fecha": "2026-12-30T20:26:12-05:00",
+        "titulo": "Florida flexes financial muscle against European nations over anti-Israel boycotts",
+        "enlace": "https://www.foxnews.com/world/florida-flexes-financial-muscle-against-european-nations-over-anti-israel-boycotts",
+        "desc": "Florida&apos;s pension fund divestment over the West Bank settlement goods ban could extend to the UK, Canada, France and Norway, a new report reveals.",
+        "fecha": "2026-12-31T09:36:57-05:00",
         "fuente": "Fox News"
       },
       {
-        "titulo": "Live: Ceasefire in effect between Ukraine and Russia as US monitors",
-        "enlace": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
-        "desc": "The second two-day holiday ceasefire between Russia and Ukraine ​went into effect early on Thursday, a day after the two sides exchanged prisoners and Russia pounded Ukrainian targ…",
-        "fecha": "2026-12-31T06:31:38+00:00",
+        "titulo": "Senegalese flavours bring a twist to year-end sweets",
+        "enlace": "https://www.france24.com/en/video/20261231-senegalese-flavours-bring-a-twist-to-year-end-sweets",
+        "desc": "What if this year's festive treats came with a taste of Senegal? Bouye, bissap and cashew nuts are finding their way into the season's sweet treats, bringing a distinctive West Afr…",
+        "fecha": "2026-12-31T15:07:18+00:00",
         "fuente": "France 24 EN"
       }
     ],
     "internacional_fr": [
       {
-        "titulo": "La grande inquiétude des familles des prisonniers arméniens détenus à Bakou dans des conditions terribles",
-        "enlace": "https://www.lefigaro.fr/international/la-grande-inquietude-des-familles-des-prisonniers-armeniens-detenus-a-bakou-dans-des-conditions-terribles-20261231",
-        "desc": "REPORTAGE - Depuis que son armée a chassé 100 000 Arméniens d’Artsakh-Haut Karabakh de leur pays en 2023, l’Azerbaïdjan affiche sa volonté d’avancer vers la paix avec l’Arménie. Da…",
-        "fecha": "2026-12-31T08:00:00+01:00",
+        "titulo": "Condamnés à mort mais innocents : le débat autour de la multiplication des erreurs judiciaires relancé aux États-Unis",
+        "enlace": "https://www.lefigaro.fr/international/condamnes-a-mort-mais-innocents-le-debat-autour-de-la-multiplication-des-erreurs-judiciaires-relance-aux-etats-unis-20261231",
+        "desc": "DÉCRYPTAGE - Le 18 décembre dernier, Andrew Hayes a été définitivement relaxé après dix-neuf ans de prison pour un crime qu’il n’a jamais commis.",
+        "fecha": "2026-12-31T14:00:00+01:00",
         "fuente": "Le Figaro Monde"
       },
       {
-        "titulo": "Un an après l'incendie meurtrier dans un bar, Crans-Montana rend hommage aux victimes",
-        "enlace": "https://www.france24.com/fr/europe/20261231-suisse-un-an-apr%C3%A8s-incendie-meurtrier-bar-crans-montana-rend-hommage-victimes-constellation",
-        "desc": "Marquée par le souvenir du drame, la station suisse de Crans-Montana s'apprête à vivre une Saint-Sylvestre particulière. Un an après l'incendie du bar Le Constellation, qui a fait …",
-        "fecha": "2026-12-31T07:16:05+00:00",
+        "titulo": "Edwin Yansané dévoile les secrets du chocolat chez Edwart",
+        "enlace": "https://www.france24.com/fr/vid%C3%A9o/20261231-edwin-yansan%C3%A9-d%C3%A9voile-les-secrets-du-chocolat-chez-edwart",
+        "desc": "À quelques heures du passage à la nouvelle année, les tables du réveillon se parent de leurs plus belles gourmandises. Parmi les incontournables des fêtes : le chocolat, qui se déc…",
+        "fecha": "2026-12-31T15:42:28+00:00",
         "fuente": "France 24 FR"
       },
       {
-        "titulo": "La Turquie se sépare de ses systèmes antiaériens russes S-400 et fait un pas vers l'obtention d'avions F-35",
-        "enlace": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
-        "desc": "Après plusieurs semaines de tractations, le ministère turc de la Défense a annoncé mercredi 30 décembre 2026 que le système de défense aérienne russe S-400 a quitté le territoire t…",
-        "fecha": "2026-12-30T17:23:46+00:00",
+        "titulo": "France: Emmanuel Macron à l'heure de ses derniers vœux en tant que président de la République",
+        "enlace": "https://www.rfi.fr/fr/france/20261231-france-emmanuel-macron-%C3%A0-l-heure-de-ses-derniers-v%C5%93ux-en-tant-que-pr%C3%A9sident-de-la-r%C3%A9publique",
+        "desc": "Ce jeudi 31 décembre, Emmanuel Macron va prononcer à 20 heures ses derniers vœux aux Français. Au mois de mai, il quittera l’Élysée après l’élection de son successeur. Comment parl…",
+        "fecha": "2026-12-31T12:15:24+00:00",
         "fuente": "RFI"
       },
       {
-        "titulo": "La Mongolie intronise un garçon de 11 ans comme plus haut chef bouddhiste",
-        "enlace": "https://fr.euronews.com/video/2026/12/31/la-mongolie-intronise-un-garcon-de-11-ans-comme-plus-haut-chef-bouddhiste",
-        "desc": "Un garçon de 11 ans a été intronisé comme plus haut chef bouddhiste de Mongolie, le Bogd, à Oulan-Bator, sur fond de tensions sensibles avec la Chine.",
-        "fecha": "2026-12-31T07:16:29+01:00",
+        "titulo": "Une enfant rom de 9 ans tuée en Hongrie, le pays sous le choc",
+        "enlace": "https://fr.euronews.com/2026/12/31/une-enfant-rom-de-9-ans-tuee-en-hongrie-le-pays-sous-le-choc",
+        "desc": "Une attaque armée mortelle a eu lieu à Zalaszentbalázs, dans l'ouest du pays, où un homme de 56 ans, détenant illégalement un fusil de chasse, a tué une fillette rom de 9 ans.",
+        "fecha": "2026-12-31T14:52:33+01:00",
         "fuente": "Euronews FR"
       },
       {
-        "titulo": "Trump signs legislation to ban Chinese cars from US market",
-        "enlace": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-        "fecha": "2026-12-31T07:20:23+00:00",
+        "titulo": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "enlace": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "desc": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+        "fecha": "2026-12-31T13:29:33+00:00",
         "fuente": "BBC World EN"
       },
       {
-        "titulo": "Moscou fait la promotion d’une « Russie sans frontières » avec des œuvres pillées pendant l’invasion de l’Ukraine",
-        "enlace": "https://www.lefigaro.fr/culture/patrimoine/moscou-fait-la-promotion-d-une-russie-sans-frontieres-avec-des-oeuvres-pillees-pendant-l-invasion-de-l-ukraine-20261231",
-        "desc": "Jusqu’à leur vol en 2022, le musée d’art régional de Kherson conservait deux tableaux aujourd’hui employés par le régime pour vanter la « culture artistique russe » dans des brochu…",
-        "fecha": "2026-12-31T08:00:00+01:00",
+        "titulo": "«Nous savons ce que signifie vivre sous occupation russe» : en Lettonie, une formation de pilotage de drones pour enfants",
+        "enlace": "https://www.lefigaro.fr/international/nous-savons-ce-que-signifie-vivre-sous-occupation-russe-en-lettonie-une-formation-de-pilotage-de-drones-pour-enfants-20261231",
+        "desc": "REPORTAGE - Près de Riga, l’un des plus grands centres de formation aux aéronefs sans pilote dans les pays baltes dispense un cours gratuit de six mois à l’attention des jeunes, à …",
+        "fecha": "2026-12-31T10:30:00+01:00",
         "fuente": "Le Figaro Monde"
       },
       {
-        "titulo": "Premier League : Arsenal reprend le large après sa victoire à Fulham",
-        "enlace": "https://www.france24.com/fr/%C3%A9missions/sports/20261231-premier-league-arsenal-reprend-le-large-apr%C3%A8s-sa-victoire-%C3%A0-fulham",
-        "desc": "Arsenal s'est imposé sur la pelouse de Fulham (2-1) et a conforté sa place de leader en Premier League. Menés, les Gunners ont renversé la rencontre en première période grâce à des…",
-        "fecha": "2026-12-31T07:05:22+00:00",
+        "titulo": "Inde : au moins 65 morts dans une avalanche dans le Cachemire",
+        "enlace": "https://www.france24.com/fr/vid%C3%A9o/20261231-inde-au-moins-65-morts-dans-une-avalanche-dans-le-cachemire",
+        "desc": "Au moins ​65 personnes ont péri dans une avalanche dans la vallée de Gurez, dans la partie indienne du Cachemire, ​ont déclaré les autorités indiennes jeudi.",
+        "fecha": "2026-12-31T15:16:30+00:00",
         "fuente": "France 24 FR"
       },
       {
-        "titulo": "Guerre en Ukraine: à qui profitent vraiment les trêves entre Kiev et Moscou?",
-        "enlace": "https://www.rfi.fr/fr/europe/20261230-guerre-en-ukraine-%C3%A0-qui-profitent-vraiment-les-tr%C3%AAves-entre-kiev-et-moscou",
-        "desc": "Des frappes meurtrières ont été lancées par la Russie et l’Ukraine à quelques heures seulement de la nouvelle trêve prévue entre les deux pays. Une pause des combats prévue à 21h (…",
-        "fecha": "2026-12-30T17:51:53+00:00",
+        "titulo": "Inde: une avalanche dans la région du Cachemire fait de nombreux morts, des dizaines de personnes portées disparues",
+        "enlace": "https://www.rfi.fr/fr/asie-pacifique/20261231-inde-une-avalanche-dans-la-r%C3%A9gion-du-cachemire-fait-de-nombreux-morts-des-dizaines-de-personnes-port%C3%A9es-disparues",
+        "desc": "Au moins 28 personnes sont mortes et 60 autres sont portées disparues après une puissante avalanche survenue dans le village de Gurez, au Cachemire sous administration indienne, a …",
+        "fecha": "2026-12-31T15:44:38+00:00",
         "fuente": "RFI"
       },
       {
-        "titulo": "L’info du jour | 31 décembre 2026 - Matin",
-        "enlace": "https://fr.euronews.com/video/2026/12/31/linfo-du-jour-31-decembre-2026-matin",
-        "desc": "Suivez les derniers développements de l'actualité en Europe et dans le monde en ce 31 décembre 2026. Retrouvez les dernières infos sur la politique, l'économie, la culture et le di…",
-        "fecha": "2026-12-31T07:00:16+01:00",
+        "titulo": "La Nouvelle-Zélande accueille 2027 avec un feu d'artifice depuis la Sky Tower d'Auckland",
+        "enlace": "https://fr.euronews.com/video/2026/12/31/la-nouvelle-zelande-accueille-2027-avec-un-feu-dartifice-depuis-la-sky-tower-dauckland",
+        "desc": "La Sky Tower d'Auckland s'est illuminée de couleurs changeantes et de feux d'artifice, alors que la Nouvelle-Zélande comptait parmi les premiers pays à fêter 2027 en beauté.",
+        "fecha": "2026-12-31T14:40:35+01:00",
         "fuente": "Euronews FR"
       },
       {
-        "titulo": "New year ceasefire between Russia and Ukraine appears to be holding",
-        "enlace": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "desc": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-        "fecha": "2026-12-31T06:49:42+00:00",
+        "titulo": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "enlace": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "desc": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+        "fecha": "2026-12-31T12:33:17+00:00",
         "fuente": "BBC World EN"
       }
     ],
     "internacional_de": [
       {
-        "titulo": "Donald Trump unterzeichnet Gesetz zum Verbot chinesischer Autos auf dem US-Markt",
-        "enlace": "https://www.spiegel.de/wirtschaft/donald-trump-unterzeichnet-gesetz-zum-verbot-chinesischer-autos-auf-dem-us-markt-a-17c24ac1-ec0d-4dc0-9293-4814392fc8db#ref=rss",
-        "desc": "Die Vereinigten Staaten wollen Fahrzeuge aus China aus dem US-Markt verbannen. US-Präsident Trump hat ein entsprechendes Gesetz nun abgesegnet. Peking reagiert empört und zitiert a…",
-        "fecha": "2026-12-31T08:46:00+01:00",
+        "titulo": "Hanseatic Bank: Hackerangriff macht auch nach zehn Tagen massive Probleme",
+        "enlace": "https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b#ref=rss",
+        "desc": "Für Kunden der Hanseatic Bank endet das Jahr unschön: Wegen eines IT-Sicherheitsvorfalls, bei dem personenbezogene Daten erbeutet wurden, schränkt das Unternehmen seit Tagen seine …",
+        "fecha": "2026-12-31T16:46:00+01:00",
         "fuente": "Der Spiegel"
       },
       {
-        "titulo": "Koalitionsstreit, Wahlen, AfD - 2027 Schicksalsjahr für Kanzler Merz?",
-        "enlace": "https://www.dw.com/de/koalitionsstreit-wahlen-afd-2027-schicksalsjahr-für-kanzler-merz/a-80186909?maca=de-rss-de-all-1119-rdf",
-        "desc": "2026 war für Kanzler Merz ein schlimmes Jahr: Die AfD hat seine CDU längst überholt, stellt erstmals einen Ministerpräsidenten. 2027 warten weitere Wahlen - und erneut viel Streit …",
-        "fecha": "2026-12-31T07:50:30.404311+00:00",
+        "titulo": "Warum der Synthesizer Instrument des Jahres 2027 ist",
+        "enlace": "https://www.dw.com/de/warum-der-synthesizer-instrument-des-jahres-2027-ist/a-80253701?maca=de-rss-de-all-1119-rdf",
+        "desc": "In der Popmusik ist der Synthesizer allgegenwärtig. In Deutschland steht das Instrument 2027 in einem besonderen Fokus. Wie kaum ein anderes verbindet es Menschen und Kulturen.",
+        "fecha": "2026-12-31T16:08:32.464587+00:00",
         "fuente": "DW Deutsch"
       },
       {
-        "titulo": "Mongolei krönt elfjährigen Jungen zum höchsten buddhistischen Religionsoberhaupt",
-        "enlace": "https://de.euronews.com/video/2026/12/31/mongolei-kront-elfjahrigen-jungen-zum-hochsten-buddhistischen-religionsoberhaupt",
-        "desc": "In Ulaanbaatar wird ein elfjähriger Junge als höchster buddhistischer Würdenträger Mongolei, als Bogd, eingesetzt – vor dem Hintergrund heikler Spannungen mit China.",
-        "fecha": "2026-12-31T07:16:29+01:00",
+        "titulo": "Nach US-Angriff verhaftet: Kubanischer Oppositioneller wieder frei",
+        "enlace": "https://de.euronews.com/2026/12/31/usa-angriff-kuba-oppositioneller-haft",
+        "desc": "Er wurde festgenommen, kurz nachdem die USA eine Marinewerft in Havanna bombardiert hatten. Nun darf Manuel Cuesta Morúa sein Haus nicht verlassen und muss eine Geldstrafe zahlen. …",
+        "fecha": "2026-12-31T16:24:51+01:00",
         "fuente": "Euronews DE"
       },
       {
-        "titulo": "Trump signs legislation to ban Chinese cars from US market",
-        "enlace": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-        "fecha": "2026-12-31T07:20:23+00:00",
+        "titulo": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "enlace": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "desc": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+        "fecha": "2026-12-31T13:29:33+00:00",
         "fuente": "BBC World EN"
       },
       {
-        "titulo": "Sport-Quiz 2026: Wer gewann sechsmal Olympiagold, welche deutschen Fußballer scheiterten vom Punkt?",
-        "enlace": "https://www.spiegel.de/sport/fussball/sport-quiz-2026-wer-gewann-sechsmal-olympiagold-welche-deutschen-fussballer-scheiterten-vom-punkt-a-1ea41cee-4224-4f01-a0e6-cc130c7519cc#ref=rss",
-        "desc": "Man kann nicht alles wissen, oder? Bei diesen 13 Fragen zeigt sich, ob Sie das abgelaufene Sportjahr aufmerksam verfolgt haben.",
-        "fecha": "2026-12-31T08:19:00+01:00",
+        "titulo": "Arbeitsrecht 2026/2027: Was freie Mitarbeit und Befristungen für Beschäftigte bedeuten",
+        "enlace": "https://www.spiegel.de/karriere/arbeitsrecht-2026-2027-was-freie-mitarbeit-und-befristungen-fuer-beschaeftigte-bedeuten-a-69fcbaf3-b58d-4c11-9912-d8df26112f19#ref=rss",
+        "desc": "Wer jahrelang frei für denselben Auftraggeber arbeitet, kann Arbeitnehmer sein. Und bei Dienstreisen zählt auch die Fahrt als Arbeitszeit. Diese Neuerungen im Arbeitsrecht sollten …",
+        "fecha": "2026-12-31T16:26:00+01:00",
         "fuente": "Der Spiegel"
       },
       {
-        "titulo": "Beethoven, Bowie, documenta: Neun Kultur-Highlights 2027",
-        "enlace": "https://www.dw.com/de/beethoven-bowie-documenta-neun-kultur-highlights-2027/a-80159615?maca=de-rss-de-all-1119-rdf",
-        "desc": "Fans von David Bowie und Beethoven wissen vermutlich bereits, dass 2027 ein besonderes Jahr werden wird. Doch es gibt noch andere wichtige Jubiläen und Events im kommenden Kulturja…",
-        "fecha": "2026-12-31T07:50:30.404356+00:00",
+        "titulo": "Nach dem US-Angriff: Kuba zwischen Angst und Ungewissheit",
+        "enlace": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-rdf",
+        "desc": "Nach dem US-Luftangriff auf Havanna herrscht in Kubas Hauptstadt weitgehend Normalität. Den ersten Schock haben die Menschen überwunden, die Anspannung aber bleibt.",
+        "fecha": "2026-12-31T16:08:32.464623+00:00",
         "fuente": "DW Deutsch"
       },
       {
-        "titulo": "Nachrichten des Tages | 31. Dezember 2026 - Morgenausgabe",
-        "enlace": "https://de.euronews.com/video/2026/12/31/nachrichten-des-tages-31-dezember-2026-morgenausgabe",
-        "desc": "Informieren Sie sich über das aktuelle Geschehen in Europa und der Welt an diesem 31. Dezember 2026 - Politik, Wirtschaft, Unterhaltung, Kultur und Reisen.",
-        "fecha": "2026-12-31T07:00:40+01:00",
+        "titulo": "Neuseeland begrüßt 2027: Feuerwerk am Sky Tower erleuchtet Auckland",
+        "enlace": "https://de.euronews.com/video/2026/12/31/neuseeland-begrusst-2027-feuerwerk-am-sky-tower-erleuchtet-auckland",
+        "desc": "Aucklands Sky Tower leuchtet in wechselnden Farben, Feuerwerk über der Stadt. Neuseeland gehört zu den ersten Ländern, die stilvoll ins Jahr 2027 starten.",
+        "fecha": "2026-12-31T14:40:32+01:00",
         "fuente": "Euronews DE"
       },
       {
-        "titulo": "New year ceasefire between Russia and Ukraine appears to be holding",
-        "enlace": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "desc": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-        "fecha": "2026-12-31T06:49:42+00:00",
+        "titulo": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "enlace": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "desc": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+        "fecha": "2026-12-31T12:33:17+00:00",
         "fuente": "BBC World EN"
       }
     ],
     "internacional_it": [
       {
-        "titulo": "Mongolia, un bambino di 11 anni è il nuovo massimo leader buddhista",
-        "enlace": "https://it.euronews.com/video/2026/12/31/mongolia-un-bambino-di-11-anni-e-il-nuovo-massimo-leader-buddhista",
-        "desc": "Un bambino di 11 anni è stato intronizzato a Ulaanbaatar come massimo leader buddhista della Mongolia, il Bogd, in un contesto di delicate tensioni con la Cina.",
-        "fecha": "2026-12-31T07:16:29+01:00",
+        "titulo": "Hotel, canna da zucchero e cobalto: un anno di trattative segrete per mettere le mani su Cuba",
+        "enlace": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_affari_trattative_segrete_per_mettere_le_mani_sull_isola-425838371/?rss",
+        "desc": "Un’inchiesta di Usa Today racconta quali interessi ci sono dietro l’attacco all’isola: l’idea è costringere la leadership cubana a cedere il controllo dei beni statali",
+        "fecha": "2026-12-31T15:37:05+01:00",
+        "fuente": "La Repubblica"
+      },
+      {
+        "titulo": "Cuba libera l'oppositore Manuel Cuesta Morúa ma lo mantiene ai domiciliari",
+        "enlace": "https://it.euronews.com/2026/12/31/cuba-libera-loppositore-manuel-cuesta-morua-ma-lo-mantiene-ai-domiciliari",
+        "desc": "L'oppositore cubano resta agli arresti domiciliari dopo aver trascorso 57 ore in una cella di detenzione. Le organizzazioni per i diritti umani hanno denunciato l'arresto di sette …",
+        "fecha": "2026-12-31T15:52:45+01:00",
         "fuente": "Euronews IT"
       },
       {
-        "titulo": "Trump signs legislation to ban Chinese cars from US market",
-        "enlace": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-        "fecha": "2026-12-31T07:20:23+00:00",
+        "titulo": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "enlace": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "desc": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+        "fecha": "2026-12-31T13:29:33+00:00",
         "fuente": "BBC World EN"
       },
       {
-        "titulo": "Le notizie del giorno | 31 dicembre 2026 - Mattino",
-        "enlace": "https://it.euronews.com/video/2026/12/31/le-notizie-del-giorno-31-dicembre-2026-mattino",
-        "desc": "Segui l'attualità dall'Europa e dal mondo del 31 dicembre 2026. Ricevi le ultime notizie su economia, spettacolo, politica, cultura, viaggi.",
-        "fecha": "2026-12-31T07:00:29+01:00",
+        "titulo": "I Paesi baltici boicottano il concerto di Capodanno di Vienna: “Il direttore è russo”",
+        "enlace": "https://www.repubblica.it/esteri/2026/12/31/news/concerto_capodanno_vienna_paesi_baltici_boicottano_direttore_russo-425838273/?rss",
+        "desc": "Protestano gli orchestrali e difendono Sokhiev: “Nel 2022 si è dimesso dal Bolshoi per protestare contro l’invasione”",
+        "fecha": "2026-12-31T16:22:36+01:00",
+        "fuente": "La Repubblica"
+      },
+      {
+        "titulo": "Nuova Zelanda entra nel 2027: fuochi d'artificio sulla Sky Tower di Auckland",
+        "enlace": "https://it.euronews.com/video/2026/12/31/nuova-zelanda-entra-nel-2027-fuochi-dartificio-sulla-sky-tower-di-auckland",
+        "desc": "La Sky Tower di Auckland si è illuminata con colori cangianti e fuochi d'artificio, mentre la Nuova Zelanda è stata tra i primi Paesi a festeggiare il 2027 con stile.",
+        "fecha": "2026-12-31T14:40:42+01:00",
         "fuente": "Euronews IT"
       },
       {
-        "titulo": "New year ceasefire between Russia and Ukraine appears to be holding",
-        "enlace": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "desc": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-        "fecha": "2026-12-31T06:49:42+00:00",
+        "titulo": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "enlace": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "desc": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+        "fecha": "2026-12-31T12:33:17+00:00",
         "fuente": "BBC World EN"
       }
     ],
     "internacional_pt": [
       {
-        "titulo": "Despiste de autocarro na Turquia provoca 23 mortos e 25 feridos",
-        "enlace": "https://www.rtp.pt/noticias/mundo/despiste-de-autocarro-na-turquia-provoca-23-mortos-e-25-feridos_n1788707",
-        "desc": "Um autocarro despistou-se e caiu numa vala numa estrada no nordeste da Turquia, a poucas horas de viagem da Geórgia, provocando 23 mortos e 25 feridos, anunciou hoje o ministro do …",
-        "fecha": "2026-12-31T07:42:13+00:00",
+        "titulo": "Madeira prolonga apoios para compensar aumento dos combustíveis até março de 2027",
+        "enlace": "https://www.rtp.pt/noticias/economia/madeira-prolonga-apoios-para-compensar-aumento-dos-combustiveis-ate-marco-de-2027_n1788756",
+        "desc": "O Governo da Madeira (PSD/CDS-PP) prolongou por três meses, até 31 de março de 2027, os apoios &quot;excecionais e temporários&quot; de compensação pelo aumento do preço dos combus…",
+        "fecha": "2026-12-31T15:47:27+00:00",
         "fuente": "RTP Notícias"
       },
       {
-        "titulo": "Irão: Trump pode avançar com ataques a larga escala em breve",
-        "enlace": "https://observador.pt/liveblogs/trump-pondera-avancar-com-ataques-a-larga-escala-ao-em-breve-israel-ja-foi-informado/",
-        "desc": "Após reunião com membros da administração, Trump está inclinado para avançar com ataques em larga escala. Pentágono tem uma série de planos preparados e Israel está a ser informado…",
-        "fecha": "2026-12-31T07:47:09+00:00",
+        "titulo": "Especial. 3 Fenómenos meteorológicos que chegam em 2027",
+        "enlace": "https://observador.pt/programas/quente-e-frio/especial-3-fenomenos-meteorologicos-que-chegam-em-2027/",
+        "desc": "A Rádio Observador antecipa 2027. A equipa do Observador e os autores dos nossos podcasts partilham três previsões para o ano que aí vem, em diferentes áreas da nossa vida.",
+        "fecha": "2026-12-31T16:02:41+00:00",
         "fuente": "Observador"
       },
       {
-        "titulo": "Com Camilo e Fonteles, mas sem Haddad: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
-        "enlace": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
-        "desc": "Além de organizar a casa para seu novo — e último — governo, Lula também pode estar colocando à prova alguns nomes de olho em sua sucessão, ainda que pareça cedo para falar em 2030…",
-        "fecha": "2026-12-30T23:53:04+00:00",
+        "titulo": "'Concordar que estou cansada seria concordar que estou cansada de viver', diz Marina após ser preterida por Lula",
+        "enlace": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
+        "desc": "Ex-ministra rebateu declaração do presidente de que estaria cansada de ocupar o cargo, agradeceu pelo apoio recebido durante o governo e deixou um alerta sobre o futuro da política…",
+        "fecha": "2026-12-31T15:49:07+00:00",
         "fuente": "BBC Brasil"
       },
       {
-        "titulo": "Manifestantes saem à rua em Los Angeles para exigir fim de \"guerra ilegal\"",
-        "enlace": "https://www.rtp.pt/noticias/mundo/manifestantes-saem-a-rua-em-los-angeles-para-exigir-fim-de-guerra-ilegal_n1788712",
-        "desc": "Centenas de manifestantes saíram à rua hoje em Los Angeles, para exigir o fim da &quot;guerra ilegal&quot; dos Estados Unidos contra Cuba e o levantamento do bloqueio que está a es…",
-        "fecha": "2026-12-31T07:38:18+00:00",
+        "titulo": "15h Dia de subida no preço dos combustíveis",
+        "enlace": "https://www.rtp.pt/noticias/noticiario-antena1/15h-dia-de-subida-no-preco-dos-combustiveis_a1_1788797",
+        "desc": "",
+        "fecha": "2026-12-31T15:20:04+00:00",
         "fuente": "RTP Notícias"
       },
       {
-        "titulo": "\"2027 tem de ser o ano para a Europa entrar nas negociações\"",
-        "enlace": "https://observador.pt/programas/gabinete-de-guerra/2027-tem-de-ser-o-ano-para-a-europa-entrar-nas-negociacoes/",
-        "desc": "O tenente-general Marco Serronha considera que a visível exaustão da Ucrânia e da Rússia abre caminho à paz. Defende ainda que a Europa tem de assumir um papel direto nas negociaçõ…",
-        "fecha": "2026-12-31T07:42:20+00:00",
+        "titulo": "15h. ISP. Revendedores perdem milhões com manobra do Governo",
+        "enlace": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2560/",
+        "desc": "ANAREC explica que o combustível comprado hoje perde valor já amanhã, ainda antes de ser comercializado. Ainda, quase dois terços das tarifas para veículos ligeiros nas portagens v…",
+        "fecha": "2026-12-31T15:20:55+00:00",
         "fuente": "Observador"
       },
       {
-        "titulo": "Lula completa lista de ministros de seu novo mandato; confira nomes",
-        "enlace": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-        "desc": "Número de ministros no quarto mandato de Lula será recorde. Titulares das pastas e secretarias tomarão posse junto com o presidente, em 5 de janeiro.",
-        "fecha": "2026-12-31T02:34:33+00:00",
+        "titulo": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
+        "enlace": "https://www.bbc.com/portuguese/articles/cmy44l7llv49o?at_medium=RSS&at_campaign=rss",
+        "desc": "Especialista afirma que Trump não conseguiu rachar a elite cubana e o ataque desta segunda não deve mudar esse cenário. Poder no país é constituído por aliança institucional entre …",
+        "fecha": "2026-12-31T12:02:18+00:00",
         "fuente": "BBC Brasil"
       }
     ],
@@ -673,25 +702,32 @@
         "fuente": "Marca"
       },
       {
-        "titulo": "Este jueves, reunión por Sekulic, cuyo futuro como entrenador del Barça pinta mal",
-        "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261231/1004268536/jueves-reunion-sekulic-cuyo-futuro-entrenador-barca-pinta-mal.html",
-        "desc": "La abultada y dolorosa derrota que ha encajado el Barça este miércoles en su visita a la pista del Anadolu Efes (101-75) puede tener más consecuencias de las meramente deportivas y…",
-        "fecha": "2026-12-31T00:15:43+01:00",
+        "titulo": "Última sesión del año con visita de Koeman y tres del filial",
+        "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268641/ultima-sesion-ano-visita-koeman-tres-filial.html",
+        "desc": "El FC Barcelona continúa preparando el derbi frente al Espanyol, previsto para el próximo sábado 2 de enero (21h/DAZN). El equipo azulgrana ha entrenado este último día del año en …",
+        "fecha": "2026-12-31T12:44:10+01:00",
         "fuente": "Mundo Deportivo"
       },
       {
-        "titulo": "Las palabras de Aleksander Sekulic tras la derrota del Barça ante el Anadolu Efes",
-        "enlace": "https://www.gigantes.com/euroliga/palabras-aleksander-sekulic-derrota-barca-efes/",
-        "desc": "Esto dijo el técnico culé ante los medios de comunicación La entrada Las palabras de Aleksander Sekulic tras la derrota del Barça ante el Anadolu Efes se publicó primero en Gigante…",
-        "fecha": "2026-12-30T20:35:00+00:00",
+        "titulo": "Quién es Johnny Davis, el hijo de un exACB que podría llegar a la Liga Endesa",
+        "enlace": "https://www.gigantes.com/liga-endesa/quien-es-johnny-davis-hijo-mark-davis/",
+        "desc": "Johnny Davis está actualmente viviendo su primera experiencia en Europa jugando en Turquía La entrada Quién es Johnny Davis, el hijo de un exACB que podría llegar a la Liga Endesa …",
+        "fecha": "2026-12-31T14:46:52+00:00",
         "fuente": "Gigantes Basket"
       },
       {
-        "titulo": "Why Man Utd's January agenda hangs on Rashford's future",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-        "desc": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-        "fecha": "2026-12-31T00:08:49+00:00",
+        "titulo": "Man Utd have clicked under Pochettino - Mainoo",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+        "desc": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+        "fecha": "2026-12-31T12:00:37+00:00",
         "fuente": "BBC Sport EN"
+      },
+      {
+        "titulo": "What actually ended up mattering this NFL season? Barnwell ranks the top 40 moments by impact",
+        "enlace": "https://www.espn.com/nfl/story/_/id/50915240/ranking-top-2026-season-most-important-moments-barnwell",
+        "desc": "As 2026 comes to a close, let's count down the most influential moments of the NFL season through Week 16 -- starting and ending with Thanksgiving games.",
+        "fecha": "2026-12-31T09:55:55-05:00",
+        "fuente": "ESPN EN"
       },
       {
         "titulo": "&quot;Esto es algo inigualable&quot;",
@@ -701,70 +737,91 @@
         "fuente": "Marca"
       },
       {
-        "titulo": "101-75: Vergonzosa derrota del Barça y el futuro de Sekulic, en el aire",
-        "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261230/1004268446/cronica-anadolu-efes-barca.html",
-        "desc": "El Barça de Aleksander Sekulic sigue sin levantar cabeza y cerró el 2026 de la peor manera posible: con una abultada y vergonzosa derrota en pista del Anadolu Efes (101-75) , mostr…",
-        "fecha": "2026-12-30T20:26:46+01:00",
+        "titulo": "Se confirma la lesión de Courtois y el tiempo que estará de baja",
+        "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268684/confirma-lesion-courtois-estara-baja.html",
+        "desc": "La nota negativa de una mañana llena de ilusión y buen ambiente en el Estadio Alfredo Di Stéfano con el entrenamiento a puerta abierta del Real Madrid la puso Thibaut Courtois con …",
+        "fecha": "2026-12-31T14:08:10+01:00",
         "fuente": "Mundo Deportivo"
       },
       {
-        "titulo": "Qué ha pasado en la jornada 15 de la Liga Endesa: UCAM Murcia y Unicaja Málaga suman en la pelea por la Copa del Rey",
-        "enlace": "https://www.gigantes.com/liga-endesa/que-ha-pasado-jornada15-liga-endesa-2026/",
-        "desc": "Estos han sido los resultados y lo más destacado del arranque de la jornada 15 en la Liga Endesa La entrada Qué ha pasado en la jornada 15 de la Liga Endesa: UCAM Murcia y Unicaja …",
-        "fecha": "2026-12-30T20:26:26+00:00",
+        "titulo": "La nueva liga que quiere hacerse un hueco en el baloncesto femenino: ¿Qué es Project B?",
+        "enlace": "https://www.gigantes.com/baloncesto-femenino/project-b-que-es-liga-baloncesto-femenino/",
+        "desc": "Todo lo que se conoce de la nueva competición que comenzará en 2027. La entrada La nueva liga que quiere hacerse un hueco en el baloncesto femenino: ¿Qué es Project B? se publicó p…",
+        "fecha": "2026-12-31T12:25:48+00:00",
         "fuente": "Gigantes Basket"
       },
       {
-        "titulo": "A sliding doors moment - so will the real Liverpool now stand up?",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-        "desc": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-        "fecha": "2026-12-31T00:58:09+00:00",
+        "titulo": "Farke signs new Leeds deal until 2029",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+        "desc": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+        "fecha": "2026-12-31T13:59:50+00:00",
         "fuente": "BBC Sport EN"
+      },
+      {
+        "titulo": "Week 17 buzz: What we're hearing on the Steelers' issues, coaching carousel, more",
+        "enlace": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+        "desc": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason?",
+        "fecha": "2026-12-31T09:56:20-05:00",
+        "fuente": "ESPN EN"
       }
     ],
     "deportes_en": [
       {
-        "titulo": "Why Man Utd's January agenda hangs on Rashford's future",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-        "desc": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-        "fecha": "2026-12-31T00:08:49+00:00",
+        "titulo": "Man Utd have clicked under Pochettino - Mainoo",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+        "desc": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+        "fecha": "2026-12-31T12:00:37+00:00",
         "fuente": "BBC Sport"
       },
       {
-        "titulo": "Archer out? Uncapped spinner in? How might England attack look in final Test?",
-        "enlace": "https://www.skysports.com/cricket/news/12040/13628607/england-in-south-africa-jofra-archer-out-liam-patterson-white-in-how-might-tourists-line-up-for-deciding-cape-town-test",
-        "desc": "Could England really drop Jofra Archer for the Cape Town Test?",
-        "fecha": "2026-12-31T07:00:00+00:00",
+        "titulo": "What actually ended up mattering this NFL season? Barnwell ranks the top 40 moments by impact",
+        "enlace": "https://www.espn.com/nfl/story/_/id/50915240/ranking-top-2026-season-most-important-moments-barnwell",
+        "desc": "As 2026 comes to a close, let's count down the most influential moments of the NFL season through Week 16 -- starting and ending with Thanksgiving games.",
+        "fecha": "2026-12-31T09:55:55-05:00",
+        "fuente": "ESPN"
+      },
+      {
+        "titulo": "Everton latest: Moyes keen to get January business done early",
+        "enlace": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+        "desc": "",
+        "fecha": "2026-12-31T14:10:00+00:00",
         "fuente": "Sky Sports"
       },
       {
-        "titulo": "A sliding doors moment - so will the real Liverpool now stand up?",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-        "desc": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-        "fecha": "2026-12-31T00:58:09+00:00",
+        "titulo": "Farke signs new Leeds deal until 2029",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+        "desc": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+        "fecha": "2026-12-31T13:59:50+00:00",
         "fuente": "BBC Sport"
       },
       {
-        "titulo": "Littler expecting 'absolute best' from Cross in quarter-final clash",
-        "enlace": "https://www.skysports.com/darts/news/12040/13628632/luke-littler-expecting-absolute-best-from-rob-cross-in-world-darts-championship-quarter-final-match",
-        "desc": "Luke Littler says he is expecting \"the absolute best\" from Rob Cross in their quarter-final showdown at the World Darts Championship.",
-        "fecha": "2026-12-31T07:00:00+00:00",
+        "titulo": "Week 17 buzz: What we're hearing on the Steelers' issues, coaching carousel, more",
+        "enlace": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+        "desc": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason?",
+        "fecha": "2026-12-31T09:56:20-05:00",
+        "fuente": "ESPN"
+      },
+      {
+        "titulo": "Farke signs new Leeds contract",
+        "enlace": "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+        "desc": "Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029.",
+        "fecha": "2026-12-31T14:00:00+00:00",
         "fuente": "Sky Sports"
       }
     ],
     "deportes_fr": [
       {
-        "titulo": "Why Man Utd's January agenda hangs on Rashford's future",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-        "desc": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-        "fecha": "2026-12-31T00:08:49+00:00",
+        "titulo": "Man Utd have clicked under Pochettino - Mainoo",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+        "desc": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+        "fecha": "2026-12-31T12:00:37+00:00",
         "fuente": "BBC Sport EN"
       },
       {
-        "titulo": "A sliding doors moment - so will the real Liverpool now stand up?",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-        "desc": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-        "fecha": "2026-12-31T00:58:09+00:00",
+        "titulo": "Farke signs new Leeds deal until 2029",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+        "desc": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+        "fecha": "2026-12-31T13:59:50+00:00",
         "fuente": "BBC Sport EN"
       }
     ],
@@ -773,44 +830,44 @@
         "titulo": "Bundesliga-Traum: mit Kopftuch gegen Vorurteile",
         "enlace": "https://www.dw.com/de/bundesliga-traum-mit-kopftuch-gegen-vorurteile/a-80303916?maca=de-rss-de-sport-4020-rdf",
         "desc": "Miray-Selin Kutlu leitet Männerspiele im Amateurfußball - als eine von wenigen Schiedsrichterinnen und als erste mit Hidschab in ihrem Verband. Sie kämpft gegen Vorurteile und will…",
-        "fecha": "2026-12-31T07:50:48.805925+00:00",
+        "fecha": "2026-12-31T16:08:44.673139+00:00",
         "fuente": "DW Sport"
       },
       {
-        "titulo": "Why Man Utd's January agenda hangs on Rashford's future",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-        "desc": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-        "fecha": "2026-12-31T00:08:49+00:00",
+        "titulo": "Man Utd have clicked under Pochettino - Mainoo",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+        "desc": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+        "fecha": "2026-12-31T12:00:37+00:00",
         "fuente": "BBC Sport EN"
       },
       {
         "titulo": "WM-Schiedsrichterinnen für Katar: Brüskiert und angefeindet",
         "enlace": "https://www.dw.com/de/wm-schiedsrichterinnen-für-katar-brüskiert-und-angefeindet/a-62331713?maca=de-rss-de-sport-4020-rdf",
         "desc": "Fußball-Referees brauchen generell ein dickes Fell. Das gilt besonders für Frauen, die Männer-Spiele leiten - wie jene sechs Schiedsrichterinnen, die bei der WM 2022 in Katar zum E…",
-        "fecha": "2026-12-31T07:50:48.805978+00:00",
+        "fecha": "2026-12-31T16:08:44.673178+00:00",
         "fuente": "DW Sport"
       },
       {
-        "titulo": "A sliding doors moment - so will the real Liverpool now stand up?",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-        "desc": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-        "fecha": "2026-12-31T00:58:09+00:00",
+        "titulo": "Farke signs new Leeds deal until 2029",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+        "desc": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+        "fecha": "2026-12-31T13:59:50+00:00",
         "fuente": "BBC Sport EN"
       }
     ],
     "deportes_it": [
       {
-        "titulo": "Why Man Utd's January agenda hangs on Rashford's future",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-        "desc": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-        "fecha": "2026-12-31T00:08:49+00:00",
+        "titulo": "Man Utd have clicked under Pochettino - Mainoo",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+        "desc": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+        "fecha": "2026-12-31T12:00:37+00:00",
         "fuente": "BBC Sport EN"
       },
       {
-        "titulo": "A sliding doors moment - so will the real Liverpool now stand up?",
-        "enlace": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-        "desc": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-        "fecha": "2026-12-31T00:58:09+00:00",
+        "titulo": "Farke signs new Leeds deal until 2029",
+        "enlace": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+        "desc": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+        "fecha": "2026-12-31T13:59:50+00:00",
         "fuente": "BBC Sport EN"
       }
     ],
@@ -831,24 +888,24 @@
         "fuente": "El Mundo Ciencia"
       },
       {
-        "titulo": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
-        "enlace": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
-        "desc": "La revelación de una serie de irregularidades ocurridas en los últimos años ha llevado a las autoridades del país asiático a cerrar las puertas a la adopción de niños por parte de …",
-        "fecha": "2026-12-31T04:58:00+00:00",
+        "titulo": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas",
+        "enlace": "https://www.bbc.com/mundo/articles/cqglrrzlr839o?at_medium=RSS&at_campaign=rss",
+        "desc": "Cuando el autor Daniel Pink comenzó a preguntarse qué hacer con sus propios arrepentimientos, se dio cuenta de que tenía que investigar sobre esa emoción y encontró que es “la más …",
+        "fecha": "2026-12-31T10:26:28+00:00",
         "fuente": "BBC Ciencia ES"
       },
       {
         "titulo": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
         "enlace": "https://www.nature.com/articles/d41586-026-03924-0",
         "desc": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
-        "fecha": "2026-12-31T07:51:01.828911+00:00",
+        "fecha": "2026-12-31T16:09:04.303824+00:00",
         "fuente": "Nature EN"
       },
       {
-        "titulo": "APOD: 2026 December 31 – A Year of Launches",
-        "enlace": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-        "desc": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmo…",
-        "fecha": "2026-12-31T05:05:00+00:00",
+        "titulo": "Artemis III SLS Short Stack Rolls Out",
+        "enlace": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+        "desc": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch…",
+        "fecha": "2026-12-31T15:38:20+00:00",
         "fuente": "NASA EN"
       },
       {
@@ -866,24 +923,24 @@
         "fuente": "El Mundo Ciencia"
       },
       {
-        "titulo": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
-        "enlace": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
-        "desc": "En un programa de la radio estatal, el presidente cubano adoptó una postura desafiante dos días después de que el ejército estadounidense lanzara un ataque contra un astillero en L…",
-        "fecha": "2026-12-30T22:17:28+00:00",
+        "titulo": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
+        "enlace": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
+        "desc": "La revelación de una serie de irregularidades ocurridas en los últimos años ha llevado a las autoridades del país asiático a cerrar las puertas a la adopción de niños por parte de …",
+        "fecha": "2026-12-31T04:58:00+00:00",
         "fuente": "BBC Ciencia ES"
       },
       {
         "titulo": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
         "enlace": "https://www.nature.com/articles/s41586-026-11569-2",
         "desc": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
-        "fecha": "2026-12-31T07:51:01.828952+00:00",
+        "fecha": "2026-12-31T16:09:04.303857+00:00",
         "fuente": "Nature EN"
       },
       {
-        "titulo": "Counting Down to 2027: One",
-        "enlace": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
-        "desc": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
-        "fecha": "2026-12-31T05:00:00+00:00",
+        "titulo": "APOD: 2026 December 31 – A Year of Launches",
+        "enlace": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+        "desc": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmo…",
+        "fecha": "2026-12-31T05:05:00+00:00",
         "fuente": "NASA EN"
       }
     ],
@@ -892,49 +949,49 @@
         "titulo": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
         "enlace": "https://www.nature.com/articles/d41586-026-03924-0",
         "desc": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
-        "fecha": "2026-12-31T07:51:06.121978+00:00",
+        "fecha": "2026-12-31T16:09:07.577638+00:00",
         "fuente": "Nature"
       },
       {
         "titulo": "NSF must pause closing social sciences unit, judge orders",
         "enlace": "https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders",
         "desc": "The Social, Behavioral and Economic Sciences Directorate, which funds the majority of social science research in the U.S., has been gutted following a White House budget proposal",
-        "fecha": "2026-12-31T07:51:06.367373+00:00",
+        "fecha": "2026-12-31T16:09:07.664938+00:00",
         "fuente": "Science"
       },
       {
-        "titulo": "The surprising truth about how much protein you really need",
-        "enlace": "https://www.newscientist.com/article/2606140-the-surprising-truth-about-how-much-protein-you-really-need/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-        "desc": "Not eating enough protein can accelerate age-related muscle and bone loss, but contrary to popular belief, eating more protein isn't always better for your health",
-        "fecha": "2026-12-30T12:15:00+00:00",
+        "titulo": "‘Grand unified theory’ of maths may have been partly solved by AI",
+        "enlace": "https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+        "desc": "An anonymous post on GitHub claims to prove a central pillar of the Langlands programme, a mooted bridge between disparate fields of mathematics. If verified, it would be a transfo…",
+        "fecha": "2026-12-31T14:39:29+00:00",
         "fuente": "New Scientist"
       },
       {
-        "titulo": "Job titles of the future: Neural implant trainer",
-        "enlace": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-        "desc": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrop…",
-        "fecha": "2026-12-30T10:00:00+00:00",
+        "titulo": "How Copenhagen charts a path forward for clean shipping",
+        "enlace": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+        "desc": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shippin…",
+        "fecha": "2026-12-31T10:00:00+00:00",
         "fuente": "MIT Tech Review"
       },
       {
-        "titulo": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-        "enlace": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-        "desc": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
-        "fecha": "2026-12-30T21:07:58+00:00",
+        "titulo": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+        "enlace": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+        "desc": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+        "fecha": "2026-12-31T13:00:55+00:00",
         "fuente": "Ars Technica"
       },
       {
-        "titulo": "Study identifies invasive plants that can intensify wildfires in Chile",
-        "enlace": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
-        "desc": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely re…",
-        "fecha": "2026-12-30T20:20:01-05:00",
+        "titulo": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+        "enlace": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+        "desc": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than …",
+        "fecha": "2026-12-31T11:00:01-05:00",
         "fuente": "Phys.org"
       },
       {
-        "titulo": "APOD: 2026 December 31 – A Year of Launches",
-        "enlace": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-        "desc": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmo…",
-        "fecha": "2026-12-31T05:05:00+00:00",
+        "titulo": "Artemis III SLS Short Stack Rolls Out",
+        "enlace": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+        "desc": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch…",
+        "fecha": "2026-12-31T15:38:20+00:00",
         "fuente": "NASA"
       },
       {
@@ -945,10 +1002,10 @@
         "fuente": "Science Daily"
       },
       {
-        "titulo": "Record rainfall and summer heatwaves, NI's weather in 2026",
-        "enlace": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
-        "desc": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
-        "fecha": "2026-12-31T06:52:41+00:00",
+        "titulo": "California's Rose Parade postponed for first time ever over relentless storm",
+        "enlace": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "desc": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+        "fecha": "2026-12-31T14:48:18+00:00",
         "fuente": "BBC Science"
       },
       {
@@ -961,31 +1018,31 @@
     ],
     "ciencia_fr": [
       {
-        "titulo": "Deux astronautes ont réussi une réparation à l'extérieur de l'ISS",
-        "enlace": "https://www.sciencesetavenir.fr/sciences/deux-astronautes-ont-reussi-une-reparation-a-l-exterieur-de-l-iss_197246?xtor=RSS-18",
-        "desc": "Trois sorties extravéhiculaires auront été nécessaires pour réparer la panne du système de refroidissement de la Station spatiale internationale. Actuellement, 7 astronautes se tro…",
-        "fecha": "2026-12-30T12:27:36+00:00",
+        "titulo": "Tempête Eric: 56 départements en vigilance orange vendredi",
+        "enlace": "https://www.sciencesetavenir.fr/nature-environnement/tempete-eric-56-departements-en-vigilance-orange-vendredi_197259?xtor=RSS-15",
+        "desc": "Même si elle n'aura rien à voir avec celle de 1999, la tempête Eric s'apprête à traverser la France. Un appel à la prudence a été lancé par les autorités dans les 56 départements p…",
+        "fecha": "2026-12-31T12:54:52+00:00",
         "fuente": "Sciences et Avenir"
       },
       {
         "titulo": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
         "enlace": "https://www.nature.com/articles/d41586-026-03924-0",
         "desc": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
-        "fecha": "2026-12-31T07:51:10.725101+00:00",
+        "fecha": "2026-12-31T16:09:09.141505+00:00",
         "fuente": "Nature EN"
       },
       {
-        "titulo": "Face au Paraguay en crue : évacuer ou tenir bon, le dilemme des inondés d'Alberdi",
-        "enlace": "https://www.sciencesetavenir.fr/nature-environnement/face-au-paraguay-en-crue-evacuer-ou-tenir-bon-le-dilemme-des-inondes-d-alberdi_197247?xtor=RSS-15",
-        "desc": "A Alberdi, petite ville d'Argentine, les inondations amplifiées par El Niño, ont englouti les maisons et envahi les routes. Les habitants sont divisés sur l'évacuation décidée par …",
-        "fecha": "2026-12-30T11:58:18+00:00",
+        "titulo": "La France confrontée à une vague de cyberattaques \"sans précédent\", déclare Lecornu",
+        "enlace": "https://www.sciencesetavenir.fr/high-tech/informatique/la-france-confrontee-a-une-vague-de-cyberattaques-sans-precedent-declare-lecornu_197248?xtor=RSS-12",
+        "desc": "Cible de cyberattaques massives, la France accuse du retard sur ses capacités de défense informatique, tout particulièrement face aux coups de boutoir de l'IA. Sébastien Lecornu s'…",
+        "fecha": "2026-12-31T10:11:10+00:00",
         "fuente": "Sciences et Avenir"
       },
       {
         "titulo": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
         "enlace": "https://www.nature.com/articles/s41586-026-11569-2",
         "desc": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
-        "fecha": "2026-12-31T07:51:10.725142+00:00",
+        "fecha": "2026-12-31T16:09:09.141554+00:00",
         "fuente": "Nature EN"
       }
     ],
@@ -994,21 +1051,21 @@
         "titulo": "Kaffeekapseln ohne Plastik: Wirklich besser für die Umwelt?",
         "enlace": "https://www.dw.com/de/kaffeekapseln-ohne-plastik-wirklich-besser-für-die-umwelt/a-80279326?maca=de-rss-de-wissenschaft-4019-rdf",
         "desc": "Immer mehr Kaffeehersteller ersetzen Plastikkapseln durch biologisch abbaubare Alternativen. Doch die Verpackung macht nur etwa zehn Prozent des CO2-Fußabdrucks von Kaffee aus. Der…",
-        "fecha": "2026-12-31T07:51:13.296487+00:00",
+        "fecha": "2026-12-31T16:09:11.273983+00:00",
         "fuente": "DW Wissen"
       },
       {
         "titulo": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
         "enlace": "https://www.nature.com/articles/d41586-026-03924-0",
         "desc": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
-        "fecha": "2026-12-31T07:51:13.443261+00:00",
+        "fecha": "2026-12-31T16:09:11.330967+00:00",
         "fuente": "Nature EN"
       },
       {
         "titulo": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
         "enlace": "https://www.nature.com/articles/s41586-026-11569-2",
         "desc": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
-        "fecha": "2026-12-31T07:51:13.443300+00:00",
+        "fecha": "2026-12-31T16:09:11.330999+00:00",
         "fuente": "Nature EN"
       }
     ],
@@ -1017,67 +1074,67 @@
         "titulo": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
         "enlace": "https://www.nature.com/articles/d41586-026-03924-0",
         "desc": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
-        "fecha": "2026-12-31T07:51:17.511417+00:00",
+        "fecha": "2026-12-31T16:09:14.154906+00:00",
         "fuente": "Nature EN"
       },
       {
         "titulo": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
         "enlace": "https://www.nature.com/articles/s41586-026-11569-2",
         "desc": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
-        "fecha": "2026-12-31T07:51:17.511473+00:00",
+        "fecha": "2026-12-31T16:09:14.154940+00:00",
         "fuente": "Nature EN"
       }
     ],
     "ciencia_pt": [
       {
-        "titulo": "CIA: drones cubanos não tinham capacidade para atingir EUA",
-        "enlace": "https://observador.pt/2026/12/31/cia-diz-que-drones-cubanos-nao-tinham-capacidade-para-atingir-eua/",
-        "desc": "As conclusões dos serviços secretos norte-americanos contradizem os alertas do Presidente dos Estados Unidos, Donald Trump, sobre a ameaça representada pelo alegado programa milita…",
-        "fecha": "2026-12-31T07:50:03+00:00",
+        "titulo": "PS entra em 2027 com tempo, mas sem folga para o tira-teimas",
+        "enlace": "https://observador.pt/especiais/ps-entra-em-2027-com-tempo-mas-sem-folga-o-ano-do-tira-teimas-de-carneiro/",
+        "desc": "PS lidera sondagens, mas socialistas reconhecem estagnação e potencial por cumprir preocupa. Avisam que estabilidade está a \"perder valor\" e pedem propostas no ano do tudo ou nada …",
+        "fecha": "2026-12-31T16:08:35+00:00",
         "fuente": "Observador Tech"
       },
       {
-        "titulo": "Com Camilo e Fonteles, mas sem Haddad: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
-        "enlace": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
-        "desc": "Além de organizar a casa para seu novo — e último — governo, Lula também pode estar colocando à prova alguns nomes de olho em sua sucessão, ainda que pareça cedo para falar em 2030…",
-        "fecha": "2026-12-30T23:53:04+00:00",
+        "titulo": "'Concordar que estou cansada seria concordar que estou cansada de viver', diz Marina após ser preterida por Lula",
+        "enlace": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
+        "desc": "Ex-ministra rebateu declaração do presidente de que estaria cansada de ocupar o cargo, agradeceu pelo apoio recebido durante o governo e deixou um alerta sobre o futuro da política…",
+        "fecha": "2026-12-31T15:49:07+00:00",
         "fuente": "BBC Brasil Tec"
       },
       {
-        "titulo": "Irão: Trump pode avançar com ataques a larga escala em breve",
-        "enlace": "https://observador.pt/liveblogs/trump-pondera-avancar-com-ataques-a-larga-escala-ao-em-breve-israel-ja-foi-informado/",
-        "desc": "Após reunião com membros da administração, Trump está inclinado para avançar com ataques em larga escala. Pentágono tem uma série de planos preparados e Israel está a ser informado…",
-        "fecha": "2026-12-31T07:47:09+00:00",
+        "titulo": "Estrasburgo. Catedral evacuada, homem gritou \"Alá é grande\"",
+        "enlace": "https://observador.pt/2026/12/31/catedral-de-estrasburgo-evacuada-apos-homem-gritar-ala-e-grande-suspeito-detido-tem-historial-de-doenca-mental/",
+        "desc": "Homem entrou no edifício e gritou Allahu Akbar (\"Alá é grande\"), provocando momentos de pânico entre os visitantes. Suspeito detido tem historial de doença mental.",
+        "fecha": "2026-12-31T16:07:39+00:00",
         "fuente": "Observador Tech"
       },
       {
-        "titulo": "Lula completa lista de ministros de seu novo mandato; confira nomes",
-        "enlace": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-        "desc": "Número de ministros no quarto mandato de Lula será recorde. Titulares das pastas e secretarias tomarão posse junto com o presidente, em 5 de janeiro.",
-        "fecha": "2026-12-31T02:34:33+00:00",
+        "titulo": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
+        "enlace": "https://www.bbc.com/portuguese/articles/cmy44l7llv49o?at_medium=RSS&at_campaign=rss",
+        "desc": "Especialista afirma que Trump não conseguiu rachar a elite cubana e o ataque desta segunda não deve mudar esse cenário. Poder no país é constituído por aliança institucional entre …",
+        "fecha": "2026-12-31T12:02:18+00:00",
         "fuente": "BBC Brasil Tec"
       }
     ],
     "economia_es": [
       {
-        "titulo": "MyInvestor eleva al 2,75% la rentabilidad de su cuenta para nuevos clientes y al 2,85% para los 'premium'",
-        "enlace": "https://www.elconfidencial.com/mercados/2026-12-22/myinvestor-mejora-rentabilidad-cuenta-ahorro-1hms_4490201/",
-        "desc": "La entidad ofrecerá hasta un 2,75 % TAE a quienes se incorporen, mientras los usuarios vinculados a inversión o Premium podrán alcanzar condiciones superiores",
-        "fecha": "2026-12-31T07:51:23.290421+00:00",
+        "titulo": "El euro firma su peor año desde 2015, rebasado por el dólar en máximos de 22 meses",
+        "enlace": "https://www.elconfidencial.com/mercados/2026-12-31/euro-dolar-caida-tipos-1hms_4496769/",
+        "desc": "La divisa comunitaria pierde un 10% en 2026 y afronta nuevas presiones por la fortaleza económica estadounidense y las decisiones de la Reserva Federal",
+        "fecha": "2026-12-31T16:09:16.967321+00:00",
         "fuente": "El Confidencial Eco"
       },
       {
-        "titulo": "Más de 200.000 millones destinados en 2026 a pagar las pensiones a las puertas de la revalorización: la nómina de diciembre",
-        "enlace": "https://www.abc.es/economia/cuentas-corrientes/200000-millones-destinados-2026-pagar-pensiones-contributivas-20261231011808-nt.html",
-        "desc": "Durante el último mes del año, la Seguridad Social ha abonado cerca de 10,6 millones de pensiones a más de 9,6 millones de pensionistas. En total, se ha alcanzado un abono máximo d…",
-        "fecha": "2026-12-31T01:18:08+01:00",
+        "titulo": "El Ibex sube un 12,8% en 2026 y encadena una revalorización de casi el 140% en cuatro años de racha alcista",
+        "enlace": "https://www.abc.es/economia/ibex-encadena-revalorizacion-140-cuatro-anos-gracias-20261231141300-nt.html",
+        "desc": "El Ibex 35 sigue de dulce. Un año más, el selectivo español se ha situado en 2026 entre las mejores Bolsas occidentales, con una subida del 12,8% en el conjunto del ejercicio. Lo q…",
+        "fecha": "2026-12-31T14:13:00+01:00",
         "fuente": "ABC Economía"
       },
       {
-        "titulo": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
-        "desc": "Chinese holdings of debt securities issued by overseas entities rose to another record high last quarter, signaling increased demand among local investors to diversify their assets…",
-        "fecha": "2026-12-31T07:23:51+00:00",
+        "titulo": "US Two-Year Yield Jumps to Highest Since 2024 on Inflation Angst",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+        "desc": "US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, sending the two-year rate to its highest since May 2024.",
+        "fecha": "2026-12-31T00:23:28+00:00",
         "fuente": "Bloomberg"
       },
       {
@@ -1091,21 +1148,21 @@
         "titulo": "IX edición del foro 'Activos digitales', en imágenes",
         "enlace": "https://www.elconfidencial.com/mercados/2026-09-16/activos-digitales-sistema-financiero-tokenizacion-bra_4423491/",
         "desc": "El evento celebrado en Madrid ha reunido a expertos del sector público y privado para analizar cómo ha evolucionando el sistema financiero y hacia dónde se dirige",
-        "fecha": "2026-12-31T07:51:23.290474+00:00",
+        "fecha": "2026-12-31T16:09:16.967355+00:00",
         "fuente": "El Confidencial Eco"
       },
       {
-        "titulo": "La cuarta prórroga y la otra investidura",
-        "enlace": "https://www.abc.es/economia/cuarta-prorroga-investidura-20261231005223-nt.html",
-        "desc": "Alberto Núñez Feijóo tendrá que superar dos investiduras. La primera, el 12 y 13 de enero, le permitirá llegar a la Moncloa . La segunda, cuando presente sus primeros Presupuestos …",
-        "fecha": "2026-12-31T00:52:23+01:00",
+        "titulo": "El euríbor cierra 2026 en máximos de más de dos años por la guerra de Irán",
+        "enlace": "https://www.abc.es/economia/euribor-cierra-2026-maximos-dos-anos-guerra-20261231123956-nt.html",
+        "desc": "El euríbor termina el 2026 en niveles no vistos en casi dos años y medio. El índice al que se referencian la mayoría de las hipotecas en España ha cerrado diciembre en una media de…",
+        "fecha": "2026-12-31T12:39:56+01:00",
         "fuente": "ABC Economía"
       },
       {
-        "titulo": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-        "desc": "Crude oil jumped and US stock-index futures slipped after reports that President Donald Trump is weighing renewed military strikes on Iran, raising geopolitical risks. Copper and o…",
-        "fecha": "2026-12-30T22:16:28+00:00",
+        "titulo": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+        "desc": "The drop in stocks Thursday has the S&amp;P 500 approaching a large options position that expires at the end of the session, potentially adding volatility to an already thin year-e…",
+        "fecha": "2026-12-31T15:57:01+00:00",
         "fuente": "Bloomberg"
       },
       {
@@ -1118,17 +1175,17 @@
     ],
     "economia_en": [
       {
-        "titulo": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
-        "desc": "Chinese holdings of debt securities issued by overseas entities rose to another record high last quarter, signaling increased demand among local investors to diversify their assets…",
-        "fecha": "2026-12-31T07:23:51+00:00",
+        "titulo": "US Two-Year Yield Jumps to Highest Since 2024 on Inflation Angst",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+        "desc": "US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, sending the two-year rate to its highest since May 2024.",
+        "fecha": "2026-12-31T00:23:28+00:00",
         "fuente": "Bloomberg"
       },
       {
-        "titulo": "US intelligence agencies warn AI breakthroughs pose urgent risk to public key cryptography",
-        "enlace": "https://www.foxbusiness.com/technology/u-s-intelligence-agencies-warn-ai-breakthroughs-pose-urgent-risk-public-key-cryptography",
-        "desc": "The U.S. government flags DSA, deprecated Diffie-Hellman groups and elliptic curve pairing cryptography, urging migration to post-quantum standards.",
-        "fecha": "2026-12-30T21:13:23-05:00",
+        "titulo": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+        "enlace": "https://www.foxbusiness.com/economy/inflation-climbed-2026-iran-war-energy-shock-pushed-gas-prices-higher",
+        "desc": "The CPI rose 3.7% year over year in November, reinforcing the inflation pressures that prompted the Federal Reserve&apos;s September and December rate hikes.",
+        "fecha": "2026-12-31T08:00:05-05:00",
         "fuente": "Fox Business"
       },
       {
@@ -1146,17 +1203,17 @@
         "fuente": "The Economist"
       },
       {
-        "titulo": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-        "desc": "Crude oil jumped and US stock-index futures slipped after reports that President Donald Trump is weighing renewed military strikes on Iran, raising geopolitical risks. Copper and o…",
-        "fecha": "2026-12-30T22:16:28+00:00",
+        "titulo": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+        "desc": "The drop in stocks Thursday has the S&amp;P 500 approaching a large options position that expires at the end of the session, potentially adding volatility to an already thin year-e…",
+        "fecha": "2026-12-31T15:57:01+00:00",
         "fuente": "Bloomberg"
       },
       {
-        "titulo": "Gucci parent Kering slides as CEO apologizes for ‘cows’ remark: report",
-        "enlace": "https://www.foxbusiness.com/retail/gucci-parent-kering-slides-ceo-apologizes-cows-remark",
-        "desc": "Kering shares slipped in early Paris trading after leaked town hall video showed CEO Luca de Meo apologizing for calling Gucci’s top luxury buyers “crazy.&quot;",
-        "fecha": "2026-12-30T17:56:46-05:00",
+        "titulo": "US intelligence agencies warn AI breakthroughs pose urgent risk to public key cryptography",
+        "enlace": "https://www.foxbusiness.com/technology/u-s-intelligence-agencies-warn-ai-breakthroughs-pose-urgent-risk-public-key-cryptography",
+        "desc": "The U.S. government flags DSA, deprecated Diffie-Hellman groups and elliptic curve pairing cryptography, urging migration to post-quantum standards.",
+        "fecha": "2026-12-30T21:13:23-05:00",
         "fuente": "Fox Business"
       },
       {
@@ -1176,93 +1233,79 @@
     ],
     "economia_fr": [
       {
-        "titulo": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
-        "desc": "Chinese holdings of debt securities issued by overseas entities rose to another record high last quarter, signaling increased demand among local investors to diversify their assets…",
-        "fecha": "2026-12-31T07:23:51+00:00",
+        "titulo": "US Two-Year Yield Jumps to Highest Since 2024 on Inflation Angst",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+        "desc": "US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, sending the two-year rate to its highest since May 2024.",
+        "fecha": "2026-12-31T00:23:28+00:00",
         "fuente": "Bloomberg EN"
       },
       {
-        "titulo": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-        "desc": "Crude oil jumped and US stock-index futures slipped after reports that President Donald Trump is weighing renewed military strikes on Iran, raising geopolitical risks. Copper and o…",
-        "fecha": "2026-12-30T22:16:28+00:00",
+        "titulo": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+        "desc": "The drop in stocks Thursday has the S&amp;P 500 approaching a large options position that expires at the end of the session, potentially adding volatility to an already thin year-e…",
+        "fecha": "2026-12-31T15:57:01+00:00",
         "fuente": "Bloomberg EN"
       }
     ],
     "economia_de": [
       {
-        "titulo": "Jahresend-Rally: Bitcoin über 50.000 Dollar – Hoffnung auf Quantenschutz",
-        "enlace": "https://www.handelsblatt.com/technik/it-internet/jahresend-rally-bitcoin-ueber-50000-dollar-hoffnung-auf-quantenschutz/100281233.html",
-        "desc": "Nach Warnungen vor Quantencomputern war der Bitcoin Anfang Dezember deutlich gefallen. Nun steigt der Kurs wieder – welche Rolle spielt der geplante Schutz des Netzwerks?",
-        "fecha": "2026-12-31T07:32:16+00:00",
+        "titulo": "Standort: „Deutschland kann Industrie, Innovation und Technologie“: Zwölf Topmanager blicken auf 2026 zurück",
+        "enlace": "https://www.handelsblatt.com/unternehmen/manager-rueckblick-2026-deutschland-kann-industrie-innovation-und-technologie/100273111.html",
+        "desc": "Sie haben dieses Jahr in Rekordtempo Gebäude errichtet, waren mit dem Kanzler auf Reisen und erklommen verschneite Berggipfel. Ihr Fazit: In Deutschland steckt mehr Kraft, als viel…",
+        "fecha": "2026-12-31T15:57:58+00:00",
         "fuente": "Handelsblatt"
       },
       {
-        "titulo": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
-        "desc": "Chinese holdings of debt securities issued by overseas entities rose to another record high last quarter, signaling increased demand among local investors to diversify their assets…",
-        "fecha": "2026-12-31T07:23:51+00:00",
+        "titulo": "US Two-Year Yield Jumps to Highest Since 2024 on Inflation Angst",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+        "desc": "US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, sending the two-year rate to its highest since May 2024.",
+        "fecha": "2026-12-31T00:23:28+00:00",
         "fuente": "Bloomberg EN"
       },
       {
-        "titulo": "Bier, Wein und Co.: Kann der „Dry January“ weg? Wie sich Alkoholkonsum wandelt",
-        "enlace": "https://www.handelsblatt.com/technik/forschung-innovation/bier-wein-und-co-kann-der-dry-january-weg-wie-sich-alkoholkonsum-wandelt/100281210.html",
-        "desc": "Bierabsatz sinkt, alkoholfreie Alternativen werden beliebter – und immer mehr Menschen verzichten ganz auf Alkohol. Doch die Entwicklung geht in zwei Richtungen.",
-        "fecha": "2026-12-31T07:27:20+00:00",
+        "titulo": "Dow, S&P 500, Nasdaq: Wall Street startet schwächer in letzten Handelstag des Jahres",
+        "enlace": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-startet-schwaecher-in-letzten-handelstag-des-jahres/100281282.html",
+        "desc": "Aufgrund von Unsicherheiten bezüglich Künstlicher Intelligenz und einer restriktiveren Geldpolitik verzeichnet die Wall Street in den letzten vier Jahren den niedrigsten Jahresgewi…",
+        "fecha": "2026-12-31T15:57:23+00:00",
         "fuente": "Handelsblatt"
       },
       {
-        "titulo": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-        "desc": "Crude oil jumped and US stock-index futures slipped after reports that President Donald Trump is weighing renewed military strikes on Iran, raising geopolitical risks. Copper and o…",
-        "fecha": "2026-12-30T22:16:28+00:00",
+        "titulo": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+        "desc": "The drop in stocks Thursday has the S&amp;P 500 approaching a large options position that expires at the end of the session, potentially adding volatility to an already thin year-e…",
+        "fecha": "2026-12-31T15:57:01+00:00",
         "fuente": "Bloomberg EN"
       }
     ],
     "economia_it": [
       {
-        "titulo": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
-        "desc": "Chinese holdings of debt securities issued by overseas entities rose to another record high last quarter, signaling increased demand among local investors to diversify their assets…",
-        "fecha": "2026-12-31T07:23:51+00:00",
+        "titulo": "US Two-Year Yield Jumps to Highest Since 2024 on Inflation Angst",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+        "desc": "US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, sending the two-year rate to its highest since May 2024.",
+        "fecha": "2026-12-31T00:23:28+00:00",
         "fuente": "Bloomberg EN"
       },
       {
-        "titulo": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-        "desc": "Crude oil jumped and US stock-index futures slipped after reports that President Donald Trump is weighing renewed military strikes on Iran, raising geopolitical risks. Copper and o…",
-        "fecha": "2026-12-30T22:16:28+00:00",
+        "titulo": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+        "desc": "The drop in stocks Thursday has the S&amp;P 500 approaching a large options position that expires at the end of the session, potentially adding volatility to an already thin year-e…",
+        "fecha": "2026-12-31T15:57:01+00:00",
         "fuente": "Bloomberg EN"
       }
     ],
     "economia_pt": [
       {
-        "titulo": "Economia a caminho do terceiro ciclo de expansão mais longo desde o 25 de Abril",
-        "enlace": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/economia-a-caminho-do-terceiro-ciclo-de-expansao-mais-longo-desde-o-25-de-abril",
-        "desc": "Dados mais recentes afastam uma recessão económica em 2027, ano que poderá marcar o terceiro mais longo período de crescimento da atividade. A expectativa é do Comité de Datação do…",
-        "fecha": "2026-12-31T00:01:00+00:00",
-        "fuente": "Jornal de Negócios"
-      },
-      {
-        "titulo": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
-        "desc": "Chinese holdings of debt securities issued by overseas entities rose to another record high last quarter, signaling increased demand among local investors to diversify their assets…",
-        "fecha": "2026-12-31T07:23:51+00:00",
+        "titulo": "US Two-Year Yield Jumps to Highest Since 2024 on Inflation Angst",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+        "desc": "US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, sending the two-year rate to its highest since May 2024.",
+        "fecha": "2026-12-31T00:23:28+00:00",
         "fuente": "Bloomberg EN"
       },
       {
-        "titulo": "Famílias e empresas detêm mais dívida pública nacional do que bancos",
-        "enlace": "https://www.jornaldenegocios.pt/mercados/detalhe/familias-e-empresas-detem-mais-divida-publica-nacional-do-que-bancos",
-        "desc": "Em 2025, as famílias e empresas detinham 19% do total da dívida pública portuguesa, face a 12% em 2016. Já os bancos têm um menor peso, com apenas 10%, aponta um relatório do Banco…",
-        "fecha": "2026-12-30T22:23:17+00:00",
-        "fuente": "Jornal de Negócios"
-      },
-      {
-        "titulo": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
-        "enlace": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-        "desc": "Crude oil jumped and US stock-index futures slipped after reports that President Donald Trump is weighing renewed military strikes on Iran, raising geopolitical risks. Copper and o…",
-        "fecha": "2026-12-30T22:16:28+00:00",
+        "titulo": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+        "enlace": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+        "desc": "The drop in stocks Thursday has the S&amp;P 500 approaching a large options position that expires at the end of the session, potentially adding volatility to an already thin year-e…",
+        "fecha": "2026-12-31T15:57:01+00:00",
         "fuente": "Bloomberg EN"
       }
     ]
